@@ -333,7 +333,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const L = s => `<span class="en" dir="ltr">${s}</span>`;
 /* keeps English inside Arabic text in its own direction */
 const RUN = /\([^()\u0600-\u06FF]*[A-Za-z][^()\u0600-\u06FF]*\)|[A-Za-z_][A-Za-z0-9'’ +\-=\/.,!?…_]*[A-Za-z0-9'’?!_]|[A-Za-z]/g;
-const A = s => { const t = T(String(s)); let o = '', last = 0; for (const m of t.matchAll(RUN)) { o += esc(t.slice(last, m.index)) + '<bdi dir="ltr"' + (m[0].length <= 24 ? ' class="nw"' : '') + '>' + esc(m[0]) + '</bdi>'; last = m.index + m[0].length; } return o + esc(t.slice(last)); };
+const A = s => { const t = T(String(s)).replace(/([A-Za-z0-9'’)])\.\s*$/, '$1'); let o = '', last = 0; for (const m of t.matchAll(RUN)) { o += esc(t.slice(last, m.index)) + '<bdi dir="ltr"' + (m[0].length <= 24 ? ' class="nw"' : '') + '>' + esc(m[0]) + '</bdi>'; last = m.index + m[0].length; } return o + esc(t.slice(last)); };
 const AH = s => T(String(s)).split(/(<[^>]+>)/).map(p => p.startsWith('<') ? p : p.replace(/[A-Za-z][A-Za-z0-9' ]*[A-Za-z]|[A-Za-z]/g, m => `<bdi dir="ltr">${m}</bdi>`)).join('');
 const letters = ['A','B','C','D'];
 const refText = refs => refs.map(([m,n]) => 'نموذج ' + m + (n ? ' س ' + n : '')).join('، ');
