@@ -865,7 +865,7 @@ async function render(){
 }
 addEventListener('hashchange', ()=>{ render(); scrollTo(0,0); });
 render();
-if ((location.hash||'#home') !== '#home') setTimeout(()=>toast(TODAY_MOTIVE, 'happy'), 700);
+if (S.profile && (location.hash||'#home') !== '#home') setTimeout(()=>toast(TODAY_MOTIVE, 'happy'), 700);
 
 /* ---------- backup ---------- */
 const dlg = $('bk');
