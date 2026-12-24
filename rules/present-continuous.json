@@ -1,0 +1,699 @@
+{
+ "slug": "present-continuous",
+ "title": "المضارع المستمر",
+ "en": "Present Continuous",
+ "family": "الأزمنة",
+ "stats": {
+  "total": 23,
+  "unique": 15,
+  "models": 18
+ },
+ "lesson": [
+  {
+   "t": "الفكرة",
+   "lines": [
+    "المضارع المستمر لشي يصير الحين.",
+    "وبعد لخطة مرتبة في وقت قريب."
+   ],
+   "ex": "{Name} <b class=\"v\">is studying</b> <b class=\"k\">now</b>.",
+   "ar": "{name} {تذاكر|يذاكر} الحين.",
+   "check": {
+    "q": "Be quiet! The baby ____.",
+    "opts": [
+     "sleeps",
+     "is sleeping",
+     "slept",
+     "has slept"
+    ],
+    "ans": 1,
+    "why": "Be quiet = الحين: is sleeping."
+   },
+   "video": {
+    "id": "7NOl16Sfp3Y",
+    "t": 399,
+    "title": "المضارع المستمر (ستيب بدون تعقيد)"
+   }
+  },
+  {
+   "t": "الشكل",
+   "lines": [
+    "am مع I، و is مع he و she و it، و are مع الباقي.",
+    "وبعدها الفعل + ing."
+   ],
+   "ex": "I <b class=\"v\">am reading</b>. {He} <b class=\"v\">is reading</b>. They <b class=\"v\">are reading</b>.",
+   "ar": "أقرأ الحين. {تقرأ|يقرأ} الحين. يقرون الحين.",
+   "check": {
+    "q": "My friends ____ a movie now.",
+    "opts": [
+     "is watching",
+     "are watching",
+     "watching",
+     "watch"
+    ],
+    "ans": 1,
+    "why": "friends جمع: are watching."
+   }
+  },
+  {
+   "t": "الكلمات الدليل",
+   "lines": [
+    "now، right now، at the moment، Look!، Listen!",
+    "وthese days لشي يتغير الحين."
+   ],
+   "chips": [
+    "now",
+    "right now",
+    "at the moment",
+    "Look!",
+    "these days",
+    "busy"
+   ],
+   "ex": "<b class=\"k\">Look!</b> It <b class=\"v\">is raining</b>.",
+   "ar": "شوف! تمطر.",
+   "check": {
+    "q": "Listen! Someone ____ at the door.",
+    "opts": [
+     "knocks",
+     "is knocking",
+     "knocked",
+     "has knocked"
+    ],
+    "ans": 1,
+    "why": "Listen! = الحين: is knocking."
+   }
+  },
+  {
+   "t": "الفخاخ",
+   "lines": [
+    "is reads غلط. بعد is لازم ing.",
+    "وأفعال الحالة مثل need و know ما تاخذ ing."
+   ],
+   "ex": "He <b class=\"v\">is reading</b>. He <b class=\"v\">needs</b> help.",
+   "ar": "يقرأ الحين. يحتاج مساعدة.",
+   "check": {
+    "q": "Sara ____ a new phone right now.",
+    "opts": [
+     "is wanting",
+     "wants",
+     "wanting",
+     "is want"
+    ],
+    "ans": 1,
+    "why": "want فعل حالة، ما ياخذ ing."
+   }
+  },
+  {
+   "t": "الفرق عن الأزمنة اللي تشبهه",
+   "lines": [
+    "أقرب زمنين له.",
+    "كل واحد له شغلة:"
+   ],
+   "pairs": [
+    [
+     "is + ing",
+     "الحين، أو خطة مرتبة"
+    ],
+    [
+     "V1 / V1 + s",
+     "عادة أو حقيقة"
+    ],
+    [
+     "has been + ing",
+     "بدأ قبل وللحين، مع مدة"
+    ]
+   ],
+   "ex": "{Name} usually <b class=\"v\">walks</b>. Today {he} <b class=\"v\">is driving</b>.",
+   "ar": "{name} عادة {تمشي|يمشي}. اليوم {تسوق|يسوق}.",
+   "check": {
+    "q": "I ____ for two hours, and I am tired.",
+    "opts": [
+     "am studying",
+     "have been studying",
+     "study",
+     "studied"
+    ],
+    "ans": 1,
+    "why": "for + مدة لين الحين: have been studying."
+   }
+  }
+ ],
+ "review": {
+  "rule": "شي يصير الحين، أو خطة مرتبة قريبة.",
+  "formula": "I <b class=\"v\">am reading</b> · He <b class=\"v\">is reading</b> · <b class=\"v\">Are</b> you <b class=\"v\">reading</b>?",
+  "see": [
+   [
+    "now / right now / at the moment",
+    "am / is / are + ing",
+    "14/14"
+   ],
+   [
+    "next weekend / this summer (خطة)",
+    "is + ing",
+    "3/3"
+   ],
+   [
+    "What are you doing? ___",
+    "am + ing",
+    "2/2"
+   ]
+  ],
+  "traps": [
+   [
+    "He is reads",
+    "He is reading"
+   ],
+   [
+    "I is going",
+    "I am going"
+   ],
+   [
+    "He is needing",
+    "He needs"
+   ]
+  ],
+  "mind": "is + ing كاميرا مباشرة: تصور اللي يصير الحين."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "now / at the moment ← am / is / are + ing",
+   "how": "now أو right now أو at the moment في جملة الفراغ، وما فيها for؟ اختاري am / is / are + ing.",
+   "test": "جربته على 14 سؤال. نجح في 14.",
+   "except": [
+    "مع for + مدة ← have been + ing.",
+    "Now it is 10 والحدث بعدين ← will."
+   ]
+  },
+  {
+   "key": "T2",
+   "name": "خطة مرتبة ← is + ing",
+   "how": "next weekend أو this summer وخطة محجوزة؟ is + ing.",
+   "test": "جربته على 3 أسئلة. نجح في 3.",
+   "except": []
+  },
+  {
+   "key": "T3",
+   "name": "السؤال بالمستمر ← الرد بالمستمر",
+   "how": "What are you doing؟ الرد I am + ing.",
+   "test": "جربته على سؤالين. نجح في 2.",
+   "except": []
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: now و at the moment",
+   "qs": [
+    {
+     "id": "prc42",
+     "stem": "Adam …………… a book now.",
+     "opts": [
+      "reads",
+      "reading",
+      "is reads",
+      "is reading"
+     ],
+     "ans": 3,
+     "count": 7,
+     "refs": [
+      [
+       2,
+       62
+      ],
+      [
+       8,
+       62
+      ],
+      [
+       10,
+       62
+      ],
+      [
+       12,
+       62
+      ],
+      [
+       21,
+       66
+      ],
+      [
+       28,
+       62
+      ],
+      [
+       41,
+       62
+      ]
+     ],
+     "err": false,
+     "clue": "now",
+     "why": "now = الحين، وAdam مفرد: is reading.",
+     "mind": "now = is + ing.",
+     "tr": "آدم يقرأ كتاب الحين.",
+     "simple": "الحدث يصير الحين. نستخدم is + ing. مثال: She is cooking now.",
+     "wrong": {
+      "0": "reads عادة.",
+      "1": "reading ناقصة، تبي is.",
+      "2": "is reads غلط، تبي ing."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "prc933",
+     "stem": "A well-known athlete …………….. in the park right now.",
+     "opts": [
+      "exercises",
+      "exercised",
+      "is exercising",
+      "has exercised"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       25,
+       77
+      ]
+     ],
+     "err": false,
+     "clue": "right now",
+     "why": "right now = الحين: is exercising.",
+     "mind": "right now = شغال قدامك.",
+     "tr": "رياضي مشهور يتمرن في الحديقة الحين.",
+     "simple": "right now تبي is + ing. مثال: The kids are playing right now.",
+     "wrong": {
+      "0": "exercises عادة.",
+      "1": "exercised ماضي.",
+      "3": "has exercised خلص."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "prc9",
+     "stem": "-May I speak to Mr. Ben please? -I'm afraid he ................. a meeting right now. Could you call back?",
+     "opts": [
+      "runs",
+      "is running",
+      "ran",
+      "has run"
+     ],
+     "ans": 1,
+     "count": 3,
+     "refs": [
+      [
+       1,
+       null
+      ],
+      [
+       29,
+       null
+      ],
+      [
+       30,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "right now",
+     "why": "right now والاجتماع شغال: is running.",
+     "mind": "run a meeting = يدير اجتماع، والحين شغال.",
+     "tr": "ممكن أكلم مستر بن؟ آسف، عنده اجتماع يديره الحين. تقدر تتصل بعدين؟",
+     "simple": "right now = الحين. وrun a meeting معناها يدير اجتماع. مثال: She is running a class now.",
+     "wrong": {
+      "0": "runs عادة.",
+      "2": "ran ماضي.",
+      "3": "has run خلص."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "prc208",
+     "stem": "At the moment, I……….. anything, Let's go to the coffeehouse.",
+     "opts": [
+      "do not do",
+      "did not do",
+      "am not doing",
+      "have not done"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       6,
+       71
+      ]
+     ],
+     "err": false,
+     "clue": "At the moment",
+     "why": "At the moment = الحين، ومع I: am not doing.",
+     "mind": "at the moment = هاللحظة.",
+     "tr": "الحين ما عندي شي أسويه. خلنا نروح الكوفي.",
+     "simple": "النفي في المستمر: am not + ing. مثال: I am not working now.",
+     "wrong": {
+      "0": "do not do عادة.",
+      "1": "did not do ماضي.",
+      "3": "have not done خلص."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "prc723",
+     "stem": "Mona is busy at the moment. She ………….. her homework.",
+     "opts": [
+      "does",
+      "done",
+      "is doing",
+      "was doing"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       20,
+       67
+      ]
+     ],
+     "err": false,
+     "clue": "busy at the moment",
+     "why": "مشغولة الحين، فالواجب شغال: is doing.",
+     "mind": "busy = في نص الشغل.",
+     "tr": "منى مشغولة الحين. تسوي واجبها.",
+     "simple": "busy at the moment = الحين. مثال: He is busy. He is writing.",
+     "wrong": {
+      "0": "does عادة.",
+      "1": "done ناقصة.",
+      "3": "was doing ماضي."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "prc886",
+     "stem": "Friend: Can John come out to play? Father-. I’m sorry. He……………..his homework at the moment.",
+     "opts": [
+      "does",
+      "is doing",
+      "was doing",
+      "will be doing"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       24,
+       70
+      ]
+     ],
+     "err": false,
+     "clue": "at the moment",
+     "why": "at the moment = الحين: is doing.",
+     "mind": "at the moment = is + ing.",
+     "tr": "الصديق: جون يقدر يطلع يلعب؟ الأب: آسف، يسوي واجبه الحين.",
+     "simple": "at the moment = هاللحظة. مثال: She is sleeping at the moment.",
+     "wrong": {
+      "0": "does عادة.",
+      "2": "was doing ماضي.",
+      "3": "will be doing مستقبل."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "prc720",
+     "stem": "Customer: May I please speak with the manager? Clerk: I'm sorry, he ……………… with a customer.",
+     "opts": [
+      "speaks",
+      "speaking",
+      "is speaking",
+      "will spoken"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       20,
+       64
+      ]
+     ],
+     "err": false,
+     "clue": "I'm sorry",
+     "why": "المدير مشغول هاللحظة مع عميل: is speaking.",
+     "mind": "الحين يكلم عميل = is + ing.",
+     "tr": "العميل: ممكن أكلم المدير؟ الموظف: آسف، يكلم عميل الحين.",
+     "simple": "الكلام شغال لحظة الطلب. مثال: Sorry, she is talking to someone.",
+     "wrong": {
+      "0": "speaks عادة.",
+      "1": "speaking ناقصة، تبي is.",
+      "3": "will spoken غلط."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "prc722",
+     "stem": "Can you lower the TV volume? I ……………….. to put the baby to sleep.",
+     "opts": [
+      "try",
+      "tried",
+      "am trying",
+      "have tried"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       20,
+       66
+      ]
+     ],
+     "err": false,
+     "clue": "Can you lower … ?",
+     "why": "أحاول الحين أنوم البيبي: am trying.",
+     "mind": "اطلب الحين = أسوي الحين.",
+     "tr": "ممكن توطي صوت التلفزيون؟ أحاول أنوم البيبي.",
+     "simple": "الطلب الحين لأن المحاولة شغالة الحين. مثال: Please be quiet. I am studying.",
+     "wrong": {
+      "0": "try عادة.",
+      "1": "tried ماضي.",
+      "3": "have tried خلص."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "prc236",
+     "stem": "Mr. Brown: What are you doing? Mr. Davis: I'm............ my car.",
+     "opts": [
+      "fix",
+      "fixing",
+      "fixen",
+      "fixed"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       6,
+       99
+      ]
+     ],
+     "err": false,
+     "clue": "What are you doing?",
+     "why": "السؤال بالمستمر، والرد I'm + ing: fixing.",
+     "mind": "السؤال is + ing، والجواب نفسه.",
+     "tr": "مستر براون: وش تسوي؟ مستر ديفز: أصلح سيارتي.",
+     "simple": "I'm = I am. وبعدها نحتاج ing. مثال: I'm cooking dinner.",
+     "wrong": {
+      "0": "fix بعد I'm غلط.",
+      "2": "fixen كلمة غلط.",
+      "3": "fixed ماضي."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "prc730",
+     "stem": "Mike: Where are you going? John: I…………..going to the supermarket.",
+     "opts": [
+      "is",
+      "am",
+      "would be",
+      "had been"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       20,
+       74
+      ]
+     ],
+     "err": false,
+     "clue": "Where are you going?",
+     "why": "الرد بنفس الزمن، ومع I: am.",
+     "mind": "I + am دايم.",
+     "tr": "مايك: وين رايح؟ جون: رايح السوبرماركت.",
+     "simple": "السؤال are you going، والجواب I am going. مثال: Where are you going? I am going home.",
+     "wrong": {
+      "0": "is مع he وshe، مو I.",
+      "2": "would be ما يناسب.",
+      "3": "had been ما يناسب."
+     },
+     "trick": "T3"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: these days وخطط قريبة",
+   "qs": [
+    {
+     "id": "prc163",
+     "stem": "The weather……………. warm these days.",
+     "opts": [
+      "gets",
+      "is getting",
+      "was getting",
+      "gotten"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       5,
+       66
+      ]
+     ],
+     "err": false,
+     "clue": "these days",
+     "why": "these days = الفترة هذي، والجو يتغير: is getting.",
+     "mind": "these days = تغير شغال.",
+     "tr": "الجو هالأيام يدفى.",
+     "simple": "these days لشي يتغير في الفترة الحالية. مثال: Prices are rising these days.",
+     "wrong": {
+      "0": "gets عادة.",
+      "2": "was getting ماضي.",
+      "3": "gotten ناقصة."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "prc168",
+     "stem": "Nouf is having trouble with math at school, so she…………to find a tutor.",
+     "opts": [
+      "is try",
+      "trying",
+      "is trying",
+      "tries"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       5,
+       71
+      ]
+     ],
+     "err": false,
+     "clue": "is having … so",
+     "why": "الفترة الحالية تدور مدرس: is trying.",
+     "mind": "is having trouble = الحين، فالحل الحين.",
+     "tr": "نوف عندها صعوبة في الرياضيات بالمدرسة، فهي تحاول تلاقي مدرسة خصوصي.",
+     "simple": "الجملة الأولى is having، والثانية تكمل بنفس الزمن. مثال: He is tired, so he is resting.",
+     "wrong": {
+      "0": "is try غلط، تبي ing.",
+      "1": "trying ناقصة.",
+      "3": "tries عادة."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "prc816",
+     "stem": "We won’t see Ali on Friday because he …….....… into a new house next weekend.",
+     "opts": [
+      "moves",
+      "moving",
+      "is moving",
+      "has moved"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       22,
+       80
+      ]
+     ],
+     "err": false,
+     "clue": "next weekend",
+     "why": "خطة مرتبة للويكند الجاي: is moving.",
+     "mind": "خطة متفق عليها = is + ing.",
+     "tr": "ما بنشوف علي يوم الجمعة لأنه بينتقل لبيت جديد الويكند الجاي.",
+     "simple": "is + ing يجي للمستقبل لما الخطة مرتبة. مثال: I am meeting her tomorrow.",
+     "wrong": {
+      "0": "moves جدول ثابت، مو خطة شخصية.",
+      "1": "moving ناقصة، تبي is.",
+      "3": "has moved يعني انتقل خلاص."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "prc1491",
+     "stem": "We won't see Diana on Saturday because she ................ to a new neighborhood next weekend.",
+     "opts": [
+      "moves",
+      "moving",
+      "is moving",
+      "has moved"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       39,
+       92
+      ]
+     ],
+     "err": false,
+     "clue": "next weekend",
+     "why": "خطة مرتبة: is moving.",
+     "mind": "انتقال محجوز = is + ing.",
+     "tr": "ما بنشوف ديانا يوم السبت لأنها بتنتقل لحي جديد الويكند الجاي.",
+     "simple": "نفس السؤال اللي قبله. خطة مرتبة = is + ing. مثال: She is flying to Jeddah on Monday.",
+     "wrong": {
+      "0": "moves جدول ثابت، مو خطة شخصية.",
+      "1": "moving ناقصة، تبي is.",
+      "3": "has moved يعني انتقل خلاص."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "prc1217",
+     "stem": "Jenny and Kate are very excited because they …...………. to the Maldives this summer.",
+     "opts": [
+      "go",
+      "going",
+      "are going",
+      "have gone"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       32,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "are very excited … this summer",
+     "why": "رحلة مرتبة للصيف، والفاعل اثنين: are going.",
+     "mind": "متحمسين = الرحلة محجوزة.",
+     "tr": "جيني وكيت متحمسين مرة لأنهم بيروحون المالديف هالصيف.",
+     "simple": "are going هنا = رحلة مرتبة. مثال: We are going to Abha next week.",
+     "wrong": {
+      "0": "go عادة.",
+      "1": "going ناقصة.",
+      "3": "have gone يعني راحوا."
+     },
+     "trick": "T2"
+    }
+   ]
+  }
+ ]
+}

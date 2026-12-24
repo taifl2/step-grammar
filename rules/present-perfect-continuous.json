@@ -1,0 +1,914 @@
+{
+ "slug": "present-perfect-continuous",
+ "title": "المضارع التام المستمر",
+ "en": "Present Perfect Continuous",
+ "family": "الأزمنة",
+ "stats": {
+  "total": 24,
+  "unique": 23,
+  "models": 17
+ },
+ "lesson": [
+  {
+   "t": "الفكرة",
+   "lines": [
+    "المضارع التام المستمر لشي بدأ قبل، وللحين مستمر.",
+    "نركز فيه على المدة."
+   ],
+   "ex": "{Name} <b class=\"v\">has been studying</b> <b class=\"k\">for</b> two hours.",
+   "ar": "{name} لها ساعتين {تذاكر|يذاكر}، وللحين.",
+   "check": {
+    "q": "I ____ here since 2020.",
+    "opts": [
+     "live",
+     "have been living",
+     "am living",
+     "lived"
+    ],
+    "ans": 1,
+    "why": "since + بداية، وللحين: have been living."
+   },
+   "video": {
+    "id": "7NOl16Sfp3Y",
+    "t": 895,
+    "title": "المضارع التام المستمر (ستيب بدون تعقيد)"
+   }
+  },
+  {
+   "t": "الشكل",
+   "lines": [
+    "have أو has + been + ing.",
+    "he و she و it تاخذ has."
+   ],
+   "ex": "I <b class=\"v\">have been waiting</b>. {He} <b class=\"v\">has been waiting</b>.",
+   "ar": "أنتظر من فترة. {تنتظر|ينتظر} من فترة.",
+   "check": {
+    "q": "My sister ____ English for three years.",
+    "opts": [
+     "have been learning",
+     "has been learning",
+     "is learning",
+     "learn"
+    ],
+    "ans": 1,
+    "why": "sister مفرد: has been learning."
+   }
+  },
+  {
+   "t": "الكلمات الدليل",
+   "lines": [
+    "since + بداية: since 2009، since Monday.",
+    "for + مدة: for two hours. و how long."
+   ],
+   "chips": [
+    "since 2009",
+    "since Monday",
+    "for two hours",
+    "for a month",
+    "how long"
+   ],
+   "ex": "We <b class=\"v\">have been waiting</b> <b class=\"k\">for</b> 20 minutes now.",
+   "ar": "لنا 20 دقيقة ننتظر.",
+   "check": {
+    "q": "They ____ football since 4 o'clock.",
+    "opts": [
+     "play",
+     "have been playing",
+     "are playing",
+     "played"
+    ],
+    "ans": 1,
+    "why": "since + وقت: have been playing."
+   }
+  },
+  {
+   "t": "الفخاخ",
+   "lines": [
+    "لو بعد المدة when + V2، تصير had been.",
+    "ومع النفي غالبًا hasn't + V3."
+   ],
+   "ex": "I <b class=\"v\">haven't seen</b> him <b class=\"k\">for</b> a week.",
+   "ar": "ما شفته من أسبوع.",
+   "check": {
+    "q": "He ____ for ten years when he retired.",
+    "opts": [
+     "has been working",
+     "had been working",
+     "works",
+     "is working"
+    ],
+    "ans": 1,
+    "why": "مدة قبل حدث ماضي (retired): had been working."
+   }
+  },
+  {
+   "t": "الفرق عن الأزمنة اللي تشبهه",
+   "lines": [
+    "أقرب 3 أزمنة له.",
+    "كل واحد له شغلة:"
+   ],
+   "pairs": [
+    [
+     "has been + ing",
+     "بدأ وللحين مستمر"
+    ],
+    [
+     "has + V3",
+     "خلص، أو عدد مرات"
+    ],
+    [
+     "had been + ing",
+     "مدة قبل حدث ماضي"
+    ],
+    [
+     "is + ing",
+     "الحين بس"
+    ]
+   ],
+   "ex": "{Name} <b class=\"v\">has been reading</b> for an hour. {He} <b class=\"v\">has read</b> 50 pages.",
+   "ar": "{name} لها ساعة {تقرأ|يقرأ}. {قرت|قرا} 50 صفحة.",
+   "check": {
+    "q": "I ____ three emails this morning.",
+    "opts": [
+     "have been writing",
+     "have written",
+     "write",
+     "am writing"
+    ],
+    "ans": 1,
+    "why": "عدد (three emails) = has + V3."
+   }
+  }
+ ],
+ "review": {
+  "rule": "بدأ قبل، وللحين مستمر. نركز على المدة.",
+  "formula": "I <b class=\"v\">have been waiting</b> · She <b class=\"v\">has been waiting</b> · How long <b class=\"v\">have</b> you <b class=\"v\">been waiting</b>?",
+  "see": [
+   [
+    "since + بداية",
+    "have / has been + ing",
+    "10/10"
+   ],
+   [
+    "for two hours (والكلام الحين)",
+    "have / has been + ing",
+    "14/16"
+   ],
+   [
+    "for hours … when + V2",
+    "had been + ing",
+    "6/6"
+   ]
+  ],
+  "traps": [
+   [
+    "I am waiting since 5",
+    "I have been waiting since 5"
+   ],
+   [
+    "She have been",
+    "She has been"
+   ],
+   [
+    "has been teaching … when he decided",
+    "had been teaching … when he decided"
+   ]
+  ],
+  "mind": "since باب الدخول، و for طول الطريق، وأنت للحين تمشي."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "since ← have / has been + ing",
+   "how": "شفتي since + بداية؟ اختاري have / has been + ing.",
+   "test": "جربته على 10 أسئلة أزمنة فيها since. نجح في 10.",
+   "except": []
+  },
+  {
+   "key": "T2",
+   "name": "for + مدة والكلام الحين ← have been + ing",
+   "how": "for + مدة، وما فيه when أو before بعدها؟ have / has been + ing.",
+   "test": "جربته على 16 سؤال. نجح في 14.",
+   "except": [
+    "مع النفي (still، for a week) ← hasn't + V3 (سؤالين)."
+   ]
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: since",
+   "qs": [
+    {
+     "id": "ppc63",
+     "stem": "I ……………in this company since 2009.",
+     "opts": [
+      "work",
+      "am working",
+      "have been working",
+      "had worked"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       2,
+       83
+      ]
+     ],
+     "err": false,
+     "clue": "since 2009",
+     "why": "since + بداية، والشغل للحين: have been working.",
+     "mind": "since = من يوم وللحين.",
+     "tr": "أشتغل في هالشركة من 2009.",
+     "simple": "الشغل بدأ 2009 وللحين مستمر. مثال: I have been living here since 2015.",
+     "wrong": {
+      "0": "work عادة.",
+      "1": "am working الحين بس.",
+      "3": "had worked ماضي."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ppc470",
+     "stem": "Mrs. Carter …………. English literature since 1995.",
+     "opts": [
+      "taught",
+      "was teaching",
+      "has been teaching",
+      "had been teaching"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       13,
+       84
+      ]
+     ],
+     "err": false,
+     "clue": "since 1995",
+     "why": "since + سنة، والتدريس للحين: has been teaching.",
+     "mind": "Mrs. Carter مفرد = has been.",
+     "tr": "مسز كارتر تدرّس أدب إنجليزي من 1995.",
+     "simple": "since تبي has been + ing. والفاعل مفرد: has. مثال: She has been working since 2010.",
+     "wrong": {
+      "0": "taught ماضي خلص.",
+      "1": "was teaching ماضي.",
+      "3": "had been teaching قبل حدث ماضي."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ppc544",
+     "stem": "Dave ...................... in the library since early this morning.",
+     "opts": [
+      "read",
+      "was reading",
+      "has been reading",
+      "had been reading"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       15,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "since early this morning",
+     "why": "بدأ الصبح وللحين بالمكتبة: has been reading.",
+     "mind": "since this morning = من الصبح لين الحين.",
+     "tr": "ديف يقرأ في المكتبة من بدري الصبح.",
+     "simple": "since + الصبح، والقراءة للحين. مثال: He has been sleeping since noon.",
+     "wrong": {
+      "0": "read ما يبين الاستمرار.",
+      "1": "was reading ماضي.",
+      "3": "had been reading قبل حدث ماضي."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ppc626",
+     "stem": "Linda ….....… books since she was three years old.",
+     "opts": [
+      "read",
+      "was reading",
+      "has been reading",
+      "had been reading"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       17,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "since she was three",
+     "why": "since + بداية من عمر 3: has been reading.",
+     "mind": "since she was = من يوم كانت.",
+     "tr": "ليندا تقرأ كتب من يوم عمرها ثلاث سنين.",
+     "simple": "since she was three = البداية. والقراءة للحين. مثال: I have been swimming since I was five.",
+     "wrong": {
+      "0": "read ما يبين الاستمرار.",
+      "1": "was reading ماضي.",
+      "3": "had been reading قبل حدث ماضي."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ppc1029",
+     "stem": "Jane …… physics since she was 15 years old. She is really knowledgeable.",
+     "opts": [
+      "had been studying",
+      "has been studying",
+      "was studying",
+      "studied"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       27,
+       93
+      ]
+     ],
+     "err": false,
+     "clue": "since she was 15",
+     "why": "since + بداية، وhe is الحين: has been studying.",
+     "mind": "She is الحين = has been، مو had been.",
+     "tr": "جين تدرس فيزياء من يوم عمرها 15. هي فاهمة مرة.",
+     "simple": "الجملة الثانية is مضارع، فالأولى has been + ing. مثال: He has been playing since he was ten.",
+     "wrong": {
+      "0": "had been studying يبي حدث ماضي.",
+      "2": "was studying ماضي.",
+      "3": "studied ماضي خلص."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ppc337",
+     "stem": "Has anyone seen Chris recently? I ……………. to contact him since last Monday.",
+     "opts": [
+      "try",
+      "am trying",
+      "have been trying",
+      "had tried"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       10,
+       71
+      ]
+     ],
+     "err": false,
+     "clue": "since last Monday",
+     "why": "since + يوم، والمحاولة للحين: have been trying.",
+     "mind": "since last Monday = من الاثنين وللحين.",
+     "tr": "أحد شاف كريس مؤخرًا؟ لي من الاثنين أحاول أتواصل معه.",
+     "simple": "last Monday هنا بداية بعد since، مو وقت خلص. مثال: I have been calling her since Friday.",
+     "wrong": {
+      "0": "try عادة.",
+      "1": "am trying الحين بس.",
+      "3": "had tried ماضي."
+     },
+     "trick": "T1",
+     "note": "هنا last Monday بعد since، فما تعني الماضي البسيط."
+    },
+    {
+     "id": "ppc660",
+     "stem": "I ………………. nonstop since this morning. I'm starting to feel tired.",
+     "opts": [
+      "study",
+      "had studied",
+      "am studying",
+      "have been studying"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       18,
+       83
+      ]
+     ],
+     "err": false,
+     "clue": "since this morning",
+     "why": "المذاكرة من الصبح وللحين: have been studying.",
+     "mind": "تعبان الحين = نتيجة مدة طويلة.",
+     "tr": "أذاكر بدون وقفة من الصبح. بديت أتعب.",
+     "simple": "since + الصبح. والجملة الثانية I'm مضارع. مثال: I have been working since 8.",
+     "wrong": {
+      "0": "study عادة.",
+      "1": "had studied ماضي.",
+      "2": "am studying الحين بس."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ppc842",
+     "stem": "I ………………… without a break since six o'clock this morning.",
+     "opts": [
+      "study",
+      "am studying",
+      "have been studying",
+      "had studied"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       23,
+       66
+      ]
+     ],
+     "err": false,
+     "clue": "since six o'clock",
+     "why": "since + ساعة، والمذاكرة للحين: have been studying.",
+     "mind": "since + وقت = have been + ing.",
+     "tr": "أذاكر بدون راحة من الساعة ست الصبح.",
+     "simple": "since six o'clock = البداية. مثال: She has been cooking since five.",
+     "wrong": {
+      "0": "study عادة.",
+      "1": "am studying الحين بس.",
+      "3": "had studied ماضي."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ppc908",
+     "stem": "Mom: George! I………. for you since 5:00 to help me. George: sorry, mom I was in the basement.",
+     "opts": [
+      "Have been looking",
+      "Am looking",
+      "Looking",
+      "look"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       24,
+       92
+      ]
+     ],
+     "err": false,
+     "clue": "since 5:00",
+     "why": "since + ساعة: Have been looking.",
+     "mind": "أدورك من خمس = have been + ing.",
+     "tr": "الأم: جورج! أدورك من الساعة خمس عشان تساعدني. جورج: آسف يمه، كنت بالقبو.",
+     "simple": "since 5:00 = البداية، والتدوير للحين. مثال: I have been looking for you since noon.",
+     "wrong": {
+      "1": "Am looking الحين بس.",
+      "2": "Looking ناقصة.",
+      "3": "look عادة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ppc1550",
+     "stem": "Where did I put my phone? I …………… for it since 2 o’clock.",
+     "opts": [
+      "look",
+      "am looking",
+      "have been looking",
+      "had looked"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       41,
+       71
+      ]
+     ],
+     "err": false,
+     "clue": "since 2 o'clock",
+     "why": "since + ساعة، والتدوير للحين: have been looking.",
+     "mind": "أدور من ثنتين = have been + ing.",
+     "tr": "وين حطيت جوالي؟ أدوره من الساعة ثنتين.",
+     "simple": "Where did I put ماضي، بس التدوير مستمر للحين. مثال: I have been searching since 3.",
+     "wrong": {
+      "0": "look عادة.",
+      "1": "am looking الحين بس.",
+      "3": "had looked ماضي."
+     },
+     "trick": "T1"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: for + مدة",
+   "qs": [
+    {
+     "id": "ppc455",
+     "stem": "Helen and Mary………………. for me for the past two hours.",
+     "opts": [
+      "waits",
+      "is waiting",
+      "has waited",
+      "have been waiting"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       13,
+       69
+      ]
+     ],
+     "err": false,
+     "clue": "for the past two hours",
+     "why": "for + مدة، والفاعل اثنين: have been waiting.",
+     "mind": "Helen and Mary = جمع = have.",
+     "tr": "هيلين وماري ينتظروني من ساعتين.",
+     "simple": "for the past two hours = مدة لين الحين. مثال: They have been playing for an hour.",
+     "wrong": {
+      "0": "waits مفرد وعادة.",
+      "1": "is waiting مفرد.",
+      "2": "has waited مفرد."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ppc1475",
+     "stem": "You are very late, Matt. We ............. for you for over an hour.",
+     "opts": [
+      "are waiting",
+      "have been waiting",
+      "had waited",
+      "waited"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       39,
+       76
+      ]
+     ],
+     "err": false,
+     "clue": "for over an hour",
+     "why": "Matt تأخر، والانتظار للحين: have been waiting.",
+     "mind": "You are late = الانتظار للحين.",
+     "tr": "تأخرت مرة يا مات. ننتظرك من أكثر من ساعة.",
+     "simple": "are مضارع، والمدة for over an hour. مثال: We have been waiting for ages.",
+     "wrong": {
+      "0": "are waiting ما يبين المدة.",
+      "2": "had waited ماضي.",
+      "3": "waited ماضي خلص."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ppc1001",
+     "stem": "Muna …… for Lisa to finish her exam for two hours.",
+     "opts": [
+      "has been waiting",
+      "had waited",
+      "is waiting",
+      "waits"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       27,
+       65
+      ]
+     ],
+     "err": false,
+     "clue": "for two hours",
+     "why": "for + مدة، وMuna مفرد: has been waiting.",
+     "mind": "Muna = has.",
+     "tr": "منى تنتظر ليزا تخلص اختبارها من ساعتين.",
+     "simple": "for two hours = مدة لين الحين. مثال: She has been studying for two hours.",
+     "wrong": {
+      "1": "had waited ماضي.",
+      "2": "is waiting ما يبين المدة.",
+      "3": "waits عادة."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ppc955",
+     "stem": "It is 3 pm, and I ..................... for Peter for over 30 minutes.",
+     "opts": [
+      "Wait",
+      "Am waiting",
+      "had waited",
+      "Have been waiting"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       25,
+       99
+      ]
+     ],
+     "err": false,
+     "clue": "It is 3 pm … for over 30 minutes",
+     "why": "It is = الحين، والانتظار من نص ساعة: Have been waiting.",
+     "mind": "It is + for = have been + ing.",
+     "tr": "الساعة 3 العصر، وأنا أنتظر بيتر من أكثر من نص ساعة.",
+     "simple": "It is 3 pm تقول الحين. والمدة for. مثال: It is late, and I have been working for hours.",
+     "wrong": {
+      "0": "Wait عادة.",
+      "1": "Am waiting ما يبين المدة.",
+      "2": "had waited ماضي."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ppc480",
+     "stem": "I ……… for the lecture to start for almost an hour. I don't know why it is delayed.",
+     "opts": [
+      "wait",
+      "am waiting",
+      "have been waiting",
+      "had waited"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       14,
+       64
+      ]
+     ],
+     "err": false,
+     "clue": "for almost an hour … I don't know",
+     "why": "للحين ما بدأت المحاضرة، والانتظار مستمر: have been waiting.",
+     "mind": "المحاضرة متأخرة الحين = الانتظار للحين.",
+     "tr": "لي تقريبًا ساعة أنتظر المحاضرة تبدأ. ما أدري ليش متأخرة.",
+     "simple": "الجملة الثانية don't know مضارع. مثال: I have been waiting for an hour.",
+     "wrong": {
+      "0": "wait عادة.",
+      "1": "am waiting ما يبين المدة.",
+      "3": "had waited ماضي."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ppc590",
+     "stem": "We………..in the hot sun for nearly an hour and the bus still has not come.",
+     "opts": [
+      "waited",
+      "are waiting",
+      "were waiting",
+      "have been waiting"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       16,
+       93
+      ]
+     ],
+     "err": false,
+     "clue": "for nearly an hour … still has not come",
+     "why": "الباص للحين ما جا، فالانتظار مستمر: have been waiting.",
+     "mind": "still has not = للحين، فالانتظار للحين.",
+     "tr": "لنا تقريبًا ساعة ننتظر تحت الشمس، والباص للحين ما جا.",
+     "simple": "has not come مضارع تام، فالانتظار للحين. مثال: We have been sitting here for an hour.",
+     "wrong": {
+      "0": "waited ماضي خلص.",
+      "1": "are waiting ما يبين المدة.",
+      "2": "were waiting ماضي."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ppc463",
+     "stem": "We …………….. for the results on our final exam for four days now.",
+     "opts": [
+      "have been waiting",
+      "had waited",
+      "are waiting",
+      "wait"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       13,
+       77
+      ]
+     ],
+     "err": false,
+     "clue": "for four days now",
+     "why": "for + now = للحين: have been waiting.",
+     "mind": "now في الآخر = للحين مستمر.",
+     "tr": "لنا أربع أيام ننتظر نتايج الاختبار النهائي.",
+     "simple": "for four days now = مدة لين الحين. مثال: I have been sick for three days now.",
+     "wrong": {
+      "1": "had waited ماضي.",
+      "2": "are waiting ما يبين المدة.",
+      "3": "wait عادة."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ppc111",
+     "stem": "The students ………….… a new way to process water for six months now.",
+     "opts": [
+      "have been developing",
+      "has developed",
+      "is developing",
+      "develops"
+     ],
+     "ans": 0,
+     "count": 2,
+     "refs": [
+      [
+       3,
+       91
+      ],
+      [
+       23,
+       86
+      ]
+     ],
+     "err": false,
+     "clue": "for six months now",
+     "why": "for + now، والطلاب جمع: have been developing.",
+     "mind": "students = جمع = have.",
+     "tr": "الطلاب لهم ست شهور يطورون طريقة جديدة لمعالجة الماي.",
+     "simple": "for six months now = للحين مستمر. والفاعل جمع. مثال: They have been building it for a year.",
+     "wrong": {
+      "1": "has developed مفرد، وما يبين المدة.",
+      "2": "is developing مفرد.",
+      "3": "develops مفرد وعادة."
+     },
+     "trick": "T2",
+     "note": "في نموذج 23 الخيارات مرتبة أو مكتوبة بشكل ثاني، والجواب نفسه."
+    },
+    {
+     "id": "ppc864",
+     "stem": "I'm ready to submit my term paper. I …… on it for a month.",
+     "opts": [
+      "have been working",
+      "had worked",
+      "am working",
+      "work"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       23,
+       88
+      ]
+     ],
+     "err": false,
+     "clue": "for a month … I'm ready",
+     "why": "اشتغلت عليه شهر لين الحين: have been working.",
+     "mind": "I'm ready = النتيجة الحين بعد مدة.",
+     "tr": "أنا جاهز أسلم بحثي. لي شهر أشتغل عليه.",
+     "simple": "I'm ready مضارع، والشغل مدة لين الحين. مثال: I have been training for months.",
+     "wrong": {
+      "1": "had worked ماضي.",
+      "2": "am working ما يبين المدة.",
+      "3": "work عادة."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ppc1594",
+     "stem": "My parents……………. at the university for 15 years. They both love their jobs.",
+     "opts": [
+      "have teach",
+      "were teaching",
+      "were being teach",
+      "have been teaching"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       42,
+       75
+      ]
+     ],
+     "err": false,
+     "clue": "for 15 years … They both love",
+     "why": "love مضارع، والتدريس للحين: have been teaching.",
+     "mind": "They love الحين = have been، مو were.",
+     "tr": "أهلي يدرّسون في الجامعة من 15 سنة. الاثنين يحبون شغلهم.",
+     "simple": "الجملة الثانية love مضارع، فالأولى للحين. مثال: They have been working there for years.",
+     "wrong": {
+      "0": "have teach غلط، تبي V3 أو been + ing.",
+      "1": "were teaching ماضي.",
+      "2": "were being teach غلط."
+     },
+     "trick": "T2"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "دفعة 3: انتبهي للمعنى",
+   "qs": [
+    {
+     "id": "ppc429",
+     "stem": "Wow. It's 10 a.m. already! I ………. for over 10 hours.",
+     "opts": [
+      "sleep",
+      "am sleeping",
+      "have been sleeping",
+      "have slept"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       12,
+       83
+      ]
+     ],
+     "err": false,
+     "clue": "It's 10 a.m. already … for over 10 hours",
+     "why": "الحين 10، والنوم من 10 ساعات: have been sleeping.",
+     "mind": "already + الساعة = الحين.",
+     "tr": "واو، الساعة صارت 10 الصبح! لي أكثر من 10 ساعات نايم.",
+     "simple": "It's 10 a.m. = الحين. والمدة for over 10 hours. مثال: I have been sleeping for hours.",
+     "wrong": {
+      "0": "sleep عادة.",
+      "1": "am sleeping ما يبين المدة.",
+      "3": "have slept أقل مناسبة للمدة المستمرة."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ppc468",
+     "stem": "She must be ready for her exam; she ……….. for weeks.",
+     "opts": [
+      "has studied",
+      "has been studying",
+      "studied",
+      "is studying"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       13,
+       82
+      ]
+     ],
+     "err": false,
+     "clue": "for weeks",
+     "why": "مذاكرة أسابيع لين الحين: has been studying.",
+     "mind": "must be ready = النتيجة الحين.",
+     "tr": "أكيد إنها جاهزة لاختبارها؛ لها أسابيع تذاكر.",
+     "simple": "for weeks = مدة طويلة لين الحين. مثال: He has been practicing for weeks.",
+     "wrong": {
+      "0": "has studied ممكن، بس المدة تبي ing.",
+      "2": "studied ماضي خلص.",
+      "3": "is studying ما يبين المدة."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ppc471",
+     "stem": "Mr. Smith ……………….. a book a week for 25 years.",
+     "opts": [
+      "had been reading",
+      "has been reading",
+      "was reading",
+      "has reading"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       13,
+       85
+      ]
+     ],
+     "err": false,
+     "clue": "for 25 years",
+     "why": "عادة مستمرة من 25 سنة: has been reading.",
+     "mind": "a week for 25 years = عادة طويلة للحين.",
+     "tr": "مستر سميث يقرأ كتاب كل أسبوع من 25 سنة.",
+     "simple": "for 25 years = مدة لين الحين. مثال: She has been running every day for years.",
+     "wrong": {
+      "0": "had been reading قبل حدث ماضي.",
+      "2": "was reading ماضي.",
+      "3": "has reading غلط، تبي been."
+     },
+     "trick": "T2"
+    }
+   ]
+  }
+ ]
+}

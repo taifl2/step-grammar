@@ -1,0 +1,728 @@
+{
+ "slug": "future",
+ "title": "المستقبل",
+ "en": "Future (will / going to)",
+ "family": "الأزمنة",
+ "stats": {
+  "total": 22,
+  "unique": 15,
+  "models": 17
+ },
+ "lesson": [
+  {
+   "t": "الفكرة",
+   "lines": [
+    "المستقبل لشي بيصير بعدين.",
+    "will لقرار أو توقع، و going to لخطة أو شي باين."
+   ],
+   "ex": "{Name} <b class=\"v\">will travel</b> <b class=\"k\">tomorrow</b>.",
+   "ar": "{name} {بتسافر|بيسافر} بكرة.",
+   "check": {
+    "q": "The match ____ at 9 tonight.",
+    "opts": [
+     "started",
+     "will start",
+     "has started",
+     "starting"
+    ],
+    "ans": 1,
+    "why": "tonight لسا ما صار: will start."
+   },
+   "video": {
+    "id": "7NOl16Sfp3Y",
+    "t": 330,
+    "title": "المستقبل (ستيب بدون تعقيد)"
+   }
+  },
+  {
+   "t": "الشكل",
+   "lines": [
+    "will + V1 مع الكل. و am / is / are + going to + V1.",
+    "نفي: won't + V1."
+   ],
+   "ex": "I <b class=\"v\">will go</b>. I <b class=\"v\">won't go</b>. I <b class=\"v\">am going to go</b>.",
+   "ar": "بروح. ما بروح. ناوي أروح.",
+   "check": {
+    "q": "We ____ visit our grandma next week.",
+    "opts": [
+     "is going to",
+     "are going to",
+     "going",
+     "will to"
+    ],
+    "ans": 1,
+    "why": "we تاخذ are: are going to."
+   }
+  },
+  {
+   "t": "الكلمات الدليل",
+   "lines": [
+    "tomorrow، next week، soon، in 2 hours = مستقبل.",
+    "by then و by the end of = will have + V3."
+   ],
+   "chips": [
+    "tomorrow",
+    "next week",
+    "soon",
+    "in 2 hours",
+    "by then",
+    "by the end of"
+   ],
+   "ex": "By next year, {Name} <b class=\"v\">will have finished</b> university.",
+   "ar": "السنة الجاية {بتكون مخلصة|بيكون مخلص} الجامعة.",
+   "check": {
+    "q": "By 10 pm, I ____ my homework.",
+    "opts": [
+     "will finish",
+     "will have finished",
+     "finished",
+     "have finished"
+    ],
+    "ans": 1,
+    "why": "by + وقت = خط النهاية: will have finished."
+   },
+   "video": {
+    "id": "7NOl16Sfp3Y",
+    "t": 828,
+    "title": "المستقبل التام (ستيب بدون تعقيد)"
+   }
+  },
+  {
+   "t": "الفخاخ",
+   "lines": [
+    "will ما بعدها to: will meet، مو will to meet.",
+    "were about to + V1 = كان على وشك، وشي قطعه."
+   ],
+   "ex": "We <b class=\"v\">were about to</b> leave when it <b class=\"v\">rained</b>.",
+   "ar": "كنا على وشك نطلع لما مطرت.",
+   "check": {
+    "q": "I will ____ you later.",
+    "opts": [
+     "to call",
+     "call",
+     "calling",
+     "called"
+    ],
+    "ans": 1,
+    "why": "بعد will الفعل أصلي بدون to."
+   }
+  },
+  {
+   "t": "الفرق بين أنواع المستقبل",
+   "lines": [
+    "المستقبل له 4 أشكال في الملف.",
+    "كل واحد له شغلة:"
+   ],
+   "pairs": [
+    [
+     "will + V1",
+     "يصير بعدين"
+    ],
+    [
+     "will be + ing",
+     "شغال في لحظة بالمستقبل"
+    ],
+    [
+     "will have + V3",
+     "يخلص قبل وقت بالمستقبل"
+    ],
+    [
+     "were about to",
+     "كان بيصير بالماضي"
+    ]
+   ],
+   "ex": "At 8 tomorrow, {Name} <b class=\"v\">will be sleeping</b>.",
+   "ar": "بكرة الساعة 8 {بتكون نايمة|بيكون نايم}.",
+   "check": {
+    "q": "This time tomorrow, I ____ on the plane.",
+    "opts": [
+     "will fly",
+     "will be flying",
+     "fly",
+     "flew"
+    ],
+    "ans": 1,
+    "why": "لحظة بالمستقبل والحدث شغال: will be flying."
+   }
+  }
+ ],
+ "review": {
+  "rule": "شي بيصير بعدين.",
+  "formula": "I <b class=\"v\">will go</b> · I <b class=\"v\">won't go</b> · I <b class=\"v\">am going to go</b>",
+  "see": [
+   [
+    "tomorrow / soon / at 11 pm / in 45 minutes",
+    "will أو going to",
+    "11/11"
+   ],
+   [
+    "by then / by the end of",
+    "will have + V3",
+    "4/4"
+   ],
+   [
+    "at 6 pm / this time next week (شغال)",
+    "will be + ing",
+    "3/3"
+   ],
+   [
+    "___ + V1 when + V2 فجأة",
+    "were about to",
+    "3/3"
+   ]
+  ],
+  "traps": [
+   [
+    "will to meet",
+    "will meet"
+   ],
+   [
+    "I going to",
+    "I am going to"
+   ],
+   [
+    "By the end, I will save",
+    "By the end, I will have saved"
+   ]
+  ],
+  "mind": "will سهم للأمام، و by the end خط النهاية: will have."
+ },
+ "tricks": [
+  {
+   "key": "T4",
+   "name": "وقت مستقبل ← will أو going to",
+   "how": "tomorrow أو soon أو at + ساعة جاية أو in + مدة؟ اختاري will أو going to.",
+   "test": "جربته على 11 سؤال في الملف. نجح في 11.",
+   "except": []
+  },
+  {
+   "key": "T1",
+   "name": "by then / by the end of ← will have + V3",
+   "how": "by + وقت بالمستقبل، أو مدة بتكمل؟ will have + V3.",
+   "test": "جربته على 4 أسئلة. نجح في 4.",
+   "except": [
+    "by this time next week + حدث شغال ← will be + ing."
+   ]
+  },
+  {
+   "key": "T2",
+   "name": "لحظة بالمستقبل والحدث شغال ← will be + ing",
+   "how": "at 6 pm أو this time next week أو when you arrive؟ will be + ing.",
+   "test": "جربته على 3 أسئلة. نجح في 3.",
+   "except": []
+  },
+  {
+   "key": "T3",
+   "name": "___ + V1 when + V2 فجأة ← were about to",
+   "how": "بعد الفراغ فعل أصلي، وبعدها when + حدث ماضي؟ were about to.",
+   "test": "جربته على 3 أسئلة. نجح في 3.",
+   "except": []
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: will و going to",
+   "qs": [
+    {
+     "id": "fut239",
+     "stem": "Now it is 10:00 PM. The train ..................... at 11:00 pm",
+     "opts": [
+      "arriving",
+      "arrived",
+      "has arrived",
+      "will arrive"
+     ],
+     "ans": 3,
+     "count": 7,
+     "refs": [
+      [
+       7,
+       62
+      ],
+      [
+       21,
+       67
+      ],
+      [
+       33,
+       null
+      ],
+      [
+       36,
+       null
+      ],
+      [
+       37,
+       null
+      ],
+      [
+       38,
+       null
+      ],
+      [
+       39,
+       62
+      ]
+     ],
+     "err": false,
+     "clue": "Now it is 10 … at 11:00 pm",
+     "why": "الساعة 10، والقطار 11: will arrive.",
+     "mind": "بعد ساعة = لسا ما صار = will.",
+     "tr": "الحين الساعة 10 بالليل. القطار بيوصل الساعة 11.",
+     "simple": "Now it is 10 = الحين. والوصول 11 = بعدين. مثال: It is 5 now. The shop will close at 6.",
+     "wrong": {
+      "0": "arriving ناقصة.",
+      "1": "arrived ماضي، وللحين ما صارت 11.",
+      "2": "has arrived يعني وصل خلاص."
+     },
+     "trick": "T4"
+    },
+    {
+     "id": "fut809",
+     "stem": "The second half has already begun, so the game………in about 45 minutes",
+     "opts": [
+      "finish",
+      "finished",
+      "will finish",
+      "has been finished"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       22,
+       73
+      ]
+     ],
+     "err": false,
+     "clue": "in about 45 minutes",
+     "why": "in + مدة = بعد 45 دقيقة: will finish.",
+     "mind": "in 45 minutes = بعد، مو خلال.",
+     "tr": "الشوط الثاني بدأ، فالمباراة بتخلص بعد 45 دقيقة تقريبًا.",
+     "simple": "in + وقت هنا تعني بعد. مثال: I will be there in ten minutes.",
+     "wrong": {
+      "0": "finish بدون will ناقصة.",
+      "1": "finished ماضي.",
+      "3": "has been finished مجهول."
+     },
+     "trick": "T4"
+    },
+    {
+     "id": "fut164",
+     "stem": "I think I…………. take an English course next summer.",
+     "opts": [
+      "will",
+      "have",
+      "going to",
+      "might to"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       5,
+       67
+      ]
+     ],
+     "err": false,
+     "clue": "I think … next summer",
+     "why": "I think + توقع لبعدين: will.",
+     "mind": "I think = will.",
+     "tr": "أظن بآخذ كورس إنجليزي الصيف الجاي.",
+     "simple": "I think + قرار أو توقع = will. مثال: I think it will rain.",
+     "wrong": {
+      "1": "have take غلط.",
+      "2": "going to تبي am قبلها.",
+      "3": "might to غلط، might ما بعدها to."
+     },
+     "trick": "T4"
+    },
+    {
+     "id": "fut189",
+     "stem": "Mona and I ………….. up at my house tomorrow.",
+     "opts": [
+      "will to meet",
+      "are going to meet",
+      "be meeting",
+      "meeting"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       5,
+       92
+      ]
+     ],
+     "err": false,
+     "clue": "tomorrow",
+     "why": "خطة لبكرة، والفاعل اثنين: are going to meet.",
+     "mind": "Mona and I = we = are going to.",
+     "tr": "أنا ومنى بنتلاقى في بيتي بكرة.",
+     "simple": "going to لخطة متفقين عليها. ومع we نقول are. مثال: We are going to travel next week.",
+     "wrong": {
+      "0": "will to meet غلط، will ما بعدها to.",
+      "2": "be meeting ناقصة.",
+      "3": "meeting ناقصة."
+     },
+     "trick": "T4"
+    },
+    {
+     "id": "fut1097",
+     "stem": "It’s 8:14, and the boat leaves at 8:15. The boat ……… soon.",
+     "opts": [
+      "has left",
+      "was leaving",
+      "has been leaving",
+      "is going to leave"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       29,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "It's 8:14 … leaves at 8:15",
+     "why": "باقي دقيقة، والمغادرة باينة: is going to leave.",
+     "mind": "شي باين بيصير = going to.",
+     "tr": "الساعة 8:14، والقارب يمشي 8:15. القارب بيمشي بعد شوي.",
+     "simple": "لما الدليل قدامك إن الشي بيصير، نقول going to. مثال: Look at the clouds! It is going to rain.",
+     "wrong": {
+      "0": "has left يعني مشى خلاص.",
+      "1": "was leaving ماضي.",
+      "2": "has been leaving غلط."
+     },
+     "trick": "T4"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: by و لحظة بالمستقبل",
+   "qs": [
+    {
+     "id": "fut166",
+     "stem": "By this time next week, I…………. on a beach in Malaysia.",
+     "opts": [
+      "relax",
+      "will relax",
+      "am relaxing",
+      "will be relaxing"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       5,
+       69
+      ]
+     ],
+     "err": false,
+     "clue": "By this time next week",
+     "why": "لحظة في المستقبل، والاسترخاء شغال: will be relaxing.",
+     "mind": "this time next week = بتكون في نص الحدث.",
+     "tr": "بنفس هالوقت الأسبوع الجاي، بكون مسترخي على شاطئ في ماليزيا.",
+     "simple": "نتخيل لحظة بالمستقبل والحدث شغال فيها. مثال: Tomorrow at 9, I will be studying.",
+     "wrong": {
+      "0": "relax عادة.",
+      "1": "will relax ما يبين إنه وقتها شغال.",
+      "2": "am relaxing الحين."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "fut1482",
+     "stem": "I might need your help later on today. What..............at 6 pm?",
+     "opts": [
+      "will you be doing",
+      "will you do",
+      "do you do",
+      "have you been doing"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       39,
+       83
+      ]
+     ],
+     "err": false,
+     "clue": "at 6 pm",
+     "why": "وقت معين بالمستقبل، والسؤال عن شي شغال: will you be doing.",
+     "mind": "at 6 pm بكرة = وش بتكون تسوي وقتها؟",
+     "tr": "يمكن أحتاج مساعدتك بعدين اليوم. وش بتكون تسوي الساعة 6؟",
+     "simple": "نسأل عن لحظة بالمستقبل: will you be + ing. مثال: What will you be doing at 9 tonight?",
+     "wrong": {
+      "1": "will you do يسأل عن قرار.",
+      "2": "do you do عادة.",
+      "3": "have you been doing عن مدة لين الحين."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "fut30",
+     "stem": "All of your travel plans have been made. When you arrive, someone ............. for you at the airport.",
+     "opts": [
+      "waits",
+      "will wait",
+      "is waiting",
+      "will be waiting"
+     ],
+     "ans": 3,
+     "count": 2,
+     "refs": [
+      [
+       1,
+       null
+      ],
+      [
+       30,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "When you arrive",
+     "why": "لما توصل، أحد بيكون واقف ينتظرك: will be waiting.",
+     "mind": "بيكون ينتظر قبل ما توصل وبعدها.",
+     "tr": "كل ترتيبات سفرك جاهزة. لما توصل، بيكون فيه أحد ينتظرك في المطار.",
+     "simple": "الانتظار بيكون شغال لحظة وصولك. مثال: When you come, I will be cooking.",
+     "wrong": {
+      "0": "waits عادة.",
+      "1": "will wait ممكن، بس ما يبين إنه بيكون شغال.",
+      "2": "is waiting الحين."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "fut903",
+     "stem": "If you want to see your writing grades, come by ray office tomorrow morning. I………………your essays by then.",
+     "opts": [
+      "mark",
+      "am marking",
+      "have marked",
+      "will have marked"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       24,
+       87
+      ]
+     ],
+     "err": false,
+     "clue": "by then",
+     "why": "التصحيح بيخلص قبل بكرة الصبح: will have marked.",
+     "mind": "by then = خط النهاية = will have.",
+     "tr": "إذا تبي تشوف درجات الكتابة، تعال مكتبي بكرة الصبح. بكون صححت مقالاتكم وقتها.",
+     "simple": "by then = قبل ذاك الوقت. الحدث يخلص قبله. مثال: By Friday, I will have finished.",
+     "wrong": {
+      "0": "mark عادة.",
+      "1": "am marking الحين.",
+      "2": "have marked خلص الحين، والكلام عن بكرة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "fut1216",
+     "stem": "By the end of the month, I ……......… 30,000 SAR- enough to buy my first car.",
+     "opts": [
+      "will be saving",
+      "will have saved",
+      "am about to save",
+      "am going to be saved"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       32,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "By the end of the month",
+     "why": "بيجمع المبلغ قبل آخر الشهر: will have saved.",
+     "mind": "by the end of = will have + V3.",
+     "tr": "بنهاية الشهر بكون جمعت 30 ألف ريال، تكفي أشتري أول سيارة.",
+     "simple": "by the end of + وقت = الحدث يخلص قبله. مثال: By the end of the year, she will have graduated.",
+     "wrong": {
+      "0": "will be saving ما يبين إنه خلص.",
+      "2": "am about to save يعني على وشك الحين.",
+      "3": "am going to be saved مجهول."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "fut985",
+     "stem": "If Mr. Carter stays for one more year, he ............. at this university for 30 years.",
+     "opts": [
+      "will have be taught",
+      "will teach",
+      "will have taught",
+      "will be teach"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       26,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "for one more year … for 30 years",
+     "why": "بعد سنة يكمل 30 سنة: will have taught.",
+     "mind": "مدة بتكمل في المستقبل = will have.",
+     "tr": "إذا مستر كارتر قعد سنة زيادة، بيكون درّس في هالجامعة 30 سنة.",
+     "simple": "يكمل المدة في نقطة بالمستقبل. مثال: Next month, we will have lived here for 10 years.",
+     "wrong": {
+      "0": "will have be taught غلط.",
+      "1": "will teach ما يبين إنه بيكمل المدة.",
+      "3": "will be teach غلط."
+     },
+     "trick": "T1"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "دفعة 3: were about to",
+   "qs": [
+    {
+     "id": "fut1210",
+     "stem": "Mohammad and I ……...…… leave when the boss suddenly walked into our office.",
+     "opts": [
+      "would have",
+      "were about to",
+      "were going",
+      "would be to"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       32,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "when the boss suddenly walked",
+     "why": "كانوا على وشك يطلعون، والمدير دخل: were about to.",
+     "mind": "about to = على وشك، والوشك انقطع.",
+     "tr": "أنا ومحمد كنا على وشك نطلع لما المدير دخل مكتبنا فجأة.",
+     "simple": "were about to + V1 = كان بيصير بعد لحظة. مثال: I was about to call you when you came.",
+     "wrong": {
+      "0": "would have ما يناسب.",
+      "2": "were going ناقصة، تبي to.",
+      "3": "would be to غلط."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "fut1525",
+     "stem": "Bob and Attia…………….eat dinner when the police arrived.",
+     "opts": [
+      "would have",
+      "were about to",
+      "were going",
+      "would be to"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       40,
+       86
+      ]
+     ],
+     "err": false,
+     "clue": "when the police arrived",
+     "why": "كانوا على وشك ياكلون، والشرطة وصلت: were about to.",
+     "mind": "about to + فجأة = انقطع.",
+     "tr": "بوب وعطية كانوا على وشك يتعشون لما وصلت الشرطة.",
+     "simple": "نفس فكرة السؤال اللي قبله. مثال: We were about to eat when he knocked.",
+     "wrong": {
+      "0": "would have ما يناسب.",
+      "2": "were going ناقصة، تبي to.",
+      "3": "would be to غلط."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "fut1694",
+     "stem": "Eric and Susan………………..go for a walk when suddenly it started raining.",
+     "opts": [
+      "would have",
+      "were about to",
+      "were going",
+      "would be to"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       44,
+       35
+      ]
+     ],
+     "err": false,
+     "clue": "when suddenly it started raining",
+     "why": "كانوا على وشك يتمشون، والمطر بدأ: were about to.",
+     "mind": "suddenly قطعت الوشك.",
+     "tr": "إريك وسوزان كانوا على وشك يطلعون يتمشون لما فجأة بدأ المطر.",
+     "simple": "were about to + go. والمطر قطعهم. مثال: She was about to sleep when the phone rang.",
+     "wrong": {
+      "0": "would have ما يناسب.",
+      "2": "were going ناقصة، تبي to.",
+      "3": "would be to غلط."
+     },
+     "trick": "T3"
+    }
+   ]
+  },
+  {
+   "key": "two",
+   "title": "أسئلة فيها قاعدتين",
+   "qs": [
+    {
+     "id": "fut1145",
+     "stem": "By the end of the year, my new book .......................",
+     "opts": [
+      "will have been published",
+      "will have been publishing",
+      "are going to publish",
+      "are being published"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       30,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "By the end of the year",
+     "why": "الكتاب ينطبع قبل آخر السنة، وما ينشر نفسه: will have been published.",
+     "mind": "by the end + مجهول = will have been + V3.",
+     "tr": "بنهاية السنة بيكون كتابي الجديد انطبع.",
+     "simple": "الكتاب ما ينشر نفسه، فمبني للمجهول. مثال: By June, the house will have been built.",
+     "wrong": {
+      "1": "will have been publishing يعني الكتاب هو اللي ينشر.",
+      "2": "are going to publish جمع، والكتاب مفرد.",
+      "3": "are being published الحين وجمع."
+     },
+     "trick": "T1",
+     "second": "المبني للمجهول"
+    }
+   ]
+  }
+ ]
+}

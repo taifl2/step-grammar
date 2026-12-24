@@ -1,0 +1,893 @@
+{
+ "slug": "present-perfect",
+ "title": "المضارع التام",
+ "en": "Present Perfect",
+ "family": "الأزمنة",
+ "stats": {
+  "total": 25,
+  "unique": 20,
+  "models": 18
+ },
+ "lesson": [
+  {
+   "t": "الفكرة",
+   "lines": [
+    "المضارع التام لشي صار، وما يهمنا متى بالضبط.",
+    "المهم تجربته أو نتيجته الحين."
+   ],
+   "ex": "{Name} <b class=\"v\">has lost</b> {his} keys.",
+   "ar": "{name} {ضيعت مفاتيحها|ضيع مفاتيحه}، وللحين ضايعة.",
+   "check": {
+    "q": "{Name} ____ to Japan twice.",
+    "opts": [
+     "is",
+     "has been",
+     "goes",
+     "is going"
+    ],
+    "ans": 1,
+    "why": "twice = تجربة وعدد مرات: has been."
+   },
+   "video": {
+    "id": "7NOl16Sfp3Y",
+    "t": 655,
+    "title": "المضارع التام (ستيب بدون تعقيد)"
+   }
+  },
+  {
+   "t": "الشكل",
+   "lines": [
+    "have أو has + V3. و he / she / it ياخذ has.",
+    "نفي: hasn't + V3. سؤال: Have you + V3؟"
+   ],
+   "ex": "{He} <b class=\"v\">has finished</b>. {He} <b class=\"v\">hasn't finished</b>. <b class=\"v\">Has</b> {he} <b class=\"v\">finished</b>?",
+   "ar": "{خلصت|خلص}. ما {خلصت|خلص}. {خلصت|خلص}؟",
+   "check": {
+    "q": "They ____ their homework yet.",
+    "opts": [
+     "hasn't finished",
+     "haven't finished",
+     "didn't finished",
+     "don't finish"
+    ],
+    "ans": 1,
+    "why": "they جمع، و yet تبي haven't + V3."
+   }
+  },
+  {
+   "t": "الكلمات الدليل",
+   "lines": [
+    "just، yet، already، ever، never، before، lately = has + V3.",
+    "وعدد المرات: twice و three times."
+   ],
+   "chips": [
+    "just",
+    "yet",
+    "already",
+    "ever / never",
+    "before",
+    "lately",
+    "three times"
+   ],
+   "ex": "Have you <b class=\"k\">ever</b> <b class=\"v\">visited</b> Abha?",
+   "ar": "قد زرت أبها بحياتك؟",
+   "check": {
+    "q": "This is the best pizza I ____.",
+    "opts": [
+     "ever eat",
+     "have ever eaten",
+     "had ever eaten",
+     "am eating"
+    ],
+    "ans": 1,
+    "why": "the best + ever = have ever eaten."
+   }
+  },
+  {
+   "t": "الفخاخ",
+   "lines": [
+    "ago و last و yesterday تقفل الباب على has.",
+    "وإذا الجملة ماضي (knew)، has تصير had."
+   ],
+   "ex": "I <b class=\"v\">have seen</b> it before. I <b class=\"v\">saw</b> it <b class=\"k\">yesterday</b>.",
+   "ar": "شفته قبل. شفته أمس. أمس تقفل الباب على has.",
+   "check": {
+    "q": "We ____ him last week.",
+    "opts": [
+     "have met",
+     "met",
+     "meet",
+     "have been meeting"
+    ],
+    "ans": 1,
+    "why": "last week وقت خلص: met."
+   }
+  },
+  {
+   "t": "الفرق عن الأزمنة اللي تشبهه",
+   "lines": [
+    "أقرب 3 أزمنة للمضارع التام.",
+    "كل واحد له شغلة:"
+   ],
+   "pairs": [
+    [
+     "has + V3",
+     "صار، والنتيجة الحين"
+    ],
+    [
+     "V2",
+     "وقت معروف خلص"
+    ],
+    [
+     "has been + ing",
+     "بدأ وللحين مستمر"
+    ],
+    [
+     "had + V3",
+     "الأقدم بالماضي"
+    ]
+   ],
+   "ex": "{Name} <b class=\"v\">has read</b> the book three times.",
+   "ar": "{name} {قرت|قرا} الكتاب ثلاث مرات. عدد مرات = has + V3.",
+   "check": {
+    "q": "She ____ for two hours, and she is still reading.",
+    "opts": [
+     "has read",
+     "has been reading",
+     "read",
+     "had read"
+    ],
+    "ans": 1,
+    "why": "for + للحين مستمرة: has been reading."
+   }
+  }
+ ],
+ "review": {
+  "rule": "صار، وما يهمنا متى. المهم نتيجته الحين.",
+  "formula": "I <b class=\"v\">have finished</b> · I <b class=\"v\">haven't finished</b> · <b class=\"v\">Have</b> you <b class=\"v\">finished</b>?",
+  "see": [
+   [
+    "yet / still ___",
+    "hasn't + V3",
+    "4/4"
+   ],
+   [
+    "the best / the worst … ___",
+    "have ever + V3",
+    "3/3"
+   ],
+   [
+    "___ before. (والجملة الحين)",
+    "has never + V3",
+    "2/2"
+   ],
+   [
+    "three times",
+    "has + V3، مو ing",
+    "1/1"
+   ],
+   [
+    "just + الحين",
+    "has just + V3",
+    "4/4"
+   ]
+  ],
+  "traps": [
+   [
+    "has finished … ago",
+    "finished … ago"
+   ],
+   [
+    "I have see",
+    "I have seen"
+   ],
+   [
+    "knew we have met",
+    "knew we had met"
+   ]
+  ],
+  "mind": "has + V3 صورة لنتيجة: الحدث خلص، والنتيجة قدامك."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "yet أو still + نفي ← hasn't + V3",
+   "how": "شفتي yet في آخر الجملة، أو still قبل الفراغ؟ اختاري hasn't + V3.",
+   "test": "جربته على 4 أسئلة في الملف. نجح في 4.",
+   "except": []
+  },
+  {
+   "key": "T2",
+   "name": "the best / the worst + ever ← have ever + V3",
+   "how": "جملة فيها the best أو the worst والفراغ بعد I أو they؟ اختاري have ever + V3.",
+   "test": "جربته على 3 أسئلة. نجح في 3.",
+   "except": [
+    "إذا الجملة كلها ماضي، تصير had ever + V3."
+   ]
+  },
+  {
+   "key": "T3",
+   "name": "before في آخر الجملة ← has never + V3",
+   "how": "before في الآخر، والجملة الثانية مضارع؟ اختاري has never + V3.",
+   "test": "جربته على 4 أسئلة فيها before في آخرها. نجح في 2.",
+   "except": [
+    "لما الجملة ماضي (knew)، الجواب had + V3 (سؤالين)."
+   ]
+  },
+  {
+   "key": "T4",
+   "name": "just + الحين ← has just + V3",
+   "how": "خيار فيه has just + V3، والجملة عن الحين؟ اختاريه.",
+   "test": "جربته على 6 أسئلة خياراتها فيها just. نجح في 4.",
+   "except": [
+    "لما الجملة ماضي (rang / suddenly) الجواب ماضي مستمر (سؤالين)."
+   ]
+  },
+  {
+   "key": "T5",
+   "name": "عدد مرات ← has + V3",
+   "how": "three times أو twice؟ اختاري has + V3، مو has been + ing.",
+   "test": "جربته على سؤال واحد. نجح.",
+   "except": []
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: just و yet و still",
+   "qs": [
+    {
+     "id": "prp13",
+     "stem": "large box of dates ...... from my uncle.",
+     "opts": [
+      "have just arrived",
+      "has just arrived",
+      "having just arrived",
+      "just have arrived"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       1,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "just … from my uncle",
+     "why": "A large box مفرد، وjust قبل V3: has just arrived.",
+     "mind": "just تقعد بين has و V3.",
+     "tr": "وصلني كرتون تمر كبير من عمي للتو.",
+     "simple": "just تعني للتو. مكانها بين has والتصريف الثالث. مثال: She has just called.",
+     "wrong": {
+      "0": "have للجمع، والكرتون مفرد.",
+      "2": "having ناقصة، ما فيها فعل.",
+      "3": "just have مكانها غلط."
+     },
+     "trick": "T4",
+     "note": "أول السؤال في الملف ناقص (A)."
+    },
+    {
+     "id": "prp319",
+     "stem": "Ali ……… work and at present is having a cup of coffee with his friends.",
+     "opts": [
+      "just getting off",
+      "has just got off",
+      "is just get off",
+      "just gets off"
+     ],
+     "ans": 1,
+     "count": 3,
+     "refs": [
+      [
+       9,
+       79
+      ],
+      [
+       21,
+       96
+      ],
+      [
+       44,
+       14
+      ]
+     ],
+     "err": false,
+     "clue": "at present",
+     "why": "at present = الحين. خلص دوامه للتو: has just got off.",
+     "mind": "خلص قبل شوي، والحين يتقهوى = نتيجة الحين.",
+     "tr": "علي توه طالع من الدوام، والحين يشرب قهوة مع أصحابه.",
+     "simple": "الحدث الأول خلص للتو، والثاني يصير الحين. مثال: He has just woken up and is eating now.",
+     "wrong": {
+      "0": "just getting off ناقصة.",
+      "2": "is just get off غلط، is ما بعدها V1.",
+      "3": "just gets off عادة، والكلام عن الحين."
+     },
+     "trick": "T4",
+     "tl": {
+      "a": "has just got off",
+      "b": "is having coffee",
+      "kind": "seq"
+     },
+     "note": "في نموذج 44 الخيارات مرتبة أو مكتوبة بشكل ثاني، والجواب نفسه."
+    },
+    {
+     "id": "prp584",
+     "stem": "Helen isn’t here. She………. from her dental appointment yet.",
+     "opts": [
+      "wasn't return",
+      "won’t return",
+      "not returned",
+      "hasn’t returned"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       16,
+       87
+      ]
+     ],
+     "err": false,
+     "clue": "yet",
+     "why": "yet مع النفي = للحين ما صار: hasn't returned.",
+     "mind": "yet = لسا. لسا ما رجعت.",
+     "tr": "هيلين مو هنا. للحين ما رجعت من موعد الأسنان.",
+     "simple": "yet في آخر الجملة تعني لسا. ومعها hasn't + V3. مثال: I haven't eaten yet.",
+     "wrong": {
+      "0": "wasn't return غلط، wasn't ما بعدها V1.",
+      "1": "won't return مستقبل، وyet تعني للحين.",
+      "2": "not returned ناقصة، تبي hasn't."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "prp1128",
+     "stem": "I'm not really worried about Mark, although he .................... me yet.",
+     "opts": [
+      "isn't being called",
+      "wasn't calling",
+      "hasn't called",
+      "hasn't been calling"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       30,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "yet",
+     "why": "yet مع النفي: hasn't called.",
+     "mind": "yet في آخر الجملة = لسا.",
+     "tr": "مو قلقان مرة على مارك، مع إنه للحين ما اتصل علي.",
+     "simple": "yet تبي has + V3. والنفي hasn't called. مثال: He hasn't replied yet.",
+     "wrong": {
+      "0": "isn't being called مبني للمجهول، ما يناسب.",
+      "1": "wasn't calling ماضي مستمر.",
+      "3": "hasn't been calling للمدة، مو مع yet."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "prp1096",
+     "stem": "We’ve been waiting for hours. Ted still ………..",
+     "opts": [
+      "hasn’t arrived",
+      "isn’t arrived",
+      "doesn’t arrive",
+      "didn’t arrive"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       29,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "still … for hours",
+     "why": "still + نفي = للحين ما وصل: hasn't arrived.",
+     "mind": "still قبل hasn't = للحين لا.",
+     "tr": "لنا ساعات ننتظر. تيد للحين ما وصل.",
+     "simple": "still مع النفي تعني للحين ما صار. مثال: She still hasn't answered.",
+     "wrong": {
+      "1": "isn't arrived غلط، arrive ما تجي مع is.",
+      "2": "doesn't arrive عادة.",
+      "3": "didn't arrive ماضي خلص، والانتظار للحين."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "prp1203",
+     "stem": "Does anyone know where Roger is? He still …………",
+     "opts": [
+      "hasn’t arrived",
+      "isn’t arrived",
+      "doesn’t arrive",
+      "didn’t arrive"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       32,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "still",
+     "why": "still + نفي = للحين ما وصل: hasn't arrived.",
+     "mind": "still قبل hasn't = للحين لا.",
+     "tr": "أحد يعرف وين روجر؟ للحين ما وصل.",
+     "simple": "نفس فكرة السؤال اللي قبله. still + hasn't + V3. مثال: The bus still hasn't come.",
+     "wrong": {
+      "1": "isn't arrived غلط، arrive ما تجي مع is.",
+      "2": "doesn't arrive عادة.",
+      "3": "didn't arrive ماضي، وهو للحين ما جا."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "prp909",
+     "stem": "I …………. my pen. Have you seen it?",
+     "opts": [
+      "lose",
+      "am lose",
+      "have lost",
+      "am losing"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       24,
+       93
+      ]
+     ],
+     "err": false,
+     "clue": "Have you seen it?",
+     "why": "القلم ضايع للحين: have lost.",
+     "mind": "ضاع وللحين ضايع = نتيجة الحين.",
+     "tr": "ضيعت قلمي. شفته؟",
+     "simple": "ضاع قبل، وللحين ما لقيته. السؤال الثاني Have you seen. مثال: I have lost my key. Can you help me?",
+     "wrong": {
+      "0": "lose عادة، والكلام عن شي صار.",
+      "1": "am lose غلط، am ما بعدها V1.",
+      "3": "am losing يعني يضيع الحين شوي شوي."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "prp916",
+     "stem": "Jane: Hey Lisa, …… Kate lately? She’s lost a lot of weight. Lisa: I can’t wait to see her.",
+     "opts": [
+      "did you see",
+      "do you see",
+      "have you seen",
+      "are you seeing"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       24,
+       100
+      ]
+     ],
+     "err": false,
+     "clue": "lately",
+     "why": "lately = الفترة الأخيرة لين الحين: have you seen.",
+     "mind": "lately = من فترة لين الحين = has + V3.",
+     "tr": "جين: هلا ليزا، شفتي كيت مؤخرًا؟ نزل وزنها كثير. ليزا: ودي أشوفها.",
+     "simple": "lately تربط الماضي بالحين. ومع السؤال: Have you + V3. مثال: Have you talked to him lately?",
+     "wrong": {
+      "0": "did you see يبي وقت معروف خلص.",
+      "1": "do you see عادة.",
+      "3": "are you seeing الحين بس."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "prp1512",
+     "stem": "Tom is worried about his son. He ………….him for a week.",
+     "opts": [
+      "isn't being called",
+      "wasn’t calling",
+      "hasn’t called",
+      "hasn’t been calling"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       40,
+       73
+      ]
+     ],
+     "err": false,
+     "clue": "for a week",
+     "why": "نفي مع مدة: hasn't called.",
+     "mind": "ما اتصل أسبوع كامل = hasn't + V3.",
+     "tr": "توم قلقان على ولده. ما اتصل عليه من أسبوع.",
+     "simple": "المدة مع النفي غالبًا has not + V3. مثال: I haven't seen her for a month.",
+     "wrong": {
+      "0": "isn't being called مبني للمجهول.",
+      "1": "wasn't calling ماضي.",
+      "3": "hasn't been calling أقل استخدام مع النفي هنا."
+     },
+     "trick": "N",
+     "note": "hasn't been calling ممكنة لغويًا، بس الملف اختار hasn't called."
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: ever و never و عدد المرات",
+   "qs": [
+    {
+     "id": "prp119",
+     "stem": "All members of my family...........…..the pilgrimage to Makkah at least once in their lives.",
+     "opts": [
+      "are performing",
+      "have performed",
+      "were performed",
+      "have been performed"
+     ],
+     "ans": 1,
+     "count": 4,
+     "refs": [
+      [
+       3,
+       99
+      ],
+      [
+       18,
+       99
+      ],
+      [
+       21,
+       95
+      ],
+      [
+       40,
+       98
+      ]
+     ],
+     "err": false,
+     "clue": "at least once in their lives",
+     "why": "تجربة في العمر، والفاعل جمع: have performed.",
+     "mind": "تجارب الحياة = have + V3.",
+     "tr": "كل أفراد عائلتي أدوا الحج مرة وحدة على الأقل في حياتهم.",
+     "simple": "in their lives تعني من يومهم لين الحين. هذي تجربة. مثال: I have visited Makkah many times.",
+     "wrong": {
+      "0": "are performing الحين بس.",
+      "2": "were performed مبني للمجهول.",
+      "3": "have been performed مبني للمجهول، والعائلة هي اللي أدت."
+     },
+     "trick": "N",
+     "note": "في نموذج 21 الخيارات مرتبة أو مكتوبة بشكل ثاني، والجواب نفسه."
+    },
+    {
+     "id": "prp914",
+     "stem": "Mark likes the book I gave him so much, he …………. it three times.",
+     "opts": [
+      "reads",
+      "has read",
+      "is reading",
+      "has been reading"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       24,
+       98
+      ]
+     ],
+     "err": false,
+     "clue": "three times",
+     "why": "three times = عدد مرات، فنقول has read.",
+     "mind": "عدد المرات = has + V3، مو ing.",
+     "tr": "مارك حب الكتاب اللي عطيته مرة، قراه ثلاث مرات.",
+     "simple": "لما نعد كم مرة صار الشي، نستخدم has + V3. مثال: I have watched it twice.",
+     "wrong": {
+      "0": "reads عادة، والكلام عن عدد مرات.",
+      "2": "is reading الحين بس.",
+      "3": "has been reading للمدة، مو لعدد مرات."
+     },
+     "trick": "T5"
+    },
+    {
+     "id": "prp1135",
+     "stem": "I think this is the worst chocolate cake I ....................",
+     "opts": [
+      "ever eat",
+      "had ever eaten",
+      "have ever eaten",
+      "would ever have eaten"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       30,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "the worst … I",
+     "why": "the worst + ever = تجربة لين الحين: have ever eaten.",
+     "mind": "أسوأ شي جربته بحياتي = have ever + V3.",
+     "tr": "أظن هذي أسوأ كيكة شوكولاتة أكلتها بحياتي.",
+     "simple": "بعد the best أو the worst نقول I have ever + V3. مثال: It is the best film I have ever seen.",
+     "wrong": {
+      "0": "ever eat بدون have ناقصة.",
+      "1": "had ever eaten لما الجملة ماضي، وهنا is.",
+      "3": "would ever have eaten تخيل، مو تجربة."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "prp1285",
+     "stem": "Ali and Ahmed think this is the best chocolate they ………......",
+     "opts": [
+      "ever eat",
+      "had ever eaten",
+      "have ever eaten",
+      "would ever have eaten"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       34,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "the best … they",
+     "why": "the best + ever: have ever eaten.",
+     "mind": "أحلى شي جربوه = have ever + V3.",
+     "tr": "علي وأحمد يشوفون إن هذي أحلى شوكولاتة أكلوها بحياتهم.",
+     "simple": "نفس فكرة السؤال اللي قبله. the best … they have ever + V3. مثال: This is the best day we have ever had.",
+     "wrong": {
+      "0": "ever eat بدون have ناقصة.",
+      "1": "had ever eaten لما الجملة ماضي، وهنا think مضارع.",
+      "3": "would ever have eaten تخيل."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "prp1256",
+     "stem": "Steve …………. to Saudi Arabia before. This is his first visit.",
+     "opts": [
+      "was never been",
+      "has never been",
+      "never was",
+      "bever be"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       33,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "before. This is his first visit.",
+     "why": "أول زيارة = ما جا قبل: has never been.",
+     "mind": "first visit = never قبلها.",
+     "tr": "ستيف عمره ما جا السعودية قبل. هذي أول زيارة له.",
+     "simple": "never + before = عمره ما سوا الشي لين الحين. مثال: I have never flown before.",
+     "wrong": {
+      "0": "was never been غلط، was مع been ما تجتمع.",
+      "2": "never was ماضي، والزيارة الحين.",
+      "3": "bever be كلمة غلط."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "prp1481",
+     "stem": "Steve........... ping pong before. I'm sure he's going to lose.",
+     "opts": [
+      "have never played",
+      "has never played",
+      "was never played",
+      "has never been playing"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       39,
+       82
+      ]
+     ],
+     "err": false,
+     "clue": "before. I'm sure",
+     "why": "ما لعب قبل لين الحين، وSteve مفرد: has never played.",
+     "mind": "never + before + الحين = has never + V3.",
+     "tr": "ستيف عمره ما لعب بينق بونق قبل. متأكد إنه بيخسر.",
+     "simple": "الجملة الثانية مضارع، فالأولى has never + V3. مثال: She has never cooked before.",
+     "wrong": {
+      "0": "have للجمع، وSteve مفرد.",
+      "2": "was never played مبني للمجهول.",
+      "3": "has never been playing ما نستخدمها مع never."
+     },
+     "trick": "T3"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "دفعة 3: صححي العبارة",
+   "qs": [
+    {
+     "id": "prp1261",
+     "stem": "Which phrase correctly replaces the INCORRECT underlined phrase? Dave: I repaired my own car last week. Steve: Really? Have you be a repair person",
+     "opts": [
+      "Have you been repairing a car",
+      "Were you ever repaired a car",
+      "Have you ever repaired a car",
+      "Are you repairing a car"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       33,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "Have you … ?",
+     "why": "السؤال عن تجربة: Have you ever + V3.",
+     "mind": "Have you ever = سويتها بحياتك؟",
+     "tr": "ديف: صلحت سيارتي بنفسي الأسبوع اللي فات. ستيف: صدق؟ قد صلحت سيارة قبل؟",
+     "simple": "السؤال عن تجربة بالحياة. Have you ever + V3. مثال: Have you ever cooked rice?",
+     "wrong": {
+      "0": "Have you been repairing يسأل عن مدة، مو تجربة.",
+      "1": "Were you ever repaired مبني للمجهول.",
+      "3": "Are you repairing الحين بس."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "prp1301",
+     "stem": "Which phrase correctly replaces the INCORRECT underlined phrase? Jane: I am travelling to Malaysia next week for work. Julia: Wow! Have you ever visit Malaysia before?",
+     "opts": [
+      "Have you been visiting",
+      "Were you ever visited",
+      "Have you ever visited",
+      "Are you visiting"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       34,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "before?",
+     "why": "before في السؤال = تجربة: Have you ever visited.",
+     "mind": "ever + before = تجربة حياة.",
+     "tr": "جين: بسافر ماليزيا الأسبوع الجاي للشغل. جوليا: واو! قد زرتي ماليزيا قبل؟",
+     "simple": "visit لازم تصير visited بعد have. مثال: Have you ever visited Dubai before?",
+     "wrong": {
+      "0": "Have you been visiting عن مدة.",
+      "1": "Were you ever visited مبني للمجهول.",
+      "3": "Are you visiting الحين بس."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "prp1341",
+     "stem": "Which phrase correctly replaces the INCORRECT underlined phrase? Alex: I cleaned my house yesterday. Ben: Really? Have you be a clean before?",
+     "opts": [
+      "Have you been clean",
+      "Were you ever cleaned",
+      "Have you ever cleaned",
+      "Are you cleaning"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       35,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "before?",
+     "why": "before في السؤال = تجربة: Have you ever cleaned.",
+     "mind": "بعد have دايم V3.",
+     "tr": "أليكس: نظفت بيتي أمس. بن: صدق؟ قد نظفت قبل؟",
+     "simple": "بعد have لازم V3: cleaned. مثال: Have you ever washed a car?",
+     "wrong": {
+      "0": "Have you been clean معناها: كنت نظيف.",
+      "1": "Were you ever cleaned مبني للمجهول.",
+      "3": "Are you cleaning الحين بس."
+     },
+     "trick": "N"
+    }
+   ]
+  },
+  {
+   "key": "two",
+   "title": "أسئلة فيها قاعدتين",
+   "qs": [
+    {
+     "id": "prp1610",
+     "stem": "Susan: Mrs. Carter is the best teacher in the program. Helen: Oh, is she? So how long………............….?",
+     "opts": [
+      "do you teach by her",
+      "did you teach by her",
+      "have you been taught by her",
+      "have you been teaching by her"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       42,
+       91
+      ]
+     ],
+     "err": false,
+     "clue": "how long … ?",
+     "why": "مدة لين الحين، والمعلمة تدرّسك: have you been taught.",
+     "mind": "taught by her = هي اللي تدرس، أنت تتعلم.",
+     "tr": "سوزان: مسز كارتر أحسن معلمة بالبرنامج. هيلين: صدق؟ من متى وهي تدرسك؟",
+     "simple": "how long تسأل عن مدة لين الحين. وby her يعني مبني للمجهول. مثال: How long have you been taught by him?",
+     "wrong": {
+      "0": "do you teach يعني أنت المعلمة.",
+      "1": "did you teach ماضي وأنت المعلمة.",
+      "3": "have you been teaching يعني أنت اللي تدرس."
+     },
+     "trick": "N",
+     "second": "المبني للمجهول"
+    },
+    {
+     "id": "prp1649",
+     "stem": "My grandfather travelled a lot when he was younger. He is believed to ……………… over a hundred countries",
+     "opts": [
+      "visit",
+      "be visiting",
+      "have visited",
+      "have been visited"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       43,
+       90
+      ]
+     ],
+     "err": false,
+     "clue": "travelled … when he was younger",
+     "why": "الزيارات صارت قبل: to have visited.",
+     "mind": "to have + V3 = شي صار قبل الكلام.",
+     "tr": "جدي سافر كثير وهو صغير. يقولون إنه زار أكثر من مية دولة.",
+     "simple": "is believed to + have + V3 لشي صار في الماضي. مثال: She is said to have won many prizes.",
+     "wrong": {
+      "0": "to visit يعني الحين أو بعدين.",
+      "1": "to be visiting يعني الحين.",
+      "3": "to have been visited مبني للمجهول، وهو اللي زار."
+     },
+     "trick": "N",
+     "second": "is believed to + have V3",
+     "note": "مو مضارع تام صريح، بس فيه have + V3 لحدث صار قبل."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2451 @@
+{
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: كلمة وقت واضحة",
+   "qs": [
+    {
+     "id": "ps199",
+     "stem": "We………football three days ago.",
+     "opts": [
+      "play",
+      "played",
+      "have played",
+      "had play"
+     ],
+     "ans": 1,
+     "count": 2,
+     "refs": [
+      [
+       6,
+       62
+      ],
+      [
+       19,
+       70
+      ]
+     ],
+     "err": false,
+     "clue": "three days ago",
+     "why": "ago يعني صار وخلص، فنقول played.",
+     "mind": "ago = باب مقفول على الماضي.",
+     "tr": "لعبنا كورة قبل ثلاث أيام.",
+     "simple": "قبل = ago. أي جملة فيها ago فعلها ماضي. مثال: I called her two hours ago.",
+     "wrong": {
+      "0": "play مضارع، والكلام صار قبل 3 أيام.",
+      "2": "have played مضارع تام، وما يجي أبدًا مع ago.",
+      "3": "had play غلط: had يبي V3، وما فيه حدث أقدم."
+     },
+     "trick": "T1",
+     "note": "جا مرتين بنفس الجملة. في نموذج 19 تغير خيار واحد غلط (playing بدل had play)."
+    },
+    {
+     "id": "ps251",
+     "stem": "Bob ……………… swimming in Jeddah last month.",
+     "opts": [
+      "go",
+      "went",
+      "has gone",
+      "had gone"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       7,
+       74
+      ]
+     ],
+     "err": false,
+     "clue": "last month",
+     "why": "last month وقت خلص، والماضي من go هو went.",
+     "mind": "last = اللي راح وانتهى.",
+     "tr": "بوب راح يسبح في جدة الشهر اللي فات.",
+     "simple": "go فعل شاذ: ماضيه went. مثال: We went to Abha last summer.",
+     "wrong": {
+      "0": "go مضارع.",
+      "2": "has gone مضارع تام، ما يجي مع last month.",
+      "3": "had gone يبي حدث ماضي ثاني بعده."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ps802",
+     "stem": "They……………….yesterday morning.",
+     "opts": [
+      "arrive",
+      "arrived",
+      "are arriving",
+      "were arrived"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       22,
+       66
+      ]
+     ],
+     "err": false,
+     "clue": "yesterday",
+     "why": "yesterday يعني الماضي: arrived.",
+     "mind": "أمس راح وما يرجع، وفعله راح معه.",
+     "tr": "وصلوا أمس الصبح.",
+     "simple": "أمس خلص، فالفعل يصير ماضي. مثال: She arrived yesterday.",
+     "wrong": {
+      "0": "arrive مضارع.",
+      "2": "are arriving مضارع مستمر.",
+      "3": "arrive ما يجي مبني للمجهول."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ps904",
+     "stem": "I…………. for the exam last night.",
+     "opts": [
+      "study",
+      "studied",
+      "had studied",
+      "would study"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       24,
+       88
+      ]
+     ],
+     "err": false,
+     "clue": "last night",
+     "why": "last night خلص، فنقول studied.",
+     "mind": "الـ y تخاف من ed، فتتحول لـ i.",
+     "tr": "ذاكرت للاختبار البارحة.",
+     "simple": "البارحة = last night = ماضي. مثال: I watched a movie last night.",
+     "wrong": {
+      "0": "study مضارع.",
+      "2": "had studied يبي حدث ماضي ثاني بعده.",
+      "3": "would study معناها: كان راح يذاكر."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ps695",
+     "stem": "Last year, Maryam …….. her first novel.",
+     "opts": [
+      "published",
+      "is publishing",
+      "publishes",
+      "has published"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       19,
+       79
+      ]
+     ],
+     "err": false,
+     "clue": "Last year",
+     "why": "Last year خلصت، فنقول published.",
+     "mind": "السنة اللي فاتت ما ترجع، وفعلها يلبس V2.",
+     "tr": "السنة اللي فاتت، مريم نشرت أول رواية لها.",
+     "simple": "أي حدث في سنة راحت ماضي بسيط. مثال: Last year, I visited Riyadh.",
+     "wrong": {
+      "1": "is publishing مضارع مستمر.",
+      "2": "publishes مضارع.",
+      "3": "has published ما يجي مع last year."
+     },
+     "trick": "T1",
+     "video": {
+      "id": "C0N9HA6A8nY",
+      "t": 1734
+     }
+    },
+    {
+     "id": "ps811",
+     "stem": "Yesterday, all passengers…………free meal because of the flight delay.",
+     "opts": [
+      "receive",
+      "received",
+      "receiving",
+      "are receiving"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       22,
+       75
+      ]
+     ],
+     "err": false,
+     "clue": "Yesterday",
+     "why": "Yesterday يعني الماضي: received.",
+     "mind": "الكلمة الدليل تجي أول الجملة أو آخرها. دوري عليها.",
+     "tr": "أمس، كل الركاب استلموا وجبة مجانية بسبب تأخر الرحلة.",
+     "simple": "الكلمة الدليل ممكن تجي أول الجملة. مثال: Yesterday, we received our grades.",
+     "wrong": {
+      "0": "receive مضارع.",
+      "2": "receiving ناقصة.",
+      "3": "are receiving مضارع مستمر."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ps747",
+     "stem": "Two university students ………….. a powerful speech last night which met with wild applause from the audience.",
+     "opts": [
+      "have given",
+      "gave",
+      "are giving",
+      "give"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       20,
+       91
+      ]
+     ],
+     "err": false,
+     "clue": "last night",
+     "why": "last night خلص، والماضي من give هو gave.",
+     "mind": "تخيلي الكلمة انقالت البارحة وخلص التصفيق.",
+     "tr": "طالبين جامعة ألقوا كلمة قوية البارحة، ولقت تصفيق كبير.",
+     "simple": "give فعل شاذ: ماضيه gave. مثال: He gave me a book yesterday.",
+     "wrong": {
+      "0": "have given ما يجي مع last night.",
+      "2": "are giving مضارع مستمر.",
+      "3": "give مضارع."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ps484",
+     "stem": "I……….a lot when I was at home last week. I always do that after the final exams.",
+     "opts": [
+      "sleep",
+      "slept",
+      "have slept",
+      "had slept"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       14,
+       68
+      ]
+     ],
+     "err": false,
+     "clue": "last week",
+     "why": "last week يحدد الزمن، مو always.",
+     "mind": "الجملة الثانية عادة، والأولى قصة: كل جملة لها زمنها.",
+     "tr": "نمت كثير لما كنت بالبيت الأسبوع اللي فات. دايم أسويها بعد الاختبارات النهائية.",
+     "simple": "كل جملة تشوفين زمنها لحالها. الأولى فيها last week، فهي ماضي. مثال: I slept early last night. I always do.",
+     "wrong": {
+      "0": "sleep فخ: always تجرك، بس last week تحدد.",
+      "2": "have slept ما يجي مع last week.",
+      "3": "had slept ما فيه حدث أقدم."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ps1064",
+     "stem": "While my wife and I were in Austria last winter, we ……… skiing in the mountains.",
+     "opts": [
+      "gone",
+      "have gone",
+      "are going",
+      "went"
+     ],
+     "ans": 3,
+     "count": 3,
+     "refs": [
+      [
+       28,
+       88
+      ],
+      [
+       36,
+       null
+      ],
+      [
+       38,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "last winter",
+     "why": "last winter خلص، والماضي من go هو went.",
+     "mind": "الرحلة كلها في شتاء راح، فكل أفعالها ماضي.",
+     "tr": "لما كنت أنا وزوجتي في النمسا الشتاء اللي فات، رحنا نتزلج في الجبال.",
+     "simple": "الجملتين في نفس الوقت الماضي، فالاثنين ماضي. مثال: When we were in Abha, we went hiking.",
+     "wrong": {
+      "0": "gone تبي has أو had قبلها.",
+      "1": "have gone ما يركب مع last winter.",
+      "2": "are going مضارع مستمر."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ps568",
+     "stem": "The water in the lake…………………….last winter.",
+     "opts": [
+      "freeze",
+      "froze",
+      "freezes",
+      "frozen"
+     ],
+     "ans": 1,
+     "count": 2,
+     "refs": [
+      [
+       16,
+       72
+      ],
+      [
+       42,
+       64
+      ]
+     ],
+     "err": false,
+     "clue": "last winter",
+     "why": "last winter خلص، والماضي من freeze هو froze.",
+     "mind": "الشتاء خلص، والفعل تجمد معه في الماضي.",
+     "tr": "الماي في البحيرة تجمد الشتاء اللي فات.",
+     "simple": "freeze فعل شاذ: ماضيه froze. frozen تحتاج was قبلها. مثال: The lake froze last year.",
+     "wrong": {
+      "0": "freeze مضارع.",
+      "2": "freezes مضارع.",
+      "3": "frozen تبي was أو has قبلها."
+     },
+     "trick": "T1"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: when I was، just، didn't",
+   "qs": [
+    {
+     "id": "ps1666",
+     "stem": "I…………………biryani for the first time when I was in India last month.",
+     "opts": [
+      "eat",
+      "ate",
+      "have eaten",
+      "had eaten"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       44,
+       7
+      ]
+     ],
+     "err": false,
+     "clue": "last month",
+     "why": "last month خلص، والماضي من eat هو ate.",
+     "mind": "البرياني انأكل الشهر اللي فات، والصحن فاضي الحين.",
+     "tr": "أكلت برياني أول مرة لما كنت في الهند الشهر اللي فات.",
+     "simple": "for the first time ما تغير شي، الدليل last month. مثال: I ate sushi for the first time last week.",
+     "wrong": {
+      "0": "eat مضارع.",
+      "2": "have eaten ما يجي مع last month.",
+      "3": "had eaten يبي حدث ماضي ثاني صار بعده."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ps291",
+     "stem": "I ………………. 100% when I was in 6th grade.",
+     "opts": [
+      "score",
+      "scored",
+      "have scored",
+      "had scored"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       8,
+       74
+      ]
+     ],
+     "err": false,
+     "clue": "when I was in 6th grade",
+     "why": "when I was = فترة خلصت، فنقول scored.",
+     "mind": "الصف السادس خلص، ودرجته صارت ذكرى.",
+     "tr": "جبت 100% لما كنت في سادس.",
+     "simple": "when I was يعني فترة انتهت. مثال: I played football when I was ten.",
+     "wrong": {
+      "0": "score مضارع.",
+      "2": "have scored ما يجي مع فترة منتهية.",
+      "3": "had scored يبي حدث ماضي ثاني صار بعده."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ps211",
+     "stem": "When Lisa…………..a child, she learned to read Arabic.",
+     "opts": [
+      "has been",
+      "had been",
+      "is",
+      "was"
+     ],
+     "ans": 3,
+     "count": 2,
+     "refs": [
+      [
+       6,
+       74
+      ],
+      [
+       29,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "learned",
+     "why": "learned ماضي، وطفولتها خلصت: was.",
+     "mind": "الطفولة صفحة انطوت.",
+     "tr": "لما كانت ليزا طفلة، تعلمت تقرأ عربي.",
+     "simple": "الجملة الثانية فيها learned، يعني ماضي. و Lisa مفرد، فنقول was. مثال: When he was a child, he lived in Taif.",
+     "wrong": {
+      "0": "has been مضارع تام، وطفولتها خلصت.",
+      "1": "had been ما فيه حدث أقدم نحتاج نرجع له.",
+      "2": "is مضارع، وهي ما عادت طفلة."
+     },
+     "trick": "T1",
+     "video": {
+      "id": "YpYa6SCKQY0",
+      "t": 2501
+     }
+    },
+    {
+     "id": "ps847",
+     "stem": "I actually … to study Physics when I was in high school.",
+     "opts": [
+      "want",
+      "wanted",
+      "have wanted",
+      "had wanted"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       23,
+       71
+      ]
+     ],
+     "err": false,
+     "clue": "when I was in high school",
+     "why": "when I was = فترة خلصت: wanted.",
+     "mind": "الثانوي خلص، فالرغبة وقتها ماضي.",
+     "tr": "بصراحة كنت أبغى أدرس فيزياء لما كنت في الثانوي.",
+     "simple": "actually ما تغير الزمن. الدليل when I was. مثال: I wanted to be a doctor when I was young.",
+     "wrong": {
+      "0": "want مضارع.",
+      "2": "have wanted ما يجي مع فترة منتهية.",
+      "3": "had wanted ما فيه حدث ماضي ثاني نرجع منه."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ps1004",
+     "stem": "Mia just …….…… her term paper an hour ago.",
+     "opts": [
+      "finish",
+      "finished",
+      "finishing",
+      "has finished"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       27,
+       68
+      ]
+     ],
+     "err": false,
+     "clue": "an hour ago",
+     "why": "ago أقوى من just، فنقول finished.",
+     "mind": "just يغريك، بس ago تقفل الباب.",
+     "tr": "ميا خلصت بحثها قبل ساعة بس.",
+     "simple": "لو شفتي just مع ago، اختاري الماضي. مثال: He just left ten minutes ago.",
+     "wrong": {
+      "0": "finish مضارع.",
+      "2": "finishing ناقصة بدون was.",
+      "3": "has finished فخ: just تجرك، بس ago تمنعها."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ps604",
+     "stem": "Mr. Smith just …… his new book last week. He hopes it will be successful.",
+     "opts": [
+      "publish",
+      "published",
+      "publishing",
+      "has published"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       17,
+       67
+      ]
+     ],
+     "err": false,
+     "clue": "last week",
+     "why": "last week أقوى من just، فنقول published.",
+     "mind": "just + last week = V2.",
+     "tr": "مستر سميث نشر كتابه الجديد الأسبوع اللي فات. يتمنى ينجح.",
+     "simple": "الوقت المنتهي يكسب just دايم. مثال: She just moved last month.",
+     "wrong": {
+      "0": "publish مضارع.",
+      "2": "publishing ناقصة.",
+      "3": "has published فخ just. last week تمنعها."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ps946",
+     "stem": "Yesterday, the teacher…………. Listen for her twin sister Kate.",
+     "opts": [
+      "mistakes",
+      "mistook",
+      "mistaking",
+      "mistaken"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       25,
+       90
+      ]
+     ],
+     "err": false,
+     "clue": "Yesterday",
+     "why": "Yesterday يعني ماضي، والماضي من mistake هو mistook.",
+     "mind": "mistake مثل take: took ← mistook.",
+     "tr": "أمس، المعلمة حسبت ليسن أختها التوأم كيت.",
+     "simple": "mistake تتصرف مثل take. take ← took، و mistake ← mistook. مثال: I mistook him for his brother.",
+     "wrong": {
+      "0": "mistakes مضارع.",
+      "2": "mistaking ناقصة.",
+      "3": "mistaken تبي has أو was قبلها."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ps543",
+     "stem": "I .......................... for the final exam the whole time I visited my grandparents last month.",
+     "opts": [
+      "study",
+      "studied",
+      "have studied",
+      "had studied"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       15,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "last month",
+     "why": "last month خلص، والمذاكرة كانت خلال الزيارة: studied.",
+     "mind": "الزيارة خلصت، والمذاكرة معها خلصت.",
+     "tr": "ذاكرت للاختبار النهائي طول ما كنت عند جدي وجدتي الشهر اللي فات.",
+     "simple": "الحدثين صاروا مع بعض في الماضي. مثال: I read a lot while I visited my aunt.",
+     "wrong": {
+      "0": "study مضارع.",
+      "2": "have studied ما يجي مع last month.",
+      "3": "had studied يخلي المذاكرة قبل الزيارة."
+     },
+     "trick": "T1",
+     "video": {
+      "id": "629I_WWZphk",
+      "t": 1625
+     }
+    },
+    {
+     "id": "ps14",
+     "stem": "Bob ...... on holiday last year.",
+     "opts": [
+      "didn't go",
+      "didn't went",
+      "doesn't go",
+      "not go"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       1,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "last year",
+     "why": "بعد didn't يرجع الفعل لأصله: didn't go.",
+     "mind": "didn't شالت الماضي، فالفعل يرتاح.",
+     "tr": "بوب ما راح إجازة السنة اللي فاتت.",
+     "simple": "did أو didn't = الماضي. فالفعل بعدها بدون تغيير. مثال: I didn't eat breakfast.",
+     "wrong": {
+      "1": "didn't went غلط: بعد didn't الفعل يرجع لأصله.",
+      "2": "doesn't go مضارع.",
+      "3": "not go ناقصة، لازم did قبلها."
+     },
+     "trick": "T4",
+     "video": {
+      "id": "wWjlgdpt_Fo",
+      "t": 185
+     }
+    },
+    {
+     "id": "ps706",
+     "stem": "Abdullah ………. have much practice speaking English until he went to study in The United States.",
+     "opts": [
+      "doesn’t",
+      "didn’t",
+      "wouldn’t",
+      "won’t"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       19,
+       90
+      ]
+     ],
+     "err": false,
+     "clue": "until he went",
+     "why": "went ماضي، فالنفي didn't.",
+     "mind": "until he went: كل القصة قبل سفره.",
+     "tr": "عبدالله ما كان يتدرب كثير على الإنجليزي لين راح يدرس في أمريكا.",
+     "simple": "until he went يقول إن القصة ماضية. والنفي في الماضي didn't. مثال: I didn't drive until I moved.",
+     "wrong": {
+      "0": "doesn't مضارع.",
+      "2": "wouldn't معناها: ما كان راح.",
+      "3": "won't مستقبل."
+     },
+     "trick": "T4"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "دفعة 3: when + حدث قصير",
+   "qs": [
+    {
+     "id": "ps135",
+     "stem": "Mike was in class when his brother ...... him.",
+     "opts": [
+      "calls",
+      "called",
+      "has called",
+      "had called"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       4,
+       75
+      ]
+     ],
+     "err": false,
+     "clue": "was … when",
+     "why": "was حدث طويل، و when جابت حدث قصير: called.",
+     "mind": "when لها جناحين: كان … لما صار.",
+     "tr": "مايك كان في الفصل لما اتصل أخوه.",
+     "simple": "الأول كان مستمر، والثاني صار فجأة. مثال: I was at home when you called.",
+     "tl": {
+      "a": "was in class",
+      "b": "called",
+      "kind": "in"
+     },
+     "wrong": {
+      "0": "calls مضارع.",
+      "2": "has called ما يركب مع was.",
+      "3": "had called يعني اتصل قبل ما يدخل الفصل."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ps619",
+     "stem": "Anna was in the library when Lisa …….",
+     "opts": [
+      "calls",
+      "called",
+      "has called",
+      "had called"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       17,
+       82
+      ]
+     ],
+     "err": false,
+     "clue": "was … when",
+     "why": "was حدث طويل، والقصير بعد when: called.",
+     "mind": "مكان + when = شي قطع الهدوء.",
+     "tr": "آنا كانت في المكتبة لما ليزا اتصلت.",
+     "simple": "كانت في مكان، وصار شي قصير. مثال: She was in the car when it rained.",
+     "tl": {
+      "a": "was in the library",
+      "b": "called",
+      "kind": "in"
+     },
+     "wrong": {
+      "0": "calls مضارع.",
+      "2": "has called ما يركب مع was.",
+      "3": "had called يخلي الاتصال قبل وجودها."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ps532",
+     "stem": "Kate was outside the university when the lecture ………………….",
+     "opts": [
+      "start",
+      "started",
+      "has started",
+      "had started"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       15,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "was … when",
+     "why": "was حدث طويل، والمحاضرة بدت فجأة: started.",
+     "mind": "كانت برا، والمحاضرة بدت = V2.",
+     "tr": "كيت كانت برا الجامعة لما بدت المحاضرة.",
+     "simple": "حدث طويل، وحدث قصير قطعه. مثال: He was outside when the bell rang.",
+     "tl": {
+      "a": "was outside",
+      "b": "started",
+      "kind": "in"
+     },
+     "wrong": {
+      "0": "start مضارع.",
+      "2": "has started ما يركب مع was.",
+      "3": "had started يعني بدت قبل، ما يناسب when."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ps972",
+     "stem": "Linda was in the cafeteria when her friend ............. her they had both passed the exam.",
+     "opts": [
+      "tells",
+      "told",
+      "has told",
+      "had told"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       26,
+       76
+      ]
+     ],
+     "err": false,
+     "clue": "was … when",
+     "why": "was حدث طويل، وصديقتها قالت فجأة: told.",
+     "mind": "الخبر انقال مرة وحدة وهي جالسة.",
+     "tr": "ليندا كانت في الكافتيريا لما صديقتها قالت لها إنهم نجحوا الاثنين.",
+     "simple": "tell فعل شاذ: ماضيه told. مثال: My mom told me the news yesterday.",
+     "tl": {
+      "a": "was in the cafeteria",
+      "b": "told",
+      "kind": "in"
+     },
+     "wrong": {
+      "0": "tells مضارع.",
+      "2": "has told ما يركب مع was.",
+      "3": "had told ما يناسب. الأقدم هو النجاح."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ps473",
+     "stem": "Kate was almost finished with the exam when the teacher………that time was up.",
+     "opts": [
+      "says",
+      "said",
+      "has said",
+      "had said"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       13,
+       87
+      ]
+     ],
+     "err": false,
+     "clue": "was … when",
+     "why": "was حدث طويل، والمعلم قال فجأة: said.",
+     "mind": "المعلم قطع حلها بكلمة وحدة.",
+     "tr": "كيت كانت قربت تخلص الاختبار لما قال المعلم إن الوقت خلص.",
+     "simple": "say فعل شاذ: ماضيه said. مثال: He said hello when he saw me.",
+     "tl": {
+      "a": "was almost finished",
+      "b": "said",
+      "kind": "in"
+     },
+     "wrong": {
+      "0": "says مضارع.",
+      "2": "has said ما يركب مع was.",
+      "3": "had said يعني قالها قبل، مو وهي تحل."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ps1476",
+     "stem": "Roger was driving home from work when his car ........... down.",
+     "opts": [
+      "broke",
+      "had broken",
+      "was breaking",
+      "broken"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       39,
+       77
+      ]
+     ],
+     "err": false,
+     "clue": "was driving … when",
+     "why": "was driving حدث طويل، والخراب قصير: broke.",
+     "mind": "كان يسوق ← خربت السيارة = V2.",
+     "tr": "روجر كان يسوق راجع من الدوام لما خربت سيارته.",
+     "simple": "حدث شغال، وحدث قصير قطعه. مثال: I was cooking when the power went out.",
+     "tl": {
+      "a": "was driving",
+      "b": "broke down",
+      "kind": "in"
+     },
+     "wrong": {
+      "1": "had broken يعني خربت قبل ما يسوق.",
+      "2": "was breaking: الخراب صار مرة وحدة.",
+      "3": "broken لحالها تبي فعل مساعد."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ps1554",
+     "stem": "Sameh crashed his car when he ……………. at his phone.",
+     "opts": [
+      "looks",
+      "looked",
+      "have looked",
+      "had looked"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       41,
+       75
+      ]
+     ],
+     "err": false,
+     "clue": "crashed … when",
+     "why": "crashed ماضي، فالثاني ماضي: looked.",
+     "mind": "الحادث والجوال في نفس اللحظة الماضية.",
+     "tr": "سامح صدم سيارته لما طالع في جواله.",
+     "simple": "الحدثين صاروا في الماضي. looked هي الماضي الوحيد بالخيارات. مثال: She fell when she looked back.",
+     "tl": {
+      "a": "looked at his phone",
+      "b": "crashed",
+      "kind": "in"
+     },
+     "wrong": {
+      "0": "looks مضارع.",
+      "2": "have looked مضارع تام، ومع he نقول has.",
+      "3": "had looked يعني طالع وخلص قبل الحادث."
+     },
+     "trick": "T2",
+     "note": "was looking أدق، بس مو من الخيارات."
+    },
+    {
+     "id": "ps341",
+     "stem": "Anna …………. with joy when she saw her brother for the first time in months.",
+     "opts": [
+      "jumps",
+      "jumped",
+      "have jumped",
+      "had jumped"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       10,
+       75
+      ]
+     ],
+     "err": false,
+     "clue": "when she saw",
+     "why": "saw ماضي، فالقفز وقتها ماضي: jumped.",
+     "mind": "شافته فنطت = حدثين ماضي.",
+     "tr": "آنا نطت من الفرحة لما شافت أخوها لأول مرة من شهور.",
+     "simple": "حدث صار، وحدث ثاني صار بسببه. الاثنين ماضي. مثال: He smiled when he saw the gift.",
+     "tl": {
+      "a": "saw",
+      "b": "jumped",
+      "kind": "seq"
+     },
+     "wrong": {
+      "0": "jumps مضارع.",
+      "2": "have jumped ما يركب مع saw.",
+      "3": "had jumped يخلي القفز قبل ما تشوفه."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "ps230",
+     "stem": "The cake was sitting on the table as the group of children……..excitedly.",
+     "opts": [
+      "entered",
+      "enter",
+      "are entering",
+      "will enter"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       6,
+       93
+      ]
+     ],
+     "err": false,
+     "clue": "was sitting … as",
+     "why": "was sitting خلفية، والأطفال دخلوا: entered.",
+     "mind": "الكيكة خلفية، والدخول حدث.",
+     "tr": "الكيكة كانت على الطاولة لما دخلوا الأطفال متحمسين.",
+     "simple": "as هنا مثل when: حدث قصير صار والخلفية مستمرة. مثال: The phone was ringing as I entered.",
+     "tl": {
+      "a": "was sitting",
+      "b": "entered",
+      "kind": "in"
+     },
+     "wrong": {
+      "1": "enter مضارع.",
+      "2": "are entering مضارع مستمر، والقصة ماضي.",
+      "3": "will enter مستقبل."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "ps1177",
+     "stem": "We'd been talking for a couple of hours when Jenny suddenly ................. up and went to bed.",
+     "opts": [
+      "stood",
+      "had stood",
+      "was standing",
+      "had been standing"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       31,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "suddenly … went",
+     "why": "suddenly حدث قصير، و went ماضي: stood.",
+     "mind": "suddenly = لحظة = V2.",
+     "tr": "كنا نسولف ساعتين لما جيني قامت فجأة وراحت تنام.",
+     "simple": "stood up and went: حدثين ورا بعض، الاثنين ماضي. stand ← stood. مثال: He stood up and left.",
+     "tl": {
+      "a": "had been talking",
+      "b": "stood up",
+      "kind": "in"
+     },
+     "wrong": {
+      "1": "had stood يخليها وقفت قبل.",
+      "2": "was standing ما يركب مع suddenly.",
+      "3": "had been standing نفس المشكلة."
+     },
+     "trick": "T2"
+    }
+   ]
+  },
+  {
+   "key": "g4",
+   "title": "دفعة 4: ترتيب حدثين",
+   "qs": [
+    {
+     "id": "ps336",
+     "stem": "Jack drove a Ford for years before he …………… a GMC.",
+     "opts": [
+      "buys",
+      "is buying",
+      "bought",
+      "has bought"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       10,
+       70
+      ]
+     ],
+     "err": false,
+     "clue": "drove … before",
+     "why": "drove ماضي، وبعد before الحدث الثاني ماضي: bought.",
+     "mind": "قبل وبعد في قصة ماضية = V2 للاثنين.",
+     "tr": "جاك ساق فورد سنين قبل ما يشتري GMC.",
+     "simple": "before ترتب: الأول ساق، بعدين اشترى. الاثنين خلصوا. مثال: I lived in Jeddah before I moved.",
+     "tl": {
+      "a": "drove a Ford",
+      "b": "bought a GMC",
+      "kind": "seq"
+     },
+     "wrong": {
+      "0": "buys مضارع.",
+      "1": "is buying مضارع مستمر.",
+      "3": "has bought ما يركب مع drove."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "ps370",
+     "stem": "Peter studied very hard for four years before he ………………. from university.",
+     "opts": [
+      "graduates",
+      "is graduating",
+      "graduated",
+      "has graduated"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       11,
+       64
+      ]
+     ],
+     "err": false,
+     "clue": "studied … before",
+     "why": "studied ماضي، فبعد before نقول graduated.",
+     "mind": "ذاكر بعدين تخرج = V2 و V2.",
+     "tr": "بيتر ذاكر بجد أربع سنين قبل ما يتخرج من الجامعة.",
+     "simple": "قصة بالترتيب: كل الأحداث ماضي بسيط. مثال: She worked hard before she won.",
+     "tl": {
+      "a": "studied",
+      "b": "graduated",
+      "kind": "seq"
+     },
+     "wrong": {
+      "0": "graduates مضارع.",
+      "1": "is graduating مضارع مستمر.",
+      "3": "has graduated ما يركب مع studied."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "ps479",
+     "stem": "Lisa read five books before she ………… her essay.",
+     "opts": [
+      "writes",
+      "is writing",
+      "wrote",
+      "has written"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       14,
+       63
+      ]
+     ],
+     "err": false,
+     "clue": "read … before",
+     "why": "read هنا ماضي (بدون s)، فنقول wrote.",
+     "mind": "Lisa read بدون s = ماضي.",
+     "tr": "ليزا قرت خمس كتب قبل ما تكتب مقالها.",
+     "simple": "لو read مضارع كانت reads مع Lisa. بدون s يعني ماضي. مثال: She read the book yesterday.",
+     "tl": {
+      "a": "read five books",
+      "b": "wrote",
+      "kind": "seq"
+     },
+     "wrong": {
+      "0": "writes مضارع.",
+      "1": "is writing مضارع مستمر.",
+      "3": "has written ما يركب مع read الماضي."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "ps1549",
+     "stem": "Chris read many papers before he …………. his essay.",
+     "opts": [
+      "write",
+      "is writing",
+      "wrote",
+      "has written"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       41,
+       70
+      ]
+     ],
+     "err": false,
+     "clue": "read … before",
+     "why": "read هنا ماضي (بدون s)، فنقول wrote.",
+     "mind": "Chris read بدون s = ماضي.",
+     "tr": "كريس قرا أوراق كثير قبل ما يكتب مقاله.",
+     "simple": "نفس السؤال اللي قبله بأسماء ثانية. write ← wrote. مثال: He wrote a letter last night.",
+     "tl": {
+      "a": "read papers",
+      "b": "wrote",
+      "kind": "seq"
+     },
+     "wrong": {
+      "0": "write مضارع.",
+      "1": "is writing مضارع مستمر.",
+      "3": "has written ما يركب مع الماضي."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "ps841",
+     "stem": "Paul studied Accounting for a year before he …. to Marketing.",
+     "opts": [
+      "changes",
+      "is changing",
+      "changed",
+      "has changed"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       23,
+       65
+      ]
+     ],
+     "err": false,
+     "clue": "studied … before",
+     "why": "studied ماضي، فبعد before نقول changed.",
+     "mind": "درس بعدين غيّر = V2 و V2.",
+     "tr": "بول درس محاسبة سنة قبل ما يحول لتسويق.",
+     "simple": "الترتيب واضح: محاسبة أول، تسويق بعدين. مثال: I studied law before I changed to art.",
+     "tl": {
+      "a": "studied Accounting",
+      "b": "changed",
+      "kind": "seq"
+     },
+     "wrong": {
+      "0": "changes مضارع.",
+      "1": "is changing مضارع مستمر.",
+      "3": "has changed ما يركب مع studied."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "ps1054",
+     "stem": "Before he …......…. a decision, Ted checked all the facts.",
+     "opts": [
+      "had made",
+      "made",
+      "has made",
+      "makes"
+     ],
+     "ans": 1,
+     "count": 3,
+     "refs": [
+      [
+       28,
+       78
+      ],
+      [
+       36,
+       null
+      ],
+      [
+       38,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "checked + Before",
+     "why": "checked ماضي، والقرار صار بعد الفحص: made.",
+     "mind": "before وضحت الترتيب، فما نحتاج had.",
+     "tr": "قبل ما يتخذ قرار، تيد تأكد من كل الحقائق.",
+     "simple": "before تقول الترتيب، فما نحتاج had. مثال: Before I left, I locked the door.",
+     "tl": {
+      "a": "checked the facts",
+      "b": "made a decision",
+      "kind": "seq"
+     },
+     "wrong": {
+      "0": "had made فخ: القرار صار بعد الفحص، مو قبله.",
+      "2": "has made مضارع تام، ما يركب مع checked.",
+      "3": "makes مضارع."
+     },
+     "trick": "T3",
+     "video": {
+      "id": "wWjlgdpt_Fo",
+      "t": 1854
+     }
+    },
+    {
+     "id": "ps192",
+     "stem": "Anna watched TV and then……… to a friend on Skype.",
+     "opts": [
+      "speak",
+      "speaking",
+      "spoken",
+      "Spoke"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       5,
+       95
+      ]
+     ],
+     "err": false,
+     "clue": "watched … and then",
+     "why": "watched ماضي، و and then تكمل القصة: spoke.",
+     "mind": "and then = نفس القصة = نفس الزمن.",
+     "tr": "آنا تفرجت تلفزيون، وبعدين كلمت صديقتها سكايب.",
+     "simple": "and then توصل حدثين ورا بعض. الاثنين ماضي. speak ← spoke. مثال: I ate and then I slept.",
+     "tl": {
+      "a": "watched TV",
+      "b": "spoke",
+      "kind": "seq"
+     },
+     "wrong": {
+      "0": "speak مضارع.",
+      "1": "speaking ناقصة بدون was.",
+      "2": "spoken تبي has أو had قبلها."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "ps1138",
+     "stem": "By the time I ........................... in Jeddah, I was hungry. Therefore, I bought a pizza.",
+     "opts": [
+      "arrived",
+      "am arriving",
+      "have arrived",
+      "have been arriving"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       30,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "By the time … was",
+     "why": "was و bought ماضي، فنقول arrived.",
+     "mind": "الجوع كان موجود لما وصلت.",
+     "tr": "لما وصلت جدة كنت جوعان، فاشتريت بيتزا.",
+     "simple": "by the time هنا مثل when. الجمل كلها ماضي. مثال: By the time I got home, I was tired.",
+     "tl": {
+      "a": "was hungry",
+      "b": "arrived",
+      "kind": "in"
+     },
+     "wrong": {
+      "1": "am arriving مضارع.",
+      "2": "have arrived ما يركب مع was.",
+      "3": "have been arriving نفس المشكلة."
+     },
+     "trick": "T3",
+     "video": {
+      "id": "C0N9HA6A8nY",
+      "t": 1767
+     }
+    },
+    {
+     "id": "ps39",
+     "stem": "The postman had already delivered the mail by the time I ........................... for work this morning.",
+     "opts": [
+      "have left",
+      "had left",
+      "leave",
+      "left"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       1,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "had … by the time",
+     "why": "had delivered الأقدم، وأنا طلعت بعده: left.",
+     "mind": "had للأقدم، و V2 للأحدث.",
+     "tr": "ساعي البريد كان موصل البريد قبل ما أطلع للدوام الصبح.",
+     "simple": "حدثين: الأقدم ياخذ had، والثاني ياخذ V2. مثال: The bus had left by the time I arrived.",
+     "tl": {
+      "a": "had delivered",
+      "b": "left",
+      "kind": "seq"
+     },
+     "wrong": {
+      "0": "have left مضارع تام.",
+      "1": "had left فخ: had محجوزة للحدث الأقدم.",
+      "2": "leave مضارع، والصبح خلص."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "ps1398",
+     "stem": "I did some shopping while I .................. at the mall.",
+     "opts": [
+      "am",
+      "been",
+      "were",
+      "was"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       37,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "did … while",
+     "why": "did ماضي، والفاعل I: was.",
+     "mind": "I ← was، مو were.",
+     "tr": "سويت شوية تسوق وأنا في المول.",
+     "simple": "الجملة ماضي. و I دايم معها was. مثال: I was happy yesterday.",
+     "tl": {
+      "a": "was at the mall",
+      "b": "did shopping",
+      "kind": "in"
+     },
+     "wrong": {
+      "0": "am مضارع.",
+      "1": "been لحالها تبي has أو had.",
+      "2": "were مع I غلط."
+     },
+     "trick": "N"
+    }
+   ]
+  },
+  {
+   "key": "g5",
+   "title": "دفعة 5: حددي الخطأ",
+   "qs": [
+    {
+     "id": "ps84",
+     "stem": "Which of the underlined words or phrases is INCORRECT? Last night, Alia makes Vietnamese rice pudding with black-eyed peas for dessert.",
+     "opts": [
+      "makes",
+      "with",
+      "for",
+      "dessert"
+     ],
+     "ans": 0,
+     "count": 3,
+     "refs": [
+      [
+       3,
+       64
+      ],
+      [
+       18,
+       64
+      ],
+      [
+       21,
+       77
+      ]
+     ],
+     "err": true,
+     "clue": "Last night",
+     "why": "Last night ماضي، فmakes غلط. الصح made.",
+     "mind": "فعل بـ s مع last = غلط.",
+     "tr": "البارحة، عليا سوت رز بالحليب فيتنامي بالفاصوليا للحلى.",
+     "simple": "في تحديد الخطأ، دوري الفعل اللي ما يناسب الزمن. مثال: Yesterday, she makes ❌ made ✅.",
+     "wrong": {
+      "1": "with صح: (بالفاصوليا).",
+      "2": "for dessert صح: (للحلى).",
+      "3": "dessert صح."
+     },
+     "trick": "T5"
+    },
+    {
+     "id": "ps88",
+     "stem": "Which of the underlined words or phrases is INCORRECT? Last month, Anna speaks three times about her new business plan to her manager.",
+     "opts": [
+      "speaks",
+      "about",
+      "plan",
+      "her manager"
+     ],
+     "ans": 0,
+     "count": 2,
+     "refs": [
+      [
+       3,
+       68
+      ],
+      [
+       18,
+       68
+      ]
+     ],
+     "err": true,
+     "clue": "Last month",
+     "why": "Last month ماضي، فspeaks غلط. الصح spoke.",
+     "mind": "في تحديد الخطأ، أول متهم الفعل اللي ما يناسب الوقت.",
+     "tr": "الشهر اللي فات، آنا تكلمت ثلاث مرات عن خطة شغلها مع مديرها.",
+     "simple": "speaks مضارع وما يركب مع last month. مثال: Last week, he spoke to me.",
+     "wrong": {
+      "1": "speak about صح.",
+      "2": "plan صح.",
+      "3": "to her manager صح."
+     },
+     "trick": "T5"
+    },
+    {
+     "id": "ps48",
+     "stem": "Which of the underlined words or phrases INCORRECT? Last month, Ahmad sends over ten messages to his boss about his job situation.",
+     "opts": [
+      "sends",
+      "his boss",
+      "about",
+      "his job situation"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       2,
+       68
+      ]
+     ],
+     "err": true,
+     "clue": "Last month",
+     "why": "Last month ماضي، فsends غلط. الصح sent.",
+     "mind": "Last month قفلت الجملة على الماضي، و sends دخيلة.",
+     "tr": "الشهر اللي فات، أحمد أرسل أكثر من عشر رسايل لمديره عن وضعه بالشغل.",
+     "simple": "sends مضارع. send فعل شاذ ماضيه sent. مثال: I sent an email yesterday.",
+     "wrong": {
+      "1": "his boss صح.",
+      "2": "about صح.",
+      "3": "his job situation صح."
+     },
+     "trick": "T5"
+    },
+    {
+     "id": "ps285",
+     "stem": "Which of the underlined words or phrases is INCORRECT? Last month, Amy watches three documentaries about Saudi Arabia to prepare a presentation to her class.",
+     "opts": [
+      "watches",
+      "about",
+      "presentation",
+      "her class"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       8,
+       68
+      ]
+     ],
+     "err": true,
+     "clue": "Last month",
+     "why": "Last month ماضي، فwatches غلط. الصح watched.",
+     "mind": "watches + last = غلط.",
+     "tr": "الشهر اللي فات، إيمي تفرجت على ثلاث وثائقيات عن السعودية عشان تحضر عرض لفصلها.",
+     "simple": "الفعل الوحيد بالجملة watches، وهو مضارع. مثال: Last week, I watched a film.",
+     "wrong": {
+      "1": "about صح.",
+      "2": "presentation صح.",
+      "3": "to her class صح."
+     },
+     "trick": "T5"
+    },
+    {
+     "id": "ps359",
+     "stem": "Which of the underlined words or phrases is INCORRECT? Yesterday, John sends two messages to his friend Ken about their trip to the desert.",
+     "opts": [
+      "sends",
+      "his friend",
+      "about",
+      "trip"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       10,
+       93
+      ]
+     ],
+     "err": true,
+     "clue": "Yesterday",
+     "why": "Yesterday ماضي، فsends غلط. الصح sent.",
+     "mind": "yesterday + sends = غلط.",
+     "tr": "أمس، جون أرسل رسالتين لصديقه كين عن رحلتهم للبر.",
+     "simple": "أي فعل مضارع مع yesterday هو الغلط. مثال: Yesterday, he sent me a photo.",
+     "wrong": {
+      "1": "his friend صح.",
+      "2": "about صح.",
+      "3": "trip صح."
+     },
+     "trick": "T5"
+    },
+    {
+     "id": "ps414",
+     "stem": "Which of the underlined words or phrases is INCORRECT? Last night, Ali reads two articles about marketing to prepare for his meeting with his customers.",
+     "opts": [
+      "reads",
+      "about",
+      "meeting",
+      "his customers"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       12,
+       68
+      ]
+     ],
+     "err": true,
+     "clue": "Last night",
+     "why": "Last night ماضي، فreads غلط. الصح read.",
+     "mind": "read ماضيها read، بس تنطق رِد.",
+     "tr": "البارحة، علي قرا مقالتين عن التسويق عشان يتجهز لاجتماعه مع عملائه.",
+     "simple": "reads بـ s يعني مضارع. ماضي read يتكتب read. مثال: I read a story last night.",
+     "wrong": {
+      "1": "about صح.",
+      "2": "meeting صح.",
+      "3": "his customers صح."
+     },
+     "trick": "T5"
+    },
+    {
+     "id": "ps1009",
+     "stem": "Which of the underlined words or phrases is INCORRECT? Last week, Marks writes three emails about his new business plan to his boss.",
+     "opts": [
+      "writes",
+      "about",
+      "plan",
+      "his boss"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       27,
+       73
+      ]
+     ],
+     "err": true,
+     "clue": "Last week",
+     "why": "Last week ماضي، فwrites غلط. الصح wrote.",
+     "mind": "Last week: كل أفعال الجملة تلبس ماضي.",
+     "tr": "الأسبوع اللي فات، ماركس كتب ثلاث إيميلات عن خطة شغله لمديره.",
+     "simple": "writes مضارع. write فعل شاذ ماضيه wrote. مثال: She wrote a poem last week.",
+     "wrong": {
+      "1": "about صح.",
+      "2": "plan صح.",
+      "3": "to his boss صح."
+     },
+     "trick": "T5"
+    },
+    {
+     "id": "ps1084",
+     "stem": "Which one of the UNDERLINED words or phrases is INCORRECT? Ahmed thought his team would lose the game, but then in the last few minutes, they score and won the game.",
+     "opts": [
+      "his",
+      "in",
+      "last",
+      "score"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       29,
+       null
+      ]
+     ],
+     "err": true,
+     "clue": "thought … won",
+     "why": "thought و won ماضي، فscore غلط. الصح scored.",
+     "mind": "and تربط فعلين بنفس الزمن.",
+     "tr": "أحمد حسب إن فريقه بيخسر، بس في آخر الدقايق سجلوا وفازوا.",
+     "simple": "score and won: لازم الاثنين ماضي. مثال: They scored and won.",
+     "wrong": {
+      "0": "his صح.",
+      "1": "in the last few minutes صح.",
+      "2": "last صح."
+     },
+     "trick": "T5"
+    },
+    {
+     "id": "ps156",
+     "stem": "Which one of the underlined words or phrases is INCORRECT? I usually drink tea without milk, but since I had a stomachache, I drunk it with milk.",
+     "opts": [
+      "without",
+      "but",
+      "since",
+      "drunk"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       4,
+       97
+      ]
+     ],
+     "err": true,
+     "clue": "had a stomachache",
+     "why": "had ماضي، فdrunk غلط. الصح drank.",
+     "mind": "drunk لحالها مثل باب بدون مفتاح: تبي has.",
+     "tr": "عادة أشرب الشاي بدون حليب، بس لأن بطني كان يوجعني شربته بحليب.",
+     "simple": "had ماضي، فالفعل الثاني ماضي بعد. drink ماضيه drank، و drunk هو V3. مثال: I drank coffee yesterday.",
+     "wrong": {
+      "0": "without صح.",
+      "1": "but صح.",
+      "2": "since صح: هنا تعني لأن."
+     },
+     "trick": "T5",
+     "note": "since هنا معناها لأن، مو من."
+    }
+   ]
+  },
+  {
+   "key": "g6",
+   "title": "دفعة 6: بدون كلمة دليل",
+   "qs": [
+    {
+     "id": "ps94",
+     "stem": "I actually ……. to study English, but my friends told me to study Spanish instead.",
+     "opts": [
+      "want",
+      "wanted",
+      "had wanted",
+      "have wanted"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       3,
+       74
+      ]
+     ],
+     "err": false,
+     "clue": "told",
+     "why": "told ماضي، فالرغبة وقتها ماضي: wanted.",
+     "mind": "but ربطت جملتين، والثانية ماضي.",
+     "tr": "بصراحة كنت أبغى أدرس إنجليزي، بس أصحابي قالوا لي أدرس إسباني.",
+     "simple": "ما فيه كلمة وقت. بس told ماضي، فالقصة كلها ماضي. مثال: I wanted tea, but she gave me coffee.",
+     "wrong": {
+      "0": "want مضارع.",
+      "2": "had wanted ما له داعي، ما فيه حدث أقدم.",
+      "3": "have wanted ما يركب مع told."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "ps705",
+     "stem": "The horses drank all the water because they ……. So thirsty.",
+     "opts": [
+      "are",
+      "were",
+      "will be",
+      "would be"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       19,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "drank",
+     "why": "drank ماضي، والعطش كان وقتها: were.",
+     "mind": "العطش سبب الشرب، والاثنين في نفس الوقت.",
+     "tr": "الخيول شربت كل الماي لأنها كانت عطشانة مرة.",
+     "simple": "because تشرح السبب في نفس الوقت الماضي. they جمع فنقول were. مثال: We ate because we were hungry.",
+     "wrong": {
+      "0": "are مضارع.",
+      "2": "will be مستقبل.",
+      "3": "would be معناها: راح يكونون."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "ps788",
+     "stem": "He just ……………..........….the bread that his father requested this morning.",
+     "opts": [
+      "buy",
+      "buying",
+      "bought",
+      "had bought"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       21,
+       92
+      ]
+     ],
+     "err": false,
+     "clue": "requested this morning",
+     "why": "requested ماضي، و bought هو الماضي الوحيد.",
+     "mind": "just + V2 تجي بالأمريكي.",
+     "tr": "للتو اشترى الخبز اللي طلبه أبوه الصبح.",
+     "simple": "just مع الماضي البسيط صحيحة بالأمريكي. و had bought تبي حدث ثاني بعدها. مثال: I just ate lunch.",
+     "wrong": {
+      "0": "buy مضارع.",
+      "1": "buying ناقصة.",
+      "3": "had bought يبي حدث ماضي ثاني بعده."
+     },
+     "trick": "N",
+     "video": {
+      "id": "aVxufZMjIcU",
+      "t": 1112
+     }
+    },
+    {
+     "id": "ps1478",
+     "stem": "Your Dad doesn't want to go shopping. He just......... home from work.",
+     "opts": [
+      "get",
+      "got",
+      "getting",
+      "gets"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       39,
+       79
+      ]
+     ],
+     "err": false,
+     "clue": "He just … home",
+     "why": "رجع قبل شوي، و got هو الماضي الوحيد.",
+     "mind": "just got = توه رجع.",
+     "tr": "أبوك ما يبغى يروح يتسوق. توه راجع من الدوام.",
+     "simple": "just هنا = توه. وبالأمريكي نقول just + الماضي. مثال: She just got here.",
+     "wrong": {
+      "0": "get مضارع، ومع He لازم gets.",
+      "2": "getting ناقصة.",
+      "3": "gets عادة يومية، والمعنى: توه رجع."
+     },
+     "trick": "N"
+    }
+   ]
+  },
+  {
+   "key": "two",
+   "title": "أسئلة فيها قاعدتين",
+   "qs": [
+    {
+     "id": "ps596",
+     "stem": "The nurse asked the lady how she………….after taking the medication.",
+     "opts": [
+      "felt",
+      "feel",
+      "felling",
+      "Has felt"
+     ],
+     "ans": 0,
+     "count": 2,
+     "refs": [
+      [
+       16,
+       99
+      ],
+      [
+       42,
+       100
+      ]
+     ],
+     "err": false,
+     "clue": "asked … how",
+     "why": "asked ماضي، فالسؤال المنقول يرجع ماضي: felt.",
+     "mind": "asked = رجّعي الفعل خطوة للماضي.",
+     "tr": "الممرضة سألت السيدة كيف حست بعد ما أخذت الدواء.",
+     "simple": "الكلام المنقول بعد asked يرجع للماضي. feel ← felt. مثال: She asked how I felt.",
+     "wrong": {
+      "1": "feel مضارع، ومع she لازم feels.",
+      "2": "felling كلمة ثانية: تقطيع شجر.",
+      "3": "Has felt ما يركب مع asked."
+     },
+     "trick": "N",
+     "second": "الكلام المنقول"
+    },
+    {
+     "id": "ps210",
+     "stem": "John's teacher told him that he…………an excellent presentation yesterday.",
+     "opts": [
+      "give",
+      "gives",
+      "giving",
+      "gave"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       6,
+       73
+      ]
+     ],
+     "err": false,
+     "clue": "yesterday",
+     "why": "yesterday يعني ماضي، و told منقول: gave.",
+     "mind": "told + yesterday = V2.",
+     "tr": "معلم جون قال له إنه قدم عرض ممتاز أمس.",
+     "simple": "yesterday تكفي لحالها. give ← gave. مثال: He said he gave a talk yesterday.",
+     "wrong": {
+      "0": "give مضارع.",
+      "1": "gives مضارع.",
+      "2": "giving ناقصة."
+     },
+     "trick": "T1",
+     "second": "الكلام المنقول"
+    },
+    {
+     "id": "ps1596",
+     "stem": "Mike: I’m not very interested in biology. Ken: So why did you tell the professors that you…………. fascinated by it?",
+     "opts": [
+      "were",
+      "are",
+      "have",
+      "did"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       42,
+       77
+      ]
+     ],
+     "err": false,
+     "clue": "did you tell … that you",
+     "why": "tell ماضي، فالكلام المنقول يرجع: were.",
+     "mind": "did you tell = رجعي خطوة.",
+     "tr": "مايك: أنا مو مهتم بالأحياء. كين: أجل ليش قلت للدكاترة إنك مبهور فيها؟",
+     "simple": "الكلام اللي قاله صار في الماضي، فنقول you were. مثال: You told me you were busy.",
+     "wrong": {
+      "1": "are فخ: هو الحين مو مهتم.",
+      "2": "have fascinated غلط، تبي be.",
+      "3": "did ما يجي بعدها V3."
+     },
+     "trick": "N",
+     "second": "الكلام المنقول"
+    },
+    {
+     "id": "ps1647",
+     "stem": "What are you doing at work, Linda? Your daughter told me you…………….on holiday.",
+     "opts": [
+      "are",
+      "have been",
+      "are being",
+      "were"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       43,
+       88
+      ]
+     ],
+     "err": false,
+     "clue": "told me you",
+     "why": "told ماضي، فالكلام المنقول يرجع: were.",
+     "mind": "told me = رجعي are لـ were.",
+     "tr": "وش تسوين بالدوام يا ليندا؟ بنتك قالت لي إنك بإجازة.",
+     "simple": "بنتها قالت كذا قبل، فالكلام يرجع للماضي. مثال: He told me you were sick.",
+     "wrong": {
+      "0": "are فخ: هي الحين بالدوام.",
+      "1": "have been ما يرجع للماضي.",
+      "2": "are being غلط مع on holiday."
+     },
+     "trick": "N",
+     "second": "الكلام المنقول"
+    },
+    {
+     "id": "ps1547",
+     "stem": "Which one of the underlined words or phrases is INCORRECT? Last week, Adam writes three essays about biology and sent them to his teacher.",
+     "opts": [
+      "writes",
+      "about",
+      "them",
+      "his teacher"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       41,
+       68
+      ]
+     ],
+     "err": true,
+     "clue": "Last week … sent",
+     "why": "Last week ماضي، و sent ماضي، فwrites غلط. الصح wrote.",
+     "mind": "and تبي نفس الزمن على الجهتين.",
+     "tr": "الأسبوع اللي فات، آدم كتب ثلاث مقالات عن الأحياء وأرسلها لمعلمه.",
+     "simple": "الفعلين حول and لازم نفس الزمن. مثال: She cooked and served dinner.",
+     "wrong": {
+      "1": "about صح.",
+      "2": "them صح (يرجع على essays).",
+      "3": "to his teacher صح."
+     },
+     "trick": "T5",
+     "second": "التوازي في الجملة"
+    },
+    {
+     "id": "ps23",
+     "stem": "Working in a university last year ...... very interesting.",
+     "opts": [
+      "is",
+      "was",
+      "can be",
+      "could be"
+     ],
+     "ans": 1,
+     "count": 2,
+     "refs": [
+      [
+       1,
+       null
+      ],
+      [
+       30,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "last year",
+     "why": "last year خلصت، و Working فاعل مفرد: was.",
+     "mind": "Working = شي واحد = was.",
+     "tr": "الشغل في جامعة السنة اللي فاتت كان ممتع مرة.",
+     "simple": "Working in a university كله فاعل واحد. مفرد وماضي = was. مثال: Swimming last summer was fun.",
+     "wrong": {
+      "0": "is مضارع، والشغل خلص.",
+      "2": "can be معناها (ممكن يكون) للحين.",
+      "3": "could be تخمين، مو شي صار."
+     },
+     "trick": "T1",
+     "second": "ing في أول الجملة (فاعل مفرد)"
+    },
+    {
+     "id": "ps586",
+     "stem": "Writing long letters ………. very common a hundred years ago.",
+     "opts": [
+      "is",
+      "was",
+      "has been",
+      "had been"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       16,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "a hundred years ago",
+     "why": "ago خلص، و Writing فاعل مفرد: was.",
+     "mind": "قبل مية سنة، كل شي was.",
+     "tr": "كتابة الرسايل الطويلة كانت منتشرة قبل مية سنة.",
+     "simple": "Writing long letters فاعل واحد. مع ago نقول was. مثال: Sending letters was common years ago.",
+     "wrong": {
+      "0": "is مضارع.",
+      "2": "has been ما يجي مع ago.",
+      "3": "had been يبي حدث ماضي ثاني."
+     },
+     "trick": "T1",
+     "second": "ing في أول الجملة (فاعل مفرد)"
+    },
+    {
+     "id": "ps1072",
+     "stem": "Which one of the underlined words or phrases is INCORRECT? The lost watch was finded in the last place you would think of. It was a happy end to a sad story.",
+     "opts": [
+      "was",
+      "finded",
+      "last",
+      "story"
+     ],
+     "ans": 1,
+     "count": 3,
+     "refs": [
+      [
+       28,
+       96
+      ],
+      [
+       36,
+       null
+      ],
+      [
+       38,
+       null
+      ]
+     ],
+     "err": true,
+     "clue": "was … It was",
+     "why": "was found مبني للمجهول، والتصريف الثالث من find هو found.",
+     "mind": "finded كلمة مخترعة: find شاذ، ما ياخذ ed.",
+     "tr": "الساعة الضايعة انلقت في آخر مكان تتوقعه. نهاية حلوة لقصة حزينة.",
+     "simple": "بعد was في المجهول نحط V3. find ماضيه وتصريفه الثالث found. مثال: The keys were found yesterday.",
+     "wrong": {
+      "0": "was صح: الساعة انلقت (مجهول).",
+      "2": "last صح: (آخر مكان).",
+      "3": "story صح."
+     },
+     "trick": "N",
+     "second": "المبني للمجهول (was + V3)"
+    },
+    {
+     "id": "ps702",
+     "stem": "Which of the underlined words in the following sentence is INCORRECT? The English premier league was wined this year in the last minutes of the final game. It was a nail-biting finish.",
+     "opts": [
+      "was",
+      "wined",
+      "last",
+      "finish"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       19,
+       86
+      ]
+     ],
+     "err": true,
+     "clue": "was … It was",
+     "why": "was won مبني للمجهول، والتصريف الثالث من win هو won.",
+     "mind": "wined كلمة مخترعة: win شاذ، ما ياخذ ed.",
+     "tr": "الدوري الإنجليزي انفاز فيه هالسنة في آخر دقايق المباراة النهائية. نهاية مشدودة.",
+     "simple": "بعد was في المجهول نحط V3. win تصير won. مثال: The match was won by our team.",
+     "wrong": {
+      "0": "was صح: الدوري انفاز فيه (مجهول).",
+      "2": "last صح.",
+      "3": "finish صح: نهاية."
+     },
+     "trick": "N",
+     "second": "المبني للمجهول (was + V3)"
+    }
+   ]
+  }
+ ],
+ "slug": "past-simple",
+ "title": "الماضي البسيط",
+ "en": "Past Simple",
+ "family": "الأزمنة",
+ "stats": {
+  "total": 76,
+  "unique": 62,
+  "models": 38
+ },
+ "irregular": [
+  [
+   "go",
+   "went",
+   "gone"
+  ],
+  [
+   "eat",
+   "ate",
+   "eaten"
+  ],
+  [
+   "find",
+   "found",
+   "found"
+  ],
+  [
+   "win",
+   "won",
+   "won"
+  ],
+  [
+   "speak",
+   "spoke",
+   "spoken"
+  ],
+  [
+   "send",
+   "sent",
+   "sent"
+  ],
+  [
+   "read",
+   "read",
+   "read"
+  ],
+  [
+   "write",
+   "wrote",
+   "written"
+  ],
+  [
+   "give",
+   "gave",
+   "given"
+  ],
+  [
+   "drink",
+   "drank",
+   "drunk"
+  ],
+  [
+   "freeze",
+   "froze",
+   "frozen"
+  ],
+  [
+   "mistake",
+   "mistook",
+   "mistaken"
+  ],
+  [
+   "stand",
+   "stood",
+   "stood"
+  ],
+  [
+   "break",
+   "broke",
+   "broken"
+  ],
+  [
+   "buy",
+   "bought",
+   "bought"
+  ],
+  [
+   "tell",
+   "told",
+   "told"
+  ],
+  [
+   "say",
+   "said",
+   "said"
+  ],
+  [
+   "get",
+   "got",
+   "got / gotten"
+  ],
+  [
+   "see",
+   "saw",
+   "seen"
+  ],
+  [
+   "make",
+   "made",
+   "made"
+  ],
+  [
+   "drive",
+   "drove",
+   "driven"
+  ]
+ ],
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "كلمة وقت منتهي ← V2",
+   "how": "دوري yesterday / last / ago / when I was. لقيتيها؟ اختاري V2.",
+   "test": "جربته على 36 سؤال في الملف فيها كلمة وقت منتهي (32 أزمنة + 4 فيها قاعدتين). نجح في 30.",
+   "except": [
+    "since last Monday ← have been trying (سؤال واحد).",
+    "while I … last night ← was + ing (سؤالين).",
+    "because + حدث أقدم ← had + V3 (سؤالين).",
+    "is believed to ← have visited (سؤال واحد)."
+   ]
+  },
+  {
+   "key": "T2",
+   "name": "was … when ____ ← V2",
+   "how": "حدث طويل أو مكان، وبعد when الفراغ؟ الحدث القصير ياخذ V2.",
+   "test": "جربته على 8 أسئلة في الملف. نجح في 8.",
+   "except": [
+    "إذا الفراغ في الحدث الطويل نفسه، الجواب was + ing."
+   ]
+  },
+  {
+   "key": "T3",
+   "name": "before / and then / by the time ← V2",
+   "how": "الجملة الثانية ماضي، والفراغ بعد before أو and then؟ اختاري V2.",
+   "test": "جربته على 9 أسئلة في الملف. نجح في 9.",
+   "except": [
+    "After في أول الجملة غالبًا had + V3 (سؤال واحد)."
+   ]
+  },
+  {
+   "key": "T4",
+   "name": "did / didn't ← الفعل الأصلي",
+   "how": "بعد did أو didn't الفعل بدون تغيير.",
+   "test": "جربته على سؤالين في الملف. نجح في 2.",
+   "except": []
+  },
+  {
+   "key": "T5",
+   "name": "حددي الخطأ: فعل مو ماضي مع Last / Yesterday",
+   "how": "دوري الفعل اللي مو بالماضي. هو الغلط.",
+   "test": "جربته على 16 سؤال تحديد خطأ فيها كلمة وقت منتهي. نجح في 16. التصحيح V2 في 11.",
+   "except": [
+    "في 5 التصحيح مو V2: has ← have (فاعل جمع)، أو have ← had (حدث أقدم)."
+   ]
+  }
+ ],
+ "lesson": [
+  {
+   "t": "الفكرة",
+   "lines": [
+    "الماضي البسيط لشي صار وخلص.",
+    "والوقت اللي صار فيه انتهى بعد."
+   ],
+   "ex": "{Name} <b class=\"v\">visited</b> {his} uncle <b class=\"k\">yesterday</b>.",
+   "ar": "{name} {زارت عمها|زار عمه} أمس. الزيارة خلصت، وأمس خلص.",
+   "widget": "timeline",
+   "check": {
+    "q": "{Name} ____ {his} grandmother last Friday.",
+    "opts": [
+     "visits",
+     "visited",
+     "has visited",
+     "is visiting"
+    ],
+    "ans": 1,
+    "why": "last Friday خلص، فنقول visited."
+   },
+   "video": {
+    "id": "7NOl16Sfp3Y",
+    "t": 1086,
+    "title": "مراجعة الأزمنة (ستيب بدون تعقيد)"
+   }
+  },
+  {
+   "t": "الشكل",
+   "lines": [
+    "إثبات: الفاعل + V2. العادي نزيد ed، والشاذ نحفظه.",
+    "نفي وسؤال: did أو didn't + الفعل الأصلي."
+   ],
+   "ex": "{Name} <b class=\"v\">went</b> home. {He} <b class=\"v\">didn't go</b> out. <b class=\"v\">Did</b> {he} <b class=\"v\">sleep</b>?",
+   "ar": "{name} {راحت|راح} البيت. ما {طلعت|طلع}. {نامت|نام}؟",
+   "irregular": true,
+   "check": {
+    "q": "{Name} didn't ____ the email last night.",
+    "opts": [
+     "sent",
+     "send",
+     "sends",
+     "sending"
+    ],
+    "ans": 1,
+    "why": "بعد didn't يرجع الفعل لأصله: send."
+   }
+  },
+  {
+   "t": "الكلمات الدليل",
+   "lines": [
+    "yesterday، last، ago، when I was = وقت خلص.",
+    "شفتي وحدة منها؟ اختاري V2."
+   ],
+   "chips": [
+    "yesterday",
+    "last night / week / year",
+    "… ago",
+    "when I was …",
+    "in 2010"
+   ],
+   "ex": "{Name} <b class=\"v\">played</b> football three days <b class=\"k\">ago</b>.",
+   "ar": "{name} {لعبت|لعب} كورة قبل ثلاث أيام.",
+   "check": {
+    "q": "{Name} ____ to Riyadh two weeks ago.",
+    "opts": [
+     "go",
+     "went",
+     "have gone",
+     "had gone"
+    ],
+    "ans": 1,
+    "why": "ago تعني الماضي البسيط: went."
+   },
+   "video": {
+    "id": "eN9DSTobyIA",
+    "t": 450,
+    "title": "الكلمات الدالة على الماضي"
+   }
+  },
+  {
+   "t": "الفخاخ",
+   "lines": [
+    "just يجرك لـ has، بس ago أو last تقفل الباب.",
+    "didn't + الفعل الأصلي. didn't went غلط."
+   ],
+   "ex": "{Name} just <b class=\"v\">finished</b> {his} paper an hour <b class=\"k\">ago</b>.",
+   "ar": "{name} {خلصت بحثها|خلص بحثه} قبل ساعة.",
+   "check": {
+    "q": "{Name} just ____ {his} homework ten minutes ago.",
+    "opts": [
+     "has finished",
+     "finished",
+     "finishes",
+     "had finished"
+    ],
+    "ans": 1,
+    "why": "ago أقوى من just، فنقول finished."
+   }
+  },
+  {
+   "t": "الفرق عن الأزمنة اللي تشبهه",
+   "lines": [
+    "أقرب 3 أزمنة للماضي البسيط.",
+    "كل واحد له شغلة:"
+   ],
+   "pairs": [
+    [
+     "V2",
+     "وقت معروف وخلص"
+    ],
+    [
+     "has + V3",
+     "صار، وما يهمنا متى"
+    ],
+    [
+     "was + ing",
+     "حدث طويل كان شغال"
+    ],
+    [
+     "had + V3",
+     "الأقدم من حدثين"
+    ]
+   ],
+   "ex": "{Name} <b class=\"v\">was sleeping</b> <b class=\"k\">when</b> the phone <b class=\"v\">rang</b>.",
+   "ar": "{name} {كانت نايمة|كان نايم} لما رن الجوال. النوم طويل، والرنة قصيرة.",
+   "check": {
+    "q": "{Name} was reading when {his} sister ____ in.",
+    "opts": [
+     "comes",
+     "came",
+     "had come",
+     "was coming"
+    ],
+    "ans": 1,
+    "why": "الحدث القصير بعد when ياخذ V2: came."
+   }
+  }
+ ],
+ "review": {
+  "rule": "شي صار وخلص في وقت معروف.",
+  "formula": "I <b class=\"v\">played</b> · I <b class=\"v\">didn't play</b> · <b class=\"v\">Did</b> you <b class=\"v\">play</b>?",
+  "see": [
+   [
+    "yesterday / last / ago",
+    "V2",
+    "30/36"
+   ],
+   [
+    "was … when ___",
+    "V2",
+    "8/8"
+   ],
+   [
+    "before / and then / by the time ___",
+    "V2",
+    "9/9"
+   ],
+   [
+    "didn't ___",
+    "الفعل الأصلي",
+    "2/2"
+   ],
+   [
+    "حددي الخطأ + Last",
+    "الفعل اللي مو ماضي = الغلط",
+    "16/16"
+   ]
+  ],
+  "traps": [
+   [
+    "didn't went",
+    "didn't go"
+   ],
+   [
+    "has finished … ago",
+    "finished … ago"
+   ],
+   [
+    "Before he had made",
+    "Before he made"
+   ]
+  ],
+  "mind": "الماضي ملف مقفول، و yesterday و last و ago هي القفل."
+ }
+}

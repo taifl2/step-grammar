@@ -1,0 +1,1057 @@
+{
+ "slug": "past-perfect",
+ "title": "الماضي التام",
+ "en": "Past Perfect",
+ "family": "الأزمنة",
+ "stats": {
+  "total": 25,
+  "unique": 23,
+  "models": 17
+ },
+ "lesson": [
+  {
+   "t": "الفكرة",
+   "lines": [
+    "الماضي التام للحدث الأقدم من بين حدثين في الماضي.",
+    "الأول ياخذ had + V3، والثاني V2."
+   ],
+   "ex": "{Name} <b class=\"v\">had eaten</b> before {he} <b class=\"v\">went</b> out.",
+   "ar": "{name} {كانت ماكلة|كان ماكل} قبل ما {تطلع|يطلع}.",
+   "check": {
+    "q": "When we arrived, the movie ____.",
+    "opts": [
+     "starts",
+     "had started",
+     "has started",
+     "is starting"
+    ],
+    "ans": 1,
+    "why": "الفيلم بدأ قبل ما نوصل: had started."
+   },
+   "video": {
+    "id": "7NOl16Sfp3Y",
+    "t": 776,
+    "title": "الماضي التام (ستيب بدون تعقيد)"
+   }
+  },
+  {
+   "t": "الشكل",
+   "lines": [
+    "had + V3 مع كل الفاعلين.",
+    "نفي: hadn't + V3. وللمدة: had been + ing."
+   ],
+   "ex": "{He} <b class=\"v\">had finished</b>. {He} <b class=\"v\">hadn't finished</b>. {He} <b class=\"v\">had been waiting</b>.",
+   "ar": "كان {مخلصة|مخلص}. ما كان {مخلصة|مخلص}. كان {تنتظر|ينتظر}.",
+   "check": {
+    "q": "She ____ her keys, so she couldn't open the door.",
+    "opts": [
+     "has lost",
+     "loses",
+     "had lost",
+     "was losing"
+    ],
+    "ans": 2,
+    "why": "ضاعت قبل ما تحاول تفتح: had lost."
+   }
+  },
+  {
+   "t": "الكلمات الدليل",
+   "lines": [
+    "by the time، before، after، because، knew، found out.",
+    "والفراغ للحدث اللي صار أول."
+   ],
+   "chips": [
+    "by the time",
+    "before / after",
+    "because",
+    "knew / found out",
+    "already"
+   ],
+   "ex": "By the time I <b class=\"v\">arrived</b>, they <b class=\"v\">had left</b>.",
+   "ar": "لما وصلت، كانوا طالعين.",
+   "check": {
+    "q": "By the time the police came, the thief ____.",
+    "opts": [
+     "escaped",
+     "escapes",
+     "has escaped",
+     "had escaped"
+    ],
+    "ans": 3,
+    "why": "هرب قبل ما توصل الشرطة: had escaped."
+   }
+  },
+  {
+   "t": "الفخاخ",
+   "lines": [
+    "have في جملة كلها ماضي غلط. الصح had.",
+    "بعد by the time الحدث الثاني V2، مو had."
+   ],
+   "ex": "She forgot where she <b class=\"v\">had</b> put her bag.",
+   "ar": "نست وين حطت شنطتها. مو have.",
+   "check": {
+    "q": "By the time I ____ home, my brother had cooked dinner.",
+    "opts": [
+     "had got",
+     "got",
+     "get",
+     "have got"
+    ],
+    "ans": 1,
+    "why": "بعد by the time الحدث الأحدث V2: got."
+   }
+  },
+  {
+   "t": "الفرق عن الأزمنة اللي تشبهه",
+   "lines": [
+    "أقرب 3 أزمنة للماضي التام.",
+    "كل واحد له شغلة:"
+   ],
+   "pairs": [
+    [
+     "had + V3",
+     "الأقدم من حدثين"
+    ],
+    [
+     "V2",
+     "الحدث الأحدث"
+    ],
+    [
+     "had been + ing",
+     "مدة قبل حدث ماضي"
+    ],
+    [
+     "has + V3",
+     "النتيجة الحين"
+    ]
+   ],
+   "ex": "{Name} <b class=\"v\">had been studying</b> for hours when {he} <b class=\"v\">fell</b> asleep.",
+   "ar": "{name} {كانت تذاكر|كان يذاكر} ساعات لين {نامت|نام}.",
+   "check": {
+    "q": "They ____ for two hours when the bus finally came.",
+    "opts": [
+     "have been waiting",
+     "had been waiting",
+     "waited",
+     "are waiting"
+    ],
+    "ans": 1,
+    "why": "مدة قبل حدث ماضي: had been waiting."
+   }
+  }
+ ],
+ "review": {
+  "rule": "الحدث الأقدم من بين حدثين في الماضي.",
+  "formula": "I <b class=\"v\">had left</b> · I <b class=\"v\">hadn't left</b> · <b class=\"v\">Had</b> you <b class=\"v\">left</b>?",
+  "see": [
+   [
+    "because / knew / found out ___",
+    "had + V3",
+    "12/20"
+   ],
+   [
+    "by the time / when + V2، والفراغ للأقدم",
+    "had + V3",
+    "9/11"
+   ],
+   [
+    "for hours … when + V2",
+    "had been + ing",
+    "6/6"
+   ],
+   [
+    "حددي الخطأ: have في جملة ماضي",
+    "had",
+    "6/6"
+   ]
+  ],
+  "traps": [
+   [
+    "she have put",
+    "she had put"
+   ],
+   [
+    "By the time I had arrived",
+    "By the time I arrived"
+   ],
+   [
+    "knew she has made",
+    "knew she had made"
+   ]
+  ],
+  "mind": "had مثل الأخ الكبير: دايم جا أول."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "because / knew / found out ← had + V3",
+   "how": "الجملة ماضي، والفراغ لشي صار قبلها؟ اختاري had + V3.",
+   "test": "جربته على 20 سؤال فيها because أو knew أو found out وأخواتها. نجح في 12.",
+   "except": [
+    "الحدث كان شغال وقتها ← was + ing (3).",
+    "الكلام عن المستقبل ← is + ing (3).",
+    "حال أو حدث في نفس الوقت ← V2 أو were (2)."
+   ]
+  },
+  {
+   "key": "T2",
+   "name": "by the time / when + V2 ← had للحدث الأقدم",
+   "how": "by the time أو when + فعل ماضي، والفراغ في الجملة الثانية؟ اختاري had + V3.",
+   "test": "جربته على 11 سؤال. نجح في 9.",
+   "except": [
+    "all of a sudden أو about to ← was + ing أو were about to (سؤالين)."
+   ]
+  },
+  {
+   "key": "T3",
+   "name": "for + مدة قبل حدث ماضي ← had been",
+   "how": "مدة (for hours) وحدث ماضي بعدها (when … came)؟ اختاري had been.",
+   "test": "جربته على 6 أسئلة. نجح في 6.",
+   "except": []
+  },
+  {
+   "key": "T4",
+   "name": "حددي الخطأ: have في جملة ماضي ← had",
+   "how": "الجملة فيها forgot أو knew أو felt، وفيها have؟ have هي الغلط.",
+   "test": "جربته على 6 أسئلة. نجح في 6.",
+   "except": []
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: الحدث الأقدم",
+   "qs": [
+    {
+     "id": "pap472",
+     "stem": "Diana found the course very easy, because her mother …………… many of the topics to her last year.",
+     "opts": [
+      "she explained",
+      "she explains",
+      "had explained",
+      "has explained"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       13,
+       86
+      ]
+     ],
+     "err": false,
+     "clue": "because … last year",
+     "why": "الشرح صار قبل ما تلقى الكورس سهل: had explained.",
+     "mind": "because هنا ترجع خطوة لورا.",
+     "tr": "ديانا لقت الكورس سهل مرة، لأن أمها شرحت لها مواضيع كثير السنة اللي فاتت.",
+     "simple": "found ماضي. والشرح صار قبله، فنقول had + V3. مثال: I passed because I had studied.",
+     "wrong": {
+      "0": "she explained فيها she زيادة.",
+      "1": "she explains فيها she زيادة ومضارع.",
+      "3": "has explained ما يركب مع found."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "had explained",
+      "b": "found it easy",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap984",
+     "stem": "Chris found the finance exam very easy, because his teacher ............ him everything he needed to know.",
+     "opts": [
+      "he told",
+      "he tell",
+      "had told",
+      "has told"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       26,
+       88
+      ]
+     ],
+     "err": false,
+     "clue": "because",
+     "why": "المعلم قال له قبل الاختبار: had told.",
+     "mind": "السبب صار قبل النتيجة = had.",
+     "tr": "كريس لقى اختبار المالية سهل، لأن معلمه قال له كل اللي يحتاج يعرفه.",
+     "simple": "found ماضي، والكلام صار قبله. had + V3. مثال: She was ready because she had prepared.",
+     "wrong": {
+      "0": "he told فيها he زيادة.",
+      "1": "he tell فيها he زيادة.",
+      "3": "has told ما يركب مع found."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "had told",
+      "b": "found it easy",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap588",
+     "stem": "The girl was holding the knife carefully because her parents ............……. her how to do it.",
+     "opts": [
+      "they shown",
+      "they show",
+      "had shown",
+      "have showed"
+     ],
+     "ans": 2,
+     "count": 2,
+     "refs": [
+      [
+       16,
+       91
+      ],
+      [
+       43,
+       98
+      ]
+     ],
+     "err": false,
+     "clue": "because",
+     "why": "أهلها علموها قبل: had shown.",
+     "mind": "تعلمت قبل، فمسكت السكين صح = had.",
+     "tr": "البنت كانت ماسكة السكين بحذر، لأن أهلها علموها كيف.",
+     "simple": "was holding ماضي. والتعليم صار قبله: had shown. مثال: He drove well because his dad had taught him.",
+     "wrong": {
+      "0": "they shown فيها they زيادة.",
+      "1": "they show فيها they زيادة.",
+      "3": "have showed غلط، وما يركب مع was."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "had shown",
+      "b": "was holding",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap146",
+     "stem": "Bob wrote a very nice and well-organized essay, just like his teacher ...... him.",
+     "opts": [
+      "he taught",
+      "he teaches",
+      "has taught",
+      "had taught"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       4,
+       87
+      ]
+     ],
+     "err": false,
+     "clue": "wrote … just like",
+     "why": "التعليم صار قبل الكتابة: had taught.",
+     "mind": "تعلم قبل، فكتب صح = had.",
+     "tr": "بوب كتب مقال حلو ومرتب، مثل ما علمه معلمه.",
+     "simple": "wrote ماضي، والتعليم قبله. had + V3. مثال: She cooked it just like her mom had shown her.",
+     "wrong": {
+      "0": "he taught فيها he زيادة.",
+      "1": "he teaches فيها he زيادة.",
+      "2": "has taught ما يركب مع wrote."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "had taught",
+      "b": "wrote",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap1134",
+     "stem": "My Mom was angry with me yesterday because I ................... to do the shopping.",
+     "opts": [
+      "used to forget",
+      "was forgetting",
+      "have forgotten",
+      "had forgotten"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       30,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "was angry … because",
+     "why": "النسيان صار قبل زعلها: had forgotten.",
+     "mind": "السبب أقدم من الزعل = had.",
+     "tr": "أمي كانت زعلانة مني أمس لأني نسيت أسوي المقاضي.",
+     "simple": "was angry ماضي، والنسيان صار قبله. مثال: He was sad because he had lost his bag.",
+     "wrong": {
+      "0": "used to forget عادة قديمة.",
+      "1": "was forgetting ما يناسب النسيان.",
+      "2": "have forgotten ما يركب مع was."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "had forgotten",
+      "b": "was angry",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap32",
+     "stem": "They went to bed as soon as their guests ........... left.",
+     "opts": [
+      "are",
+      "were",
+      "had",
+      "have"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       1,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "as soon as … left",
+     "why": "الضيوف طلعوا أول، بعدين ناموا: had.",
+     "mind": "as soon as + had = خلص الأول، بعدين الثاني.",
+     "tr": "راحوا يناموا أول ما طلعوا الضيوف.",
+     "simple": "left هنا V3 بعد had. الضيوف طلعوا قبل النوم. مثال: We ate as soon as he had arrived.",
+     "wrong": {
+      "0": "are left مضارع ومجهول.",
+      "1": "were left مجهول، والضيوف هم اللي طلعوا.",
+      "3": "have left ما يركب مع went."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "had left",
+      "b": "went to bed",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap38",
+     "stem": "After he ................. the door, he discovered that his keys were not in his pocket.",
+     "opts": [
+      "was closing",
+      "was closed",
+      "had closed",
+      "has closed"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       1,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "After … discovered",
+     "why": "سكر الباب أول، بعدين اكتشف: had closed.",
+     "mind": "After + had = الحدث الأول.",
+     "tr": "بعد ما سكر الباب، اكتشف إن مفاتيحه مو في جيبه.",
+     "simple": "after تقول: هذا صار أول. والثاني discovered. مثال: After she had eaten, she slept.",
+     "wrong": {
+      "0": "was closing يعني كان يسكر.",
+      "1": "was closed مبني للمجهول.",
+      "3": "has closed ما يركب مع discovered."
+     },
+     "trick": "N",
+     "tl": {
+      "a": "had closed",
+      "b": "discovered",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap897",
+     "stem": "Wife: did you forget to buy milk? Husband: I didn't forget. But by the time I arrived to the shop, they....................",
+     "opts": [
+      "already close",
+      "had already closed",
+      "have already closed",
+      "would already close"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       24,
+       81
+      ]
+     ],
+     "err": false,
+     "clue": "by the time I arrived",
+     "why": "سكروا قبل ما يوصل: had already closed.",
+     "mind": "وصلت متأخر، والمحل كان مسكر = had.",
+     "tr": "الزوجة: نسيت تشتري حليب؟ الزوج: ما نسيت. بس لما وصلت المحل كانوا مسكرين.",
+     "simple": "by the time I arrived = لما وصلت. والتسكير صار قبل. مثال: By the time we came, they had left.",
+     "wrong": {
+      "0": "already close مضارع.",
+      "2": "have already closed ما يركب مع arrived.",
+      "3": "would already close تخمين."
+     },
+     "trick": "T2",
+     "tl": {
+      "a": "had already closed",
+      "b": "arrived",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap1200",
+     "stem": "Kate didn’t find out until later that she …….. the wrong choice.",
+     "opts": [
+      "made",
+      "has made",
+      "had made",
+      "has been making"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       32,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "didn't find out until later",
+     "why": "الاختيار صار قبل ما تعرف: had made.",
+     "mind": "عرفت بعدين، والغلط صار قبل = had.",
+     "tr": "كيت ما اكتشفت إلا بعدين إنها اختارت غلط.",
+     "simple": "find out ماضي. والاختيار صار قبله. مثال: I later learned that I had failed.",
+     "wrong": {
+      "0": "made ممكن، بس had أوضح للحدث الأقدم.",
+      "1": "has made ما يركب مع الماضي.",
+      "3": "has been making ما يناسب."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "had made",
+      "b": "found out",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap1323",
+     "stem": "Hannah suddenly knew she ……...…. the wrong decision the night before.",
+     "opts": [
+      "made",
+      "has made",
+      "had made",
+      "has been making"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       35,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "knew … the night before",
+     "why": "القرار صار الليلة اللي قبل: had made.",
+     "mind": "the night before = قبل اللحظة الماضية = had.",
+     "tr": "هانا عرفت فجأة إنها اتخذت قرار غلط الليلة اللي قبل.",
+     "simple": "knew ماضي، والقرار صار قبله بليلة. مثال: She knew she had forgotten her phone.",
+     "wrong": {
+      "0": "made ممكن، بس had أوضح للأقدم.",
+      "1": "has made ما يركب مع knew.",
+      "3": "has been making ما يناسب."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "had made",
+      "b": "knew",
+      "kind": "seq"
+     }
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: مدة قبل حدث ماضي",
+   "qs": [
+    {
+     "id": "pap1136",
+     "stem": "When Fatima got off the train, I knew we ................. a few weeks before.",
+     "opts": [
+      "met",
+      "had met",
+      "have met",
+      "used to meet"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       30,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "knew … a few weeks before",
+     "why": "التقينا قبل كم أسبوع من النزول: had met.",
+     "mind": "before في آخر جملة ماضية = had.",
+     "tr": "لما نزلت فاطمة من القطار، عرفت إننا التقينا قبل كم أسبوع.",
+     "simple": "knew ماضي، واللقاء صار قبله. مثال: I knew I had seen him before.",
+     "wrong": {
+      "0": "met ممكن، بس before مع knew تبي had.",
+      "2": "have met ما يركب مع knew.",
+      "3": "used to meet عادة."
+     },
+     "trick": "N",
+     "tl": {
+      "a": "had met",
+      "b": "knew",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap1286",
+     "stem": "By the time I was born, my grandfather….....….. dead for five years.",
+     "opts": [
+      "was",
+      "has been",
+      "had been",
+      "used to be"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       34,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "By the time I was born … for five years",
+     "why": "مات قبل ولادتي بخمس سنين: had been.",
+     "mind": "by the time + مدة = had been.",
+     "tr": "لما انولدت، كان جدي متوفي من خمس سنين.",
+     "simple": "المدة (for five years) قبل حدث ماضي = had been. مثال: When I came, he had been there for an hour.",
+     "wrong": {
+      "0": "was ما يبين إن المدة قبل الولادة.",
+      "1": "has been ما يركب مع was born.",
+      "3": "used to be عادة."
+     },
+     "trick": "T3",
+     "tl": {
+      "a": "had been dead",
+      "b": "was born",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap1201",
+     "stem": "When Linda and I got married, we …........…… engaged for two months.",
+     "opts": [
+      "used to be",
+      "have been",
+      "had been",
+      "were"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       32,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "When … got married … for two months",
+     "why": "الخطوبة كانت قبل الزواج بشهرين: had been.",
+     "mind": "المدة قبل الحدث الماضي = had been.",
+     "tr": "لما تزوجت أنا وليندا، كنا مخطوبين من شهرين.",
+     "simple": "got married ماضي، والخطوبة قبله لمدة. مثال: When he left, we had been friends for years.",
+     "wrong": {
+      "0": "used to be عادة.",
+      "1": "have been ما يركب مع got married.",
+      "3": "were ما يبين المدة قبل الزواج."
+     },
+     "trick": "T3",
+     "tl": {
+      "a": "had been engaged",
+      "b": "got married",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap1178",
+     "stem": "My wife's flight had just landed when I arrived at the airport. She.... gone for three weeks.",
+     "opts": [
+      "has",
+      "was",
+      "has been",
+      "had been"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       31,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "had just landed … for three weeks",
+     "why": "كانت مسافرة 3 أسابيع قبل ما توصل: had been.",
+     "mind": "الجملة الأولى had، فالثانية تكمل بـ had.",
+     "tr": "طيارة زوجتي كانت توها نازلة لما وصلت المطار. كانت مسافرة ثلاث أسابيع.",
+     "simple": "been gone = مسافرة. والمدة قبل وصولي. مثال: She had been away for a month.",
+     "wrong": {
+      "0": "has ما يركب مع الماضي.",
+      "1": "was gone معناها راحت، ما يبين المدة.",
+      "2": "has been ما يركب مع arrived."
+     },
+     "trick": "T3",
+     "tl": {
+      "a": "had been gone",
+      "b": "arrived",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap325",
+     "stem": "Mr. Brown ……… at the university for ten years when he decided to change jobs.",
+     "opts": [
+      "had been teaching",
+      "has been teaching",
+      "was teaching",
+      "has teaching"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       9,
+       90
+      ]
+     ],
+     "err": false,
+     "clue": "for ten years when he decided",
+     "why": "درّس 10 سنين قبل القرار: had been teaching.",
+     "mind": "مدة طويلة + when + V2 = had been + ing.",
+     "tr": "مستر براون كان يدرّس في الجامعة عشر سنين لما قرر يغير شغله.",
+     "simple": "التدريس استمر مدة قبل القرار. مثال: I had been working for hours when he called.",
+     "wrong": {
+      "1": "has been teaching ما يركب مع decided.",
+      "2": "was teaching ما يبين المدة.",
+      "3": "has teaching غلط."
+     },
+     "trick": "T3",
+     "tl": {
+      "a": "had been teaching",
+      "b": "decided",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap1094",
+     "stem": "When the food finally arrived, the people………..for it for hours.",
+     "opts": [
+      "were going to wait",
+      "had been waiting",
+      "were waiting",
+      "waited"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       29,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "When … arrived … for hours",
+     "why": "الانتظار استمر ساعات قبل الأكل: had been waiting.",
+     "mind": "استنوا ساعات، بعدين جا الأكل = had been + ing.",
+     "tr": "لما وصل الأكل أخيرًا، كان الناس ينتظرونه من ساعات.",
+     "simple": "for hours = مدة قبل حدث ماضي. مثال: When the bus came, we had been standing for an hour.",
+     "wrong": {
+      "0": "were going to wait يعني كانوا ناويين.",
+      "2": "were waiting ما يبين إن الانتظار قبل.",
+      "3": "waited ما يبين المدة قبل الوصول."
+     },
+     "trick": "T3",
+     "tl": {
+      "a": "had been waiting",
+      "b": "arrived",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap1648",
+     "stem": "Cathy and I ……………….in the train for several hours when, finally, the sun came out.",
+     "opts": [
+      "had been walking",
+      "have been walking",
+      "were walking",
+      "had walked"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       43,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "for several hours when … came out",
+     "why": "المشي استمر ساعات قبل ما تطلع الشمس: had been walking.",
+     "mind": "مدة + when + V2 = had been + ing.",
+     "tr": "أنا وكاثي كنا نمشي تحت المطر ساعات، لما أخيرًا طلعت الشمس.",
+     "simple": "for several hours + when + came out. مثال: We had been playing for hours when it started.",
+     "wrong": {
+      "1": "have been walking ما يركب مع came.",
+      "2": "were walking ما يبين المدة.",
+      "3": "had walked ما يبين الاستمرار."
+     },
+     "trick": "T3",
+     "tl": {
+      "a": "had been walking",
+      "b": "came out",
+      "kind": "seq"
+     },
+     "note": "كلمة train في الملف غالبًا خطأ طباعي، والمقصود rain."
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "دفعة 3: حددي الخطأ",
+   "qs": [
+    {
+     "id": "pap1231",
+     "stem": "Which one of the underlined words or phrases is INNCORRECT? Lisa forgot where she have put her handbag when she came to see me yesterday.",
+     "opts": [
+      "forgot",
+      "have",
+      "when",
+      "came"
+     ],
+     "ans": 1,
+     "count": 2,
+     "refs": [
+      [
+       33,
+       null
+      ],
+      [
+       44,
+       2
+      ]
+     ],
+     "err": true,
+     "clue": "forgot … came … yesterday",
+     "why": "الجملة كلها ماضي، فhave غلط. الصح had.",
+     "mind": "have في جملة ماضي = دخيلة.",
+     "tr": "ليزا نسيت وين حطت شنطتها لما جت تزورني أمس.",
+     "simple": "حطت الشنطة قبل ما تنسى. had put. مثال: I forgot where I had parked.",
+     "wrong": {
+      "0": "forgot صح.",
+      "2": "when صح.",
+      "3": "came صح."
+     },
+     "trick": "T4",
+     "tl": {
+      "a": "had put",
+      "b": "forgot",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap1311",
+     "stem": "Which one of the underlined words or phrases is INCORRECT? Kate forgot where she have put her keys when she was going to work so she came back to look for them.",
+     "opts": [
+      "forgot",
+      "have",
+      "when",
+      "came"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       35,
+       null
+      ]
+     ],
+     "err": true,
+     "clue": "forgot … came back",
+     "why": "الجملة كلها ماضي، فhave غلط. الصح had.",
+     "mind": "have مع forgot = دخيلة.",
+     "tr": "كيت نسيت وين حطت مفاتيحها وهي رايحة الدوام، فرجعت تدورها.",
+     "simple": "حطت المفاتيح قبل ما تنسى. had put. مثال: He forgot where he had left his phone.",
+     "wrong": {
+      "0": "forgot صح.",
+      "2": "when صح.",
+      "3": "came صح."
+     },
+     "trick": "T4",
+     "tl": {
+      "a": "had put",
+      "b": "forgot",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap1122",
+     "stem": "Which one of the underlined words or phrases is INCORRECT? Ted and Adam arrived home with a lot of takeout food, but they were too late. Lisa and Kat have already finished eating.",
+     "opts": [
+      "arrived",
+      "they",
+      "too",
+      "have"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       30,
+       null
+      ]
+     ],
+     "err": true,
+     "clue": "arrived … were too late",
+     "why": "الأكل خلص قبل ما يوصلون، فhave غلط. الصح had.",
+     "mind": "وصلوا متأخر، والأكل خلص قبل = had.",
+     "tr": "تيد وآدم وصلوا البيت بأكل كثير، بس تأخروا. ليزا وكات كانوا خلصوا أكل.",
+     "simple": "arrived وwere ماضي. والخلاص صار قبلهم. مثال: When I got there, they had already eaten.",
+     "wrong": {
+      "0": "arrived صح.",
+      "1": "they صح.",
+      "2": "too صح."
+     },
+     "trick": "T4",
+     "tl": {
+      "a": "had already finished",
+      "b": "arrived",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap1271",
+     "stem": "Which one of the underlined words or phrases is INCORRECT? Amy felt unwell after lunch; she thought it might be what she have eaten.",
+     "opts": [
+      "felt",
+      "have",
+      "what",
+      "after"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       34,
+       null
+      ]
+     ],
+     "err": true,
+     "clue": "felt … thought",
+     "why": "الأكل صار قبل التعب، فhave غلط. الصح had.",
+     "mind": "الأكل قبل الوجع = had eaten.",
+     "tr": "إيمي تعبت بعد الغدا، وظنت إن السبب اللي أكلته.",
+     "simple": "felt وthought ماضي. والأكل صار قبلهم. مثال: She felt sick from what she had eaten.",
+     "wrong": {
+      "0": "felt صح.",
+      "2": "what صح.",
+      "3": "after صح."
+     },
+     "trick": "T4",
+     "tl": {
+      "a": "had eaten",
+      "b": "felt unwell",
+      "kind": "seq"
+     }
+    },
+    {
+     "id": "pap1625",
+     "stem": "Which one of the underlined words or phrases is INCORRECT? Bill’s mother didn’t let him go out because she knew he have not finished his homework.",
+     "opts": [
+      "didn’t",
+      "because",
+      "have",
+      "his"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       43,
+       66
+      ]
+     ],
+     "err": true,
+     "clue": "didn't … knew",
+     "why": "الجملة ماضي، فhave غلط. الصح had.",
+     "mind": "knew + have = دخيلة.",
+     "tr": "أم بيل ما خلته يطلع لأنها عرفت إنه ما خلص واجبه.",
+     "simple": "knew ماضي، فالنفي hadn't + V3. مثال: She knew he had not slept.",
+     "wrong": {
+      "0": "didn't صح.",
+      "1": "because صح.",
+      "3": "his صح."
+     },
+     "trick": "T4"
+    }
+   ]
+  },
+  {
+   "key": "two",
+   "title": "أسئلة فيها قاعدتين",
+   "qs": [
+    {
+     "id": "pap1474",
+     "stem": "When Adila arrived home, she found out her home ................ burgled.",
+     "opts": [
+      "was",
+      "being",
+      "has been",
+      "had been"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       39,
+       75
+      ]
+     ],
+     "err": false,
+     "clue": "arrived … found out",
+     "why": "السرقة صارت قبل وصولها، والبيت انسرق: had been.",
+     "mind": "had been + V3 = انسرق قبل.",
+     "tr": "لما وصلت عديلة البيت، اكتشفت إن بيتها انسرق.",
+     "simple": "البيت ما سرق نفسه، فهذا مبني للمجهول. وصار قبل وصولها. مثال: When I came, my car had been stolen.",
+     "wrong": {
+      "0": "was burgled ما يبين إنه قبل.",
+      "1": "being ناقصة.",
+      "2": "has been ما يركب مع arrived."
+     },
+     "trick": "N",
+     "tl": {
+      "a": "had been burgled",
+      "b": "arrived",
+      "kind": "seq"
+     },
+     "second": "المبني للمجهول"
+    }
+   ]
+  }
+ ]
+}

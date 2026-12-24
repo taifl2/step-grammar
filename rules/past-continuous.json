@@ -1,0 +1,1016 @@
+{
+ "slug": "past-continuous",
+ "title": "الماضي المستمر",
+ "en": "Past Continuous",
+ "family": "الأزمنة",
+ "stats": {
+  "total": 25,
+  "unique": 22,
+  "models": 23
+ },
+ "lesson": [
+  {
+   "t": "الفكرة",
+   "lines": [
+    "الماضي المستمر لحدث كان شغال في لحظة بالماضي.",
+    "غالبًا فيه حدث ثاني قصير يقطعه."
+   ],
+   "ex": "{Name} <b class=\"v\">was cooking</b> when {his} friend <b class=\"v\">called</b>.",
+   "ar": "{name} {كانت تطبخ|كان يطبخ} لما اتصل {صديقها|صديقه}.",
+   "check": {
+    "q": "At 8 pm yesterday, I ____ dinner.",
+    "opts": [
+     "have",
+     "was having",
+     "am having",
+     "have had"
+    ],
+    "ans": 1,
+    "why": "لحظة بالماضي، والعشا كان شغال: was having."
+   },
+   "video": {
+    "id": "7NOl16Sfp3Y",
+    "t": 521,
+    "title": "الماضي المستمر (ستيب بدون تعقيد)"
+   }
+  },
+  {
+   "t": "الشكل",
+   "lines": [
+    "was + ing مع I و he و she و it.",
+    "were + ing مع you و we و they."
+   ],
+   "ex": "I <b class=\"v\">was reading</b>. They <b class=\"v\">were reading</b>. <b class=\"v\">Were</b> you <b class=\"v\">reading</b>?",
+   "ar": "كنت أقرأ. كانوا يقرون. كنت تقرأ؟",
+   "check": {
+    "q": "The children ____ in the garden.",
+    "opts": [
+     "was playing",
+     "were playing",
+     "was play",
+     "are play"
+    ],
+    "ans": 1,
+    "why": "children جمع: were playing."
+   }
+  },
+  {
+   "t": "الكلمات الدليل",
+   "lines": [
+    "while = وأنا … والحدث طويل.",
+    "وat that moment و all evening و at 8 pm yesterday."
+   ],
+   "chips": [
+    "while",
+    "when + V2",
+    "at that moment",
+    "all evening",
+    "at 8 pm yesterday"
+   ],
+   "ex": "I burned my hand <b class=\"k\">while</b> I <b class=\"v\">was cooking</b>.",
+   "ar": "حرقت يدي وأنا أطبخ.",
+   "check": {
+    "q": "She hurt her leg while she ____.",
+    "opts": [
+     "ran",
+     "was running",
+     "runs",
+     "has run"
+    ],
+    "ans": 1,
+    "why": "بعد while الحدث الطويل: was running."
+   }
+  },
+  {
+   "t": "الفخاخ",
+   "lines": [
+    "بعد when الحدث القصير ياخذ V2، مو ing.",
+    "when I was young وقت، مو حدث مستمر."
+   ],
+   "ex": "I <b class=\"v\">was walking</b> when it <b class=\"v\">started</b> to rain.",
+   "ar": "كنت أمشي لما بدأ المطر.",
+   "check": {
+    "q": "We were watching TV when the lights ____ out.",
+    "opts": [
+     "were going",
+     "went",
+     "go",
+     "had gone"
+    ],
+    "ans": 1,
+    "why": "الحدث القصير بعد when: went."
+   }
+  },
+  {
+   "t": "الفرق عن الأزمنة اللي تشبهه",
+   "lines": [
+    "أقرب 3 أزمنة للماضي المستمر.",
+    "كل واحد له شغلة:"
+   ],
+   "pairs": [
+    [
+     "was + ing",
+     "الحدث الطويل الشغال"
+    ],
+    [
+     "V2",
+     "الحدث القصير اللي قطعه"
+    ],
+    [
+     "had been + ing",
+     "مدة قبل حدث ماضي"
+    ],
+    [
+     "is + ing",
+     "شغال الحين"
+    ]
+   ],
+   "ex": "{Name} <b class=\"v\">was sleeping</b>. Now {he} <b class=\"v\">is studying</b>.",
+   "ar": "{name} {كانت نايمة|كان نايم}. الحين {تذاكر|يذاكر}.",
+   "check": {
+    "q": "Right now, I ____ my homework.",
+    "opts": [
+     "was doing",
+     "am doing",
+     "did",
+     "had done"
+    ],
+    "ans": 1,
+    "why": "Right now = الحين: am doing."
+   }
+  }
+ ],
+ "review": {
+  "rule": "حدث كان شغال في لحظة بالماضي.",
+  "formula": "I <b class=\"v\">was reading</b> · They <b class=\"v\">were reading</b> · <b class=\"v\">Were</b> you <b class=\"v\">reading</b>?",
+  "see": [
+   [
+    "while I ___",
+    "was / were + ing",
+    "15/16"
+   ],
+   [
+    "___ when + V2",
+    "was / were + ing",
+    "8/14"
+   ],
+   [
+    "because I ___ (وقتها)",
+    "was + ing",
+    "2/2"
+   ]
+  ],
+  "traps": [
+   [
+    "while I cooked",
+    "while I was cooking"
+   ],
+   [
+    "when the phone was ringing",
+    "when the phone rang"
+   ],
+   [
+    "I was study",
+    "I was studying"
+   ]
+  ],
+  "mind": "was + ing فيلم شغال، و V2 لقطة قطعته."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "while I ___ ← was / were + ing",
+   "how": "الفراغ بعد while مباشرة؟ اختاري was / were + ing.",
+   "test": "جربته على 16 سؤال في الملف. نجح في 15.",
+   "except": [
+    "while I ___ at the mall: الفعل be بس ← was (سؤال واحد)."
+   ]
+  },
+  {
+   "key": "T2",
+   "name": "___ when + V2 ← was / were + ing",
+   "how": "الفراغ قبل when، وبعدها حدث قصير ماضي؟ اختاري was / were + ing.",
+   "test": "جربته على 14 سؤال. نجح في 8.",
+   "except": [
+    "when I was … وقت، مو حدث ← V2 (3).",
+    "فيه for + مدة ← had been (2).",
+    "ردة فعل مثل jumped ← V2 (1)."
+   ]
+  },
+  {
+   "key": "T5",
+   "name": "because + حدث كان شغال ← was + ing",
+   "how": "السبب شي كان يصير وقتها؟ was + ing.",
+   "test": "جربته على سؤالين. نجح في 2.",
+   "except": []
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: while",
+   "qs": [
+    {
+     "id": "pac252",
+     "stem": "He met an old friend while he …………... for new shoes.",
+     "opts": [
+      "have shopped",
+      "shopped",
+      "shop",
+      "was shopping"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       7,
+       75
+      ]
+     ],
+     "err": false,
+     "clue": "met … while he",
+     "why": "التسوق كان شغال لما قابله: was shopping.",
+     "mind": "while = وهو … (حدث طويل).",
+     "tr": "قابل صديق قديم وهو يتسوق جزمة جديدة.",
+     "simple": "met حدث قصير، وwhile جابت الحدث الطويل. مثال: I saw him while I was walking.",
+     "wrong": {
+      "0": "have shopped ما يركب مع met.",
+      "1": "shopped ما يبين الاستمرار.",
+      "2": "shop مضارع."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "was shopping",
+      "b": "met",
+      "kind": "in"
+     }
+    },
+    {
+     "id": "pac292",
+     "stem": "I picked up a coffee while I …………… to school.",
+     "opts": [
+      "have driven",
+      "drove",
+      "drive",
+      "was driving"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       8,
+       75
+      ]
+     ],
+     "err": false,
+     "clue": "picked up … while I",
+     "why": "السواقة كانت شغالة: was driving.",
+     "mind": "while + أنا = was + ing.",
+     "tr": "أخذت قهوة وأنا رايح المدرسة بالسيارة.",
+     "simple": "picked up حدث قصير صار وسط السواقة. مثال: I ate a sandwich while I was driving.",
+     "wrong": {
+      "0": "have driven ما يركب مع picked.",
+      "1": "drove ما يبين الاستمرار.",
+      "2": "drive مضارع."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "was driving",
+      "b": "picked up",
+      "kind": "in"
+     }
+    },
+    {
+     "id": "pac1561",
+     "stem": "I burned my hand while I ……………. my dinner.",
+     "opts": [
+      "have cooked",
+      "cooked",
+      "cook",
+      "was cooking"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       41,
+       82
+      ]
+     ],
+     "err": false,
+     "clue": "burned … while I",
+     "why": "الطبخ كان شغال لما انحرقت: was cooking.",
+     "mind": "انحرقت وسط الطبخ.",
+     "tr": "حرقت يدي وأنا أطبخ عشاي.",
+     "simple": "burned حدث قصير، والطبخ مستمر. مثال: She cut her finger while she was cooking.",
+     "wrong": {
+      "0": "have cooked ما يركب مع burned.",
+      "1": "cooked ما يبين الاستمرار.",
+      "2": "cook مضارع."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "was cooking",
+      "b": "burned",
+      "kind": "in"
+     }
+    },
+    {
+     "id": "pac186",
+     "stem": "An earthquake happened while I………. in my office.",
+     "opts": [
+      "work",
+      "worked",
+      "am working",
+      "was working"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       5,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "happened while I",
+     "why": "الشغل كان مستمر لما صار الزلزال: was working.",
+     "mind": "الزلزال لقطة، والشغل فيلم.",
+     "tr": "صار زلزال وأنا أشتغل في مكتبي.",
+     "simple": "happened حدث قصير، وwhile جابت الطويل. مثال: The lights went out while I was reading.",
+     "wrong": {
+      "0": "work مضارع.",
+      "1": "worked ما يبين الاستمرار.",
+      "2": "am working الحين، والزلزال ماضي."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "was working",
+      "b": "happened",
+      "kind": "in"
+     }
+    },
+    {
+     "id": "pac95",
+     "stem": "I felt a sleep while I ……………… for the project.",
+     "opts": [
+      "have written",
+      "was writing",
+      "wrote",
+      "write"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       3,
+       75
+      ]
+     ],
+     "err": false,
+     "clue": "fell asleep … while I",
+     "why": "الكتابة كانت شغالة لين نمت: was writing.",
+     "mind": "نمت وسط الكتابة.",
+     "tr": "نمت وأنا أكتب للمشروع.",
+     "simple": "النوم صار وسط الكتابة. مثال: He fell asleep while he was studying.",
+     "wrong": {
+      "0": "have written ما يركب مع fell.",
+      "2": "wrote ما يبين إن الكتابة كانت شغالة.",
+      "3": "write مضارع."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "was writing",
+      "b": "fell asleep",
+      "kind": "in"
+     },
+     "note": "في الملف كاتبين felt a sleep، والمقصود fell asleep."
+    },
+    {
+     "id": "pac348",
+     "stem": "I had a great business idea while I ……………… my last English essay.",
+     "opts": [
+      "have written",
+      "wrote",
+      "write",
+      "was writing"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       10,
+       82
+      ]
+     ],
+     "err": false,
+     "clue": "had … while I",
+     "why": "الفكرة جات وسط الكتابة: was writing.",
+     "mind": "had idea لحظة، والكتابة مستمرة.",
+     "tr": "جتني فكرة مشروع حلوة وأنا أكتب آخر مقال إنجليزي.",
+     "simple": "had a great idea حدث قصير. مثال: I got an idea while I was showering.",
+     "wrong": {
+      "0": "have written ما يركب مع الماضي.",
+      "1": "wrote ما يبين إن الكتابة كانت شغالة.",
+      "2": "write مضارع."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "was writing",
+      "b": "had an idea",
+      "kind": "in"
+     }
+    },
+    {
+     "id": "pac371",
+     "stem": "I drank several cups of tea while I …………… this essay.",
+     "opts": [
+      "have written",
+      "wrote",
+      "write",
+      "was writing"
+     ],
+     "ans": 3,
+     "count": 2,
+     "refs": [
+      [
+       11,
+       65
+      ],
+      [
+       23,
+       72
+      ]
+     ],
+     "err": false,
+     "clue": "drank … while I",
+     "why": "الكتابة كانت مستمرة: was writing.",
+     "mind": "الشاي رافق الكتابة.",
+     "tr": "شربت كم كوب شاي وأنا أكتب هالمقال.",
+     "simple": "drank صار أكثر من مرة وسط الكتابة. مثال: I drank water while I was running.",
+     "wrong": {
+      "0": "have written ما يركب مع الماضي.",
+      "1": "wrote ما يبين إن الكتابة كانت شغالة.",
+      "2": "write مضارع."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "was writing",
+      "b": "drank tea",
+      "kind": "in"
+     }
+    },
+    {
+     "id": "pac491",
+     "stem": "I took a lot of notes while the Professor ……………….",
+     "opts": [
+      "has spoken",
+      "spoke",
+      "speaks",
+      "was speaking"
+     ],
+     "ans": 3,
+     "count": 2,
+     "refs": [
+      [
+       14,
+       75
+      ],
+      [
+       29,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "took … while the Professor",
+     "why": "الدكتور كان يتكلم مدة: was speaking.",
+     "mind": "الكلام فيلم، والملاحظات لقطات.",
+     "tr": "كتبت ملاحظات كثير والدكتور يتكلم.",
+     "simple": "while + الفاعل + was + ing. مثال: I listened while the teacher was talking.",
+     "wrong": {
+      "0": "has spoken ما يركب مع took.",
+      "1": "spoke ما يبين الاستمرار.",
+      "2": "speaks مضارع."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "was speaking",
+      "b": "took notes",
+      "kind": "in"
+     },
+     "note": "في نموذج 29 الخيارات مرتبة أو مكتوبة بشكل ثاني، والجواب نفسه."
+    },
+    {
+     "id": "pac657",
+     "stem": "I got a really good idea for an essay while I ………… the course book last night.",
+     "opts": [
+      "reading",
+      "have read",
+      "am reading",
+      "was reading"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       18,
+       80
+      ]
+     ],
+     "err": false,
+     "clue": "got … while I … last night",
+     "why": "القراءة كانت شغالة: was reading.",
+     "mind": "while + last night = was + ing.",
+     "tr": "جتني فكرة حلوة لمقال وأنا أقرأ كتاب المادة البارحة.",
+     "simple": "last night ماضي، وwhile تبي الحدث الطويل. مثال: I found a coin while I was cleaning.",
+     "wrong": {
+      "0": "reading ناقصة، تبي was.",
+      "1": "have read ما يركب مع last night.",
+      "2": "am reading الحين."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "was reading",
+      "b": "got an idea",
+      "kind": "in"
+     }
+    },
+    {
+     "id": "pac1402",
+     "stem": "I fell asleep last night while I ............... TV.",
+     "opts": [
+      "am watching",
+      "was watched",
+      "was watching",
+      "have watched"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       37,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "fell asleep … while I",
+     "why": "التلفزيون كان شغال لين نمت: was watching.",
+     "mind": "نمت والتلفزيون شغال.",
+     "tr": "نمت البارحة وأنا أتفرج تلفزيون.",
+     "simple": "fell asleep حدث قصير. والفرجة مستمرة. مثال: She fell asleep while she was reading.",
+     "wrong": {
+      "0": "am watching الحين.",
+      "1": "was watched مبني للمجهول.",
+      "3": "have watched ما يركب مع last night."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "was watching",
+      "b": "fell asleep",
+      "kind": "in"
+     }
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: حدث قطعه حدث",
+   "qs": [
+    {
+     "id": "pac610",
+     "stem": "Mary …… on her term paper when the phone rang.",
+     "opts": [
+      "worked",
+      "will work",
+      "is working",
+      "was working"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       17,
+       73
+      ]
+     ],
+     "err": false,
+     "clue": "when the phone rang",
+     "why": "الشغل كان مستمر، والجوال قطعه: was working.",
+     "mind": "الجوال رن وسط الشغل.",
+     "tr": "ماري كانت تشتغل على بحثها لما رن الجوال.",
+     "simple": "rang حدث قصير. اللي قبل when هو الطويل. مثال: I was sleeping when you called.",
+     "wrong": {
+      "0": "worked ما يبين إنه مستمر.",
+      "1": "will work مستقبل.",
+      "2": "is working الحين."
+     },
+     "trick": "T2",
+     "tl": {
+      "a": "was working",
+      "b": "rang",
+      "kind": "in"
+     }
+    },
+    {
+     "id": "pac307",
+     "stem": "Lucy ………….. when her mother told her to come and eat.",
+     "opts": [
+      "studied",
+      "was studying",
+      "is studying",
+      "will study"
+     ],
+     "ans": 1,
+     "count": 2,
+     "refs": [
+      [
+       9,
+       67
+      ],
+      [
+       13,
+       71
+      ]
+     ],
+     "err": false,
+     "clue": "when her mother told her",
+     "why": "المذاكرة كانت شغالة، وأمها قطعتها: was studying.",
+     "mind": "أمها نادت وسط المذاكرة.",
+     "tr": "لوسي كانت تذاكر لما أمها قالت لها تجي تاكل.",
+     "simple": "told حدث قصير، والمذاكرة قبله مستمرة. مثال: He was reading when I knocked.",
+     "wrong": {
+      "0": "studied ما يبين الاستمرار.",
+      "2": "is studying الحين.",
+      "3": "will study مستقبل."
+     },
+     "trick": "T2",
+     "tl": {
+      "a": "was studying",
+      "b": "told her",
+      "kind": "in"
+     }
+    },
+    {
+     "id": "pac999",
+     "stem": "Roger ………… to a lecture when he realized he had left his keys in the car.",
+     "opts": [
+      "listened",
+      "will listen",
+      "is listening",
+      "was listening"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       27,
+       63
+      ]
+     ],
+     "err": false,
+     "clue": "when he realized",
+     "why": "كان يسمع محاضرة، وتذكر فجأة: was listening.",
+     "mind": "تذكر وسط المحاضرة.",
+     "tr": "روجر كان يسمع محاضرة لما انتبه إنه ناسي مفاتيحه بالسيارة.",
+     "simple": "realized حدث قصير. والاستماع مستمر. مثال: I was driving when I remembered.",
+     "wrong": {
+      "0": "listened ما يبين الاستمرار.",
+      "1": "will listen مستقبل.",
+      "2": "is listening الحين."
+     },
+     "trick": "T2",
+     "tl": {
+      "a": "was listening",
+      "b": "realized",
+      "kind": "in"
+     }
+    },
+    {
+     "id": "pac1179",
+     "stem": "When the phone rang, my Mom was annoyed because she ............... her favourite show.",
+     "opts": [
+      "just watched",
+      "was watched",
+      "was watching",
+      "has been watching"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       31,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "When the phone rang … because",
+     "why": "كانت تتفرج لما رن الجوال: was watching.",
+     "mind": "الجوال قطع المسلسل.",
+     "tr": "لما رن الجوال، أمي تضايقت لأنها كانت تتفرج على برنامجها المفضل.",
+     "simple": "rang حدث قصير، والفرجة كانت شغالة. مثال: I was angry because I was working.",
+     "wrong": {
+      "0": "just watched يعني خلصت.",
+      "1": "was watched مبني للمجهول.",
+      "3": "has been watching ما يركب مع rang."
+     },
+     "trick": "T5",
+     "tl": {
+      "a": "was watching",
+      "b": "rang",
+      "kind": "in"
+     }
+    },
+    {
+     "id": "pac1477",
+     "stem": "My wife and I............ to sleep when suddenly the doorbell rang.",
+     "opts": [
+      "did just want",
+      "are just going",
+      "were just going",
+      "have just gone"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       39,
+       78
+      ]
+     ],
+     "err": false,
+     "clue": "when suddenly … rang",
+     "why": "كانوا بيروحون ينامون، والجرس قطعهم: were just going.",
+     "mind": "suddenly = لقطة قطعت الفيلم.",
+     "tr": "أنا وزوجتي كنا بنروح ننام لما فجأة رن الجرس.",
+     "simple": "were going to sleep = كانوا ناويين وبادين. مثال: I was just leaving when she came.",
+     "wrong": {
+      "0": "did just want غلط تركيب.",
+      "1": "are just going الحين.",
+      "3": "have just gone ما يركب مع rang."
+     },
+     "trick": "T2",
+     "tl": {
+      "a": "were going to sleep",
+      "b": "rang",
+      "kind": "in"
+     }
+    },
+    {
+     "id": "pac1489",
+     "stem": "We ................ a great time when all of a sudden, these strange men arrived and told us to leave immediately.",
+     "opts": [
+      "have had",
+      "have been having",
+      "were having",
+      "had"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       39,
+       90
+      ]
+     ],
+     "err": false,
+     "clue": "when all of a sudden",
+     "why": "الوقت الحلو كان مستمر، وفجأة جو: were having.",
+     "mind": "all of a sudden = قطع.",
+     "tr": "كنا مستانسين لما فجأة جو رجال غريبين وقالوا لنا نطلع.",
+     "simple": "were having a great time = كنا مستانسين. مثال: We were having fun when it rained.",
+     "wrong": {
+      "0": "have had ما يركب مع arrived.",
+      "1": "have been having ما يركب مع arrived.",
+      "3": "had ما يبين إنه كان مستمر."
+     },
+     "trick": "T2",
+     "tl": {
+      "a": "were having a great time",
+      "b": "arrived",
+      "kind": "in"
+     }
+    },
+    {
+     "id": "pac954",
+     "stem": "We………….an afternoon of sightseeing until it started raining heavily.",
+     "opts": [
+      "enjoy",
+      "were enjoy",
+      "were enjoying",
+      "have been enjoying"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       25,
+       98
+      ]
+     ],
+     "err": false,
+     "clue": "until it started",
+     "why": "الجولة كانت مستمرة لين بدأ المطر: were enjoying.",
+     "mind": "until = لين قطعها شي.",
+     "tr": "كنا مستمتعين بجولة سياحية العصر لين بدأ المطر بقوة.",
+     "simple": "until it started = لين بدأ. الحدث قبله كان مستمر. مثال: We were playing until it got dark.",
+     "wrong": {
+      "0": "enjoy مضارع.",
+      "1": "were enjoy غلط، تبي ing.",
+      "3": "have been enjoying ما يركب مع started."
+     },
+     "trick": "N",
+     "tl": {
+      "a": "were enjoying",
+      "b": "started raining",
+      "kind": "in"
+     }
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "دفعة 3: معاني ثانية",
+   "qs": [
+    {
+     "id": "pac225",
+     "stem": "While I.............in the medical college, I earned extra money as a cook in a restaurant.",
+     "opts": [
+      "was studying",
+      "am studying",
+      "would study",
+      "will study"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       6,
+       88
+      ]
+     ],
+     "err": false,
+     "clue": "While I … earned",
+     "why": "الدراسة فترة طويلة، والشغل كان خلالها: was studying.",
+     "mind": "while = خلال فترة الدراسة.",
+     "tr": "وأنا أدرس في كلية الطب، كنت أجمع فلوس زيادة طباخ في مطعم.",
+     "simple": "earned ماضي، والدراسة فترة مستمرة. مثال: While I was living in Riyadh, I worked at a bank.",
+     "wrong": {
+      "1": "am studying الحين.",
+      "2": "would study ما يناسب.",
+      "3": "will study مستقبل."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "was studying",
+      "b": "earned money",
+      "kind": "in"
+     }
+    },
+    {
+     "id": "pac1396",
+     "stem": "I couldn't answer your call because I ....................",
+     "opts": [
+      "did drove",
+      "have driven",
+      "am driving",
+      "was driving"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       37,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "couldn't … because I",
+     "why": "كان يسوق وقت الاتصال: was driving.",
+     "mind": "because + كنت مشغول = was + ing.",
+     "tr": "ما قدرت أرد على اتصالك لأني كنت أسوق.",
+     "simple": "السبب حدث كان شغال وقت الاتصال. مثال: I missed it because I was sleeping.",
+     "wrong": {
+      "0": "did drove غلط مرتين.",
+      "1": "have driven ما يركب مع couldn't.",
+      "2": "am driving الحين."
+     },
+     "trick": "T5",
+     "tl": {
+      "a": "was driving",
+      "b": "your call",
+      "kind": "in"
+     }
+    },
+    {
+     "id": "pac1667",
+     "stem": "I had a minor accident while I……………..to got to work.",
+     "opts": [
+      "have travelled",
+      "travelled",
+      "travel",
+      "was travelling"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       44,
+       8
+      ]
+     ],
+     "err": false,
+     "clue": "had … while I",
+     "why": "السفر كان شغال لما صار الحادث: was travelling.",
+     "mind": "الحادث وسط الطريق.",
+     "tr": "صار لي حادث بسيط وأنا رايح الدوام.",
+     "simple": "had an accident حدث قصير. مثال: I lost my bag while I was travelling.",
+     "wrong": {
+      "0": "have travelled ما يركب مع had.",
+      "1": "travelled ما يبين الاستمرار.",
+      "2": "travel مضارع."
+     },
+     "trick": "T1",
+     "tl": {
+      "a": "was travelling",
+      "b": "had an accident",
+      "kind": "in"
+     },
+     "note": "في الملف to got to work، والصح to go to work."
+    },
+    {
+     "id": "pac1325",
+     "stem": "The kids …………….to watch TV, but then they fell asleep.",
+     "opts": [
+      "will",
+      "would",
+      "is going",
+      "were going"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       35,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "but then they fell asleep",
+     "why": "كانوا ناويين يتفرجون، بس ناموا: were going.",
+     "mind": "were going to = نية ما كملت.",
+     "tr": "العيال كانوا بيتفرجون تلفزيون، بس بعدين ناموا.",
+     "simple": "were going to = كان ناوي يسوي شي بالماضي. مثال: I was going to call, but I forgot.",
+     "wrong": {
+      "0": "will مستقبل.",
+      "1": "would ما بعدها to.",
+      "2": "is going مفرد ومضارع، والعيال جمع."
+     },
+     "trick": "N"
+    }
+   ]
+  },
+  {
+   "key": "two",
+   "title": "أسئلة فيها قاعدتين",
+   "qs": [
+    {
+     "id": "pac585",
+     "stem": "Peter’s mother kept looking at him while he………. lectured by his father.",
+     "opts": [
+      "is",
+      "been",
+      "has been",
+      "was being"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       16,
+       88
+      ]
+     ],
+     "err": false,
+     "clue": "kept looking … while",
+     "why": "كان ينهزأ من أبوه وقتها، مبني للمجهول: was being.",
+     "mind": "was being + V3 = شي يصير له وقتها.",
+     "tr": "أم بيتر كانت تطالع فيه وأبوه يهزئه.",
+     "simple": "بيتر ما يهزئ نفسه، أبوه يهزئه. فنقول was being lectured. مثال: He was being checked by the doctor.",
+     "wrong": {
+      "0": "is مضارع.",
+      "1": "been ناقصة.",
+      "2": "has been ما يركب مع kept."
+     },
+     "trick": "N",
+     "tl": {
+      "a": "was being lectured",
+      "b": "kept looking",
+      "kind": "in"
+     },
+     "second": "المبني للمجهول"
+    }
+   ]
+  }
+ ]
+}

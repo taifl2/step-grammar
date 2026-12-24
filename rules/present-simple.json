@@ -1,0 +1,846 @@
+{
+ "slug": "present-simple",
+ "title": "المضارع البسيط",
+ "en": "Present Simple",
+ "family": "الأزمنة",
+ "stats": {
+  "total": 35,
+  "unique": 18,
+  "models": 19
+ },
+ "lesson": [
+  {
+   "t": "الفكرة",
+   "lines": [
+    "المضارع البسيط لشي يتكرر، أو حقيقة ثابتة.",
+    "عادة يومية، أو شي صحيح دايم."
+   ],
+   "ex": "{Name} <b class=\"v\">drinks</b> coffee <b class=\"k\">every</b> morning.",
+   "ar": "{name} {تشرب|يشرب} قهوة كل صباح.",
+   "check": {
+    "q": "{Name} ____ to the gym every Monday.",
+    "opts": [
+     "goes",
+     "went",
+     "is going",
+     "go"
+    ],
+    "ans": 0,
+    "why": "every Monday عادة، و{Name} مفرد: goes."
+   },
+   "video": {
+    "id": "7NOl16Sfp3Y",
+    "t": 169,
+    "title": "المضارع البسيط (ستيب بدون تعقيد)"
+   }
+  },
+  {
+   "t": "الشكل",
+   "lines": [
+    "I / you / we / they + V1. و he / she / it + V1 + s.",
+    "نفي وسؤال: do أو does + الفعل الأصلي."
+   ],
+   "ex": "{He} <b class=\"v\">studies</b>. {He} <b class=\"v\">doesn't study</b>. <b class=\"v\">Does</b> {he} <b class=\"v\">study</b>?",
+   "ar": "{تذاكر|يذاكر}. ما {تذاكر|يذاكر}. {تذاكر|يذاكر}؟",
+   "check": {
+    "q": "My brothers ____ football on Fridays.",
+    "opts": [
+     "play",
+     "plays",
+     "playing",
+     "is play"
+    ],
+    "ans": 0,
+    "why": "brothers جمع، فبدون s."
+   }
+  },
+  {
+   "t": "الكلمات الدليل",
+   "lines": [
+    "always، usually، every، never، whenever = عادة.",
+    "وحقائق العلم والطبيعة مضارع بسيط بعد."
+   ],
+   "chips": [
+    "always",
+    "usually",
+    "every day / year",
+    "never",
+    "as a rule",
+    "whenever"
+   ],
+   "ex": "Water <b class=\"v\">boils</b> at 100 degrees.",
+   "ar": "الماي يغلي عند 100 درجة. حقيقة ما تتغير.",
+   "check": {
+    "q": "She usually ____ the bus to work.",
+    "opts": [
+     "took",
+     "takes",
+     "is taking",
+     "has taken"
+    ],
+    "ans": 1,
+    "why": "usually عادة، وshe مفرد: takes."
+   }
+  },
+  {
+   "t": "الفخاخ",
+   "lines": [
+    "need و know و like و weigh ما تاخذ ing، حتى لو الحين.",
+    "بعد don't و doesn't الفعل أصلي: don't have."
+   ],
+   "ex": "{Name} <b class=\"v\">knows</b> the answer.",
+   "ar": "{name} {تعرف|يعرف} الجواب. know فعل حالة.",
+   "check": {
+    "q": "I ____ your help right now.",
+    "opts": [
+     "am needing",
+     "need",
+     "needed",
+     "needing"
+    ],
+    "ans": 1,
+    "why": "need فعل حالة، ما ياخذ ing."
+   }
+  },
+  {
+   "t": "الفرق عن الأزمنة اللي تشبهه",
+   "lines": [
+    "أقرب زمن له المضارع المستمر.",
+    "كل واحد له شغلة:"
+   ],
+   "pairs": [
+    [
+     "V1 / V1 + s",
+     "عادة أو حقيقة"
+    ],
+    [
+     "am / is / are + ing",
+     "شي يصير الحين"
+    ],
+    [
+     "V2",
+     "شي صار وخلص"
+    ]
+   ],
+   "ex": "{Name} usually <b class=\"v\">walks</b>, but today {he} <b class=\"v\">is driving</b>.",
+   "ar": "{name} عادة {تمشي|يمشي}، بس اليوم {تسوق|يسوق}.",
+   "check": {
+    "q": "Look! It ____ outside.",
+    "opts": [
+     "rains",
+     "rained",
+     "is raining",
+     "has rained"
+    ],
+    "ans": 2,
+    "why": "Look! يعني الحين، مو عادة."
+   }
+  }
+ ],
+ "review": {
+  "rule": "شي يتكرر، أو حقيقة ثابتة.",
+  "formula": "He <b class=\"v\">plays</b> · He <b class=\"v\">doesn't play</b> · <b class=\"v\">Does</b> he <b class=\"v\">play</b>?",
+  "see": [
+   [
+    "always / usually / every / never",
+    "V1 (+s)",
+    "16/17"
+   ],
+   [
+    "do / does / don't ___",
+    "الفعل الأصلي",
+    "9/9"
+   ],
+   [
+    "حقيقة علمية أو تعريف",
+    "V1 (+s)",
+    "5/5"
+   ],
+   [
+    "need / know / weigh",
+    "بدون ing",
+    "2/2"
+   ]
+  ],
+  "traps": [
+   [
+    "He go",
+    "He goes"
+   ],
+   [
+    "I don't had",
+    "I don't have"
+   ],
+   [
+    "He is needing",
+    "He needs"
+   ]
+  ],
+  "mind": "المضارع البسيط جدولك الأسبوعي: يتكرر بنفس الشكل."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "كلمة عادة ← V1",
+   "how": "always / usually / every / never / whenever؟ اختاري V1، ومع he / she / it زيدي s.",
+   "test": "جربته على 17 سؤال أزمنة فيها كلمة عادة. نجح في 16.",
+   "except": [
+    "always في جملة ثانية، والأولى فيها last week ← V2 (سؤال واحد)."
+   ]
+  },
+  {
+   "key": "T2",
+   "name": "do / does / don't ← الفعل الأصلي",
+   "how": "بعد do أو does أو don't الفعل بدون s وبدون ed.",
+   "test": "جربته على 9 أسئلة فيها do أو does أو don't قبل الفعل. نجح في 9.",
+   "except": []
+  },
+  {
+   "key": "T3",
+   "name": "فعل حالة ← بدون ing",
+   "how": "need / know / like / weigh ما تاخذ ing.",
+   "test": "جربته على سؤالين خياراتهم فيها needing أو weighing. نجح في 2.",
+   "except": []
+  },
+  {
+   "key": "T4",
+   "name": "حقيقة ثابتة ← V1",
+   "how": "تعريف علم أو حقيقة طبيعية؟ مضارع بسيط.",
+   "test": "جربته على 5 أسئلة حقائق في الملف. نجح في 5.",
+   "except": []
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: كلمات العادة",
+   "qs": [
+    {
+     "id": "prs713",
+     "stem": "Tom ……... to Italy every year.",
+     "opts": [
+      "go",
+      "goes",
+      "is goes",
+      "is going"
+     ],
+     "ans": 1,
+     "count": 2,
+     "refs": [
+      [
+       19,
+       97
+      ],
+      [
+       29,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "every year",
+     "why": "every year عادة، وTom مفرد: goes.",
+     "mind": "every = يتكرر = V1 + s.",
+     "tr": "توم يروح إيطاليا كل سنة.",
+     "simple": "go مع he تصير goes. مثال: My dad goes to work every day.",
+     "wrong": {
+      "0": "go بدون s، وTom مفرد.",
+      "2": "is goes غلط، ما نجمعهم.",
+      "3": "is going يعني الحين بس."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "prs825",
+     "stem": "Our boss ………………. important people every Tuesday.",
+     "opts": [
+      "meeting",
+      "was met",
+      "is meet",
+      "meets"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       22,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "every Tuesday",
+     "why": "every Tuesday عادة، وOur boss مفرد: meets.",
+     "mind": "كل ثلاثاء = موعد ثابت = V1 + s.",
+     "tr": "مديرنا يقابل ناس مهمين كل ثلاثاء.",
+     "simple": "every + يوم = شي يتكرر. والفاعل مفرد، فنزيد s. مثال: She calls her mom every Friday.",
+     "wrong": {
+      "0": "meeting ناقصة.",
+      "1": "was met مبني للمجهول وماضي.",
+      "2": "is meet غلط، ما نجمعهم."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "prs817",
+     "stem": "I always ……………….. my grandmother on the weekend.",
+     "opts": [
+      "visit",
+      "visits",
+      "visiting",
+      "will to visit"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       22,
+       81
+      ]
+     ],
+     "err": false,
+     "clue": "always … on the weekend",
+     "why": "always عادة، ومع I بدون s: visit.",
+     "mind": "I و you و we و they = بدون s.",
+     "tr": "دايم أزور جدتي في الويكند.",
+     "simple": "always تبي مضارع بسيط. والفاعل I، فما نزيد s. مثال: We always eat together.",
+     "wrong": {
+      "1": "visits مع I غلط، الـ s للمفرد الغائب.",
+      "2": "visiting ناقصة.",
+      "3": "will to visit غلط، will ما بعدها to."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "prs215",
+     "stem": "Dave always……... the watch that was given to him by his father.",
+     "opts": [
+      "wears",
+      "will wear",
+      "was to wear",
+      "has been wearing"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       6,
+       78
+      ]
+     ],
+     "err": false,
+     "clue": "always",
+     "why": "always عادة، وDave مفرد: wears.",
+     "mind": "always = كل يوم = V1 + s.",
+     "tr": "ديف دايم يلبس الساعة اللي أعطاه إياها أبوه.",
+     "simple": "always تعني دايم. والفاعل مفرد، فنزيد s. مثال: He always wears a cap.",
+     "wrong": {
+      "1": "will wear مستقبل، وalways عادة الحين.",
+      "2": "was to wear تركيب غريب وماضي.",
+      "3": "has been wearing يبي for أو since."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "prs43",
+     "stem": "When I go to King Saud University Library, I usually ………………",
+     "opts": [
+      "am studying",
+      "will study",
+      "studied",
+      "study"
+     ],
+     "ans": 3,
+     "count": 7,
+     "refs": [
+      [
+       2,
+       63
+      ],
+      [
+       8,
+       63
+      ],
+      [
+       10,
+       63
+      ],
+      [
+       12,
+       63
+      ],
+      [
+       21,
+       69
+      ],
+      [
+       28,
+       63
+      ],
+      [
+       41,
+       63
+      ]
+     ],
+     "err": false,
+     "clue": "usually",
+     "why": "usually يعني عادة، فنقول study.",
+     "mind": "usually = شي يتكرر كل مرة.",
+     "tr": "لما أروح مكتبة جامعة الملك سعود، عادة أذاكر.",
+     "simple": "الكلمة usually تقول: هذا شي أسويه كل مرة. مثال: I usually drink tea at night.",
+     "wrong": {
+      "0": "am studying يعني الحين بس، مو عادة.",
+      "1": "will study مستقبل.",
+      "2": "studied ماضي، والجملة عن عادة."
+     },
+     "trick": "T1",
+     "note": "في نموذج 21 الخيارات مرتبة أو مكتوبة بشكل ثاني، والجواب نفسه."
+    },
+    {
+     "id": "prs589",
+     "stem": "As a rule, my father never……… out in the evenings. He likes to stay at home.",
+     "opts": [
+      "went",
+      "goes",
+      "going",
+      "is going"
+     ],
+     "ans": 1,
+     "count": 2,
+     "refs": [
+      [
+       16,
+       92
+      ],
+      [
+       42,
+       98
+      ]
+     ],
+     "err": false,
+     "clue": "As a rule … never",
+     "why": "never وas a rule عادة، وmy father مفرد: goes.",
+     "mind": "as a rule = قانون البيت = مضارع بسيط.",
+     "tr": "كقاعدة، أبوي أبدًا ما يطلع بالليل. يحب يقعد بالبيت.",
+     "simple": "never وas a rule يقولون: هذا شي ثابت. والجملة الثانية likes مضارع. مثال: She never eats meat.",
+     "wrong": {
+      "0": "went ماضي، والجملة الثانية likes مضارع.",
+      "2": "going ناقصة.",
+      "3": "is going يعني الحين بس."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "prs711",
+     "stem": "Whenever I travel to the United States, I ……... my cousins.",
+     "opts": [
+      "visit",
+      "am visiting",
+      "visited",
+      "have visited"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       19,
+       95
+      ]
+     ],
+     "err": false,
+     "clue": "Whenever",
+     "why": "Whenever = كل مرة، فنقول visit.",
+     "mind": "whenever = كل ما = عادة.",
+     "tr": "كل ما أسافر لأمريكا، أزور عيال عمي.",
+     "simple": "whenever تعني كل ما صار الشي. يعني عادة. مثال: Whenever it rains, I stay home.",
+     "wrong": {
+      "1": "am visiting يعني الحين بس.",
+      "2": "visited ماضي، والجملة الأولى travel مضارع.",
+      "3": "have visited ما يناسب كل مرة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "prs749",
+     "stem": "Every time I stand in front of people, I…………….. nervous.",
+     "opts": [
+      "get",
+      "got",
+      "have gotten",
+      "am getting"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       20,
+       93
+      ]
+     ],
+     "err": false,
+     "clue": "Every time",
+     "why": "Every time عادة، ومع I بدون s: get.",
+     "mind": "كل مرة = نفس الشعور = V1.",
+     "tr": "كل مرة أوقف قدام الناس، أتوتر.",
+     "simple": "every time تعني كل مرة يصير الشي. والجملة الأولى stand مضارع. مثال: Every time I eat late, I sleep badly.",
+     "wrong": {
+      "1": "got ماضي، والأولى stand مضارع.",
+      "2": "have gotten ما يناسب العادة.",
+      "3": "am getting يعني الحين بس."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "prs193",
+     "stem": "Paul is a bad roommate. While I clean the apartment on the weekends, he just……. videogames.",
+     "opts": [
+      "is playing",
+      "playing",
+      "is plays",
+      "plays"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       5,
+       96
+      ]
+     ],
+     "err": false,
+     "clue": "on the weekends",
+     "why": "on the weekends عادة تتكرر، وhe ياخذ s: plays.",
+     "mind": "كل ويكند نفس المشهد = مضارع بسيط.",
+     "tr": "بول شريك سكن سيئ. وأنا أنظف الشقة في الويكند، هو يلعب ألعاب فيديو بس.",
+     "simple": "الجملة كلها عن شي يتكرر كل أسبوع. he مع المضارع ياخذ s. مثال: She plays tennis on Fridays.",
+     "wrong": {
+      "0": "is playing يعني الحين بس، والكلام عن كل ويكند.",
+      "1": "playing لحالها ناقصة.",
+      "2": "is plays غلط، ما نجمع is مع plays."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "prs552",
+     "stem": "Which one of the underlined words or phrases is INCORRECT? The cats always gathering around the man's front door every morning in expectation of their breakfast.",
+     "opts": [
+      "gathering",
+      "every",
+      "expectation",
+      "their"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       15,
+       null
+      ]
+     ],
+     "err": true,
+     "clue": "always … every morning",
+     "why": "always تبي V1، فgathering غلط. الصح gather.",
+     "mind": "الفعل الوحيد بدون is وفيه ing = الغلط.",
+     "tr": "القطط دايم تتجمع عند باب الرجال كل صباح تنتظر فطورها.",
+     "simple": "gathering لحالها ناقصة، ما فيها is. ومع always نقول gather. مثال: The kids always gather at noon.",
+     "wrong": {
+      "1": "every صح.",
+      "2": "expectation صح.",
+      "3": "their صح."
+     },
+     "trick": "T1"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: حقائق وأفعال حالة",
+   "qs": [
+    {
+     "id": "prs1488",
+     "stem": "The average adult brain .............. about three pounds and is 60 per cent fat.",
+     "opts": [
+      "is weighing",
+      "weighs",
+      "weighed",
+      "was weighed"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       39,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "The average adult brain",
+     "why": "حقيقة علمية، وweigh فعل حالة: weighs.",
+     "mind": "الوزن صفة ثابتة، ما تاخذ ing.",
+     "tr": "مخ الإنسان البالغ يوزن تقريبًا ثلاث باوندات، و60% منه دهون.",
+     "simple": "الجملة حقيقة علمية. والجزء الثاني is مضارع. مثال: An elephant weighs a lot.",
+     "wrong": {
+      "0": "is weighing غلط، weigh هنا فعل حالة.",
+      "2": "weighed ماضي، والثاني is مضارع.",
+      "3": "was weighed مبني للمجهول وماضي."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "prs237",
+     "stem": "Female lions …...........…. two thirds of their adult size by the time they are two years old.",
+     "opts": [
+      "reach",
+      "reached",
+      "have reach",
+      "are reaching"
+     ],
+     "ans": 0,
+     "count": 2,
+     "refs": [
+      [
+       6,
+       100
+      ],
+      [
+       44,
+       26
+      ]
+     ],
+     "err": false,
+     "clue": "are two years old",
+     "why": "حقيقة عن الأسود، فنقول reach.",
+     "mind": "حقائق الطبيعة ما تتغير = مضارع بسيط.",
+     "tr": "إناث الأسود توصل ثلثين حجمها الكامل لما يصير عمرها سنتين.",
+     "simple": "الجملة تحكي حقيقة علمية تصير دايم. Female lions جمع، فبدون s. مثال: Birds fly south in winter.",
+     "wrong": {
+      "1": "reached ماضي، والحقيقة صحيحة دايم.",
+      "2": "have reach غلط، تبي reached.",
+      "3": "are reaching يعني الحين بس."
+     },
+     "trick": "T4"
+    },
+    {
+     "id": "prs591",
+     "stem": "Physics is the science which………. light, heat, sound and electricity.",
+     "opts": [
+      "studies",
+      "studying",
+      "study",
+      "is studying"
+     ],
+     "ans": 0,
+     "count": 2,
+     "refs": [
+      [
+       16,
+       94
+      ],
+      [
+       22,
+       96
+      ]
+     ],
+     "err": false,
+     "clue": "Physics is the science",
+     "why": "تعريف علم = حقيقة، وwhich ترجع للمفرد: studies.",
+     "mind": "التعريف ما يتغير = مضارع بسيط.",
+     "tr": "الفيزياء هي العلم اللي يدرس الضوء والحرارة والصوت والكهرباء.",
+     "simple": "which ترجع على the science، وهو مفرد. فنقول studies. مثال: Biology is the science which studies life.",
+     "wrong": {
+      "1": "studying ناقصة.",
+      "2": "study بدون s، والفاعل مفرد.",
+      "3": "is studying يعني الحين بس."
+     },
+     "trick": "T4",
+     "note": "في نموذج 22 الخيارات مرتبة أو مكتوبة بشكل ثاني، والجواب نفسه."
+    },
+    {
+     "id": "prs924",
+     "stem": "Ali is fixing his brother's bicycle, and he…….... some help. Can you help him?",
+     "opts": [
+      "is needing",
+      "needed",
+      "needs",
+      "need"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       25,
+       68
+      ]
+     ],
+     "err": false,
+     "clue": "needs some help",
+     "why": "need فعل حالة، ما ياخذ ing. وhe ياخذ s: needs.",
+     "mind": "أفعال الإحساس والحاجة ما تتحرك، فما تاخذ ing.",
+     "tr": "علي يصلح سيكل أخوه، ويحتاج شوية مساعدة. تقدر تساعده؟",
+     "simple": "حتى لو الكلام عن الحين، need ما تاخذ ing. مثال: I need water now.",
+     "wrong": {
+      "0": "is needing غلط، need فعل حالة.",
+      "1": "needed ماضي، والكلام الحين.",
+      "3": "need بدون s، وhe مفرد."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "prs926",
+     "stem": "Does everyone……….. that the final exam will be on Thursday?",
+     "opts": [
+      "knew",
+      "know",
+      "known",
+      "knowing"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       25,
+       70
+      ]
+     ],
+     "err": false,
+     "clue": "Does",
+     "why": "بعد Does الفعل يرجع لأصله: know.",
+     "mind": "does شالت الـ s، فالفعل يرتاح.",
+     "tr": "كل الناس يعرفون إن الاختبار النهائي يوم الخميس؟",
+     "simple": "Does أخذت المضارع والـ s. فبعدها الفعل بدون تغيير. مثال: Does she like coffee?",
+     "wrong": {
+      "0": "knew ماضي، وDoes مضارع.",
+      "2": "known تصريف ثالث يبي has.",
+      "3": "knowing ناقصة."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "prs44",
+     "stem": "Which one of the underlined words or phrases is INCORRECT? I don't had enough money to buy a bus ticket, so I'll have to walk to school today.",
+     "opts": [
+      "had",
+      "to buy",
+      "so",
+      "have to"
+     ],
+     "ans": 0,
+     "count": 8,
+     "refs": [
+      [
+       2,
+       64
+      ],
+      [
+       8,
+       64
+      ],
+      [
+       10,
+       64
+      ],
+      [
+       12,
+       64
+      ],
+      [
+       20,
+       77
+      ],
+      [
+       21,
+       76
+      ],
+      [
+       28,
+       64
+      ],
+      [
+       41,
+       64
+      ]
+     ],
+     "err": true,
+     "clue": "don't",
+     "why": "بعد don't الفعل أصلي، فhad غلط. الصح have.",
+     "mind": "don't أخذت الزمن، والفعل يرجع have.",
+     "tr": "ما عندي فلوس كفاية أشتري تذكرة باص، فبمشي للمدرسة اليوم.",
+     "simple": "don't تعني إن الجملة مضارع. والفعل بعدها بدون تغيير. مثال: I don't have time.",
+     "wrong": {
+      "1": "to buy صح.",
+      "2": "so صح.",
+      "3": "have to صح: I'll have to = بضطر."
+     },
+     "trick": "T2"
+    }
+   ]
+  },
+  {
+   "key": "two",
+   "title": "أسئلة فيها قاعدتين",
+   "qs": [
+    {
+     "id": "prs708",
+     "stem": "The ancient and long-lost cities of Mexico……. still fascinating to this day.",
+     "opts": [
+      "is",
+      "are",
+      "was",
+      "were"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       19,
+       92
+      ]
+     ],
+     "err": false,
+     "clue": "still … to this day",
+     "why": "to this day = الحين، والمدن جمع: are.",
+     "mind": "الفاعل الطويل ينتهي بـ cities = جمع.",
+     "tr": "المدن القديمة الضايعة في المكسيك للحين مدهشة لهذا اليوم.",
+     "simple": "to this day تقول: الحين. والفاعل cities جمع، فنقول are. مثال: The old houses are still beautiful.",
+     "wrong": {
+      "0": "is للمفرد، وcities جمع.",
+      "2": "was ماضي ومفرد.",
+      "3": "were ماضي، وto this day تعني الحين."
+     },
+     "trick": "N",
+     "second": "توافق الفاعل مع الفعل"
+    },
+    {
+     "id": "prs734",
+     "stem": "The bookseller has many books that……………. outdated.",
+     "opts": [
+      "am",
+      "is",
+      "are",
+      "were"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       20,
+       78
+      ]
+     ],
+     "err": false,
+     "clue": "books that",
+     "why": "that ترجع على books، وهي جمع: are.",
+     "mind": "that تاخذ رقم الكلمة اللي قبلها.",
+     "tr": "بياع الكتب عنده كتب كثير قديمة.",
+     "simple": "that ترجع على books. books جمع، وhas مضارع. فنقول are. مثال: I have shoes that are old.",
+     "wrong": {
+      "0": "am مع I بس.",
+      "1": "is للمفرد، وbooks جمع.",
+      "3": "were ماضي، وhas مضارع."
+     },
+     "trick": "N",
+     "second": "توافق الفاعل مع الفعل"
+    }
+   ]
+  }
+ ]
+}
