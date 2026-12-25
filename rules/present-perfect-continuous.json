@@ -147,7 +147,8 @@
    [
     "since + بداية",
     "have / has been + ing",
-    "10/10"
+    "10/10",
+    "إلا أفعال الحالة: have known، have had."
    ],
    [
     "for two hours (والكلام الحين)",
@@ -182,7 +183,9 @@
    "name": "since ← have / has been + ing",
    "how": "شفتي since + بداية؟ اختاري have / has been + ing.",
    "test": "جربته على 10 أسئلة أزمنة فيها since. نجح في 10.",
-   "except": []
+   "except": [
+    "أفعال الحالة ما تجي ing: have known، have had، have been."
+   ]
   },
   {
    "key": "T2",
@@ -339,7 +342,7 @@
      ],
      "err": false,
      "clue": "since she was 15",
-     "why": "since + بداية، وhe is الحين: has been studying.",
+     "why": "since + بداية، وShe is الحين: has been studying.",
      "mind": "She is الحين = has been، مو had been.",
      "tr": "جين تدرس فيزياء من يوم عمرها 15. هي فاهمة مرة.",
      "simple": "الجملة الثانية is مضارع، فالأولى has been + ing. مثال: He has been playing since he was ten.",

@@ -1,0 +1,1440 @@
+{
+ "slug": "cond-first",
+ "title": "الشرطية الأولى",
+ "en": "First Conditional",
+ "family": "الشرط",
+ "stats": {
+  "total": 62,
+  "unique": 37,
+  "models": 37
+ },
+ "lesson": [
+  {
+   "t": "كيف أفكر",
+   "lines": [
+    "شوفي الجهة الثانية ← حددي النوع ← اختاري.",
+    "العمود الأول جهة if، والثاني الجهة الثانية.",
+    "الجهة اللي فيها if ما يجيها will."
+   ],
+   "pairs": [
+    [
+     "V1 , V1",
+     "حقيقة أو عادة: الصفرية"
+    ],
+    [
+     "V1 , will",
+     "ممكن يصير: الأولى"
+    ],
+    [
+     "V2 , would",
+     "خيال الحين: الثانية"
+    ],
+    [
+     "had V3 , would have",
+     "ندم على الماضي: الثالثة"
+    ]
+   ],
+   "ex": "If it <b class=\"v\">rains</b> tomorrow, I <b class=\"v\">will stay</b> home.",
+   "ar": "إذا مطرت بكرة، بجلس بالبيت.",
+   "check": {
+    "q": "If she calls me, I ____ you.",
+    "opts": [
+     "tell",
+     "will tell",
+     "told",
+     "would tell"
+    ],
+    "ans": 1,
+    "why": "calls مضارع، فالثانية will tell."
+   }
+  },
+  {
+   "t": "الفكرة",
+   "lines": [
+    "الأولى لشي ممكن يصير مرة وحدة.",
+    "غالبًا معها tomorrow أو this year أو next week."
+   ],
+   "ex": "If {Name} <b class=\"v\">passes</b>, {he} <b class=\"v\">will celebrate</b>.",
+   "ar": "إذا {name} {نجحت|نجح}، {بتحتفل|بيحتفل}.",
+   "check": {
+    "q": "If I finish early today, I ____ to the gym.",
+    "opts": [
+     "go",
+     "will go",
+     "went",
+     "would go"
+    ],
+    "ans": 1,
+    "why": "today مرة وحدة: will go."
+   }
+  },
+  {
+   "t": "لا will بعد if",
+   "lines": [
+    "will في الجهة الثانية بس.",
+    "حتى لو فيه tomorrow، بعد if يجي V1."
+   ],
+   "ex": "If it <b class=\"v\">is</b> sunny tomorrow, we <b class=\"v\">will go</b> out.",
+   "ar": "tomorrow وبعد if جات is، مو will be.",
+   "check": {
+    "q": "If he ____ tomorrow, I will call you.",
+    "opts": [
+     "will come",
+     "comes",
+     "came",
+     "come"
+    ],
+    "ans": 1,
+    "why": "بعد if مضارع: comes. والفاعل مفرد."
+   }
+  },
+  {
+   "t": "أخوات if",
+   "lines": [
+    "unless = إذا ما. provided = بشرط. in case = احتياط.",
+    "وShould you = If you. كلها تاخذ V1."
+   ],
+   "chips": [
+    "unless",
+    "provided",
+    "in case",
+    "Should you"
+   ],
+   "ex": "Don't go <b class=\"k\">unless</b> they <b class=\"v\">call</b> you.",
+   "ar": "لا تروح إلا إذا اتصلوا عليك.",
+   "check": {
+    "q": "Take an umbrella in case it ____.",
+    "opts": [
+     "will rain",
+     "rains",
+     "rained",
+     "would rain"
+    ],
+    "ans": 1,
+    "why": "in case + V1: rains."
+   }
+  },
+  {
+   "t": "الفخاخ",
+   "lines": [
+    "I'll و she'll = will. فالجهة الثانية will.",
+    "النفي بعد if: don't + V1."
+   ],
+   "ex": "If we <b class=\"v\">don't hurry</b>, we<b class=\"v\">'ll miss</b> the bus.",
+   "ar": "إذا ما استعجلنا، بيفوتنا الباص.",
+   "check": {
+    "q": "If you ____ your homework, you'll be in trouble.",
+    "opts": [
+     "won't do",
+     "don't do",
+     "didn't do",
+     "not do"
+    ],
+    "ans": 1,
+    "why": "النفي بعد if: don't do."
+   }
+  }
+ ],
+ "review": {
+  "rule": "شي ممكن يصير مرة وحدة.",
+  "think": "كيف أفكر: شوفي الجهة الثانية ← حددي النوع ← اختاري.",
+  "formula": "If + <b class=\"v\">V1</b> , <b class=\"v\">will + V1</b>",
+  "see": [
+   [
+    "if + V1 ، الفراغ بالجهة الثانية",
+    "will + V1",
+    "24/31",
+    "إذا عادة أو always، الجواب V1 (الصفرية)."
+   ],
+   [
+    "الفراغ بعد if / unless / provided / in case",
+    "V1",
+    "12/12"
+   ],
+   [
+    "Should you …",
+    "will",
+    "1/1"
+   ]
+  ],
+  "traps": [
+   [
+    "If it will rain tomorrow",
+    "If it rains tomorrow"
+   ],
+   [
+    "I will driving",
+    "I will drive"
+   ],
+   [
+    "Take a sweater in case it will get cold",
+    "in case it gets cold"
+   ]
+  ],
+  "mind": "will ما تدخل بيت if."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "if + V1 ← will + V1 بالجهة الثانية",
+   "how": "جهة if مضارع، والفراغ بالجهة الثانية؟ اختاري will + V1.",
+   "test": "جربته على 31 سؤال جهة if فيها مضارع. نجح في 24.",
+   "except": [
+    "عادة أو always ← V1. وهي 7 أسئلة في صفحة الصفرية."
+   ]
+  },
+  {
+   "key": "T2",
+   "name": "الفراغ بعد if أو أخواتها ← V1",
+   "how": "الفراغ بعد if أو unless أو provided أو in case؟ اختاري V1 بدون will.",
+   "test": "جربته على 12 سؤال. نجح في 12.",
+   "except": []
+  },
+  {
+   "key": "T3",
+   "name": "Should you = If you",
+   "how": "الجملة تبدأ بـ Should + فاعل؟ عامليها مثل if، والثانية will.",
+   "test": "جربته على سؤال واحد. نجح.",
+   "except": []
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: will بالجهة الثانية",
+   "qs": [
+    {
+     "id": "cf41",
+     "stem": "If it rains tomorrow, I .................... my raincoat.",
+     "opts": [
+      "wear",
+      "am wear",
+      "will wear",
+      "going to wear"
+     ],
+     "ans": 2,
+     "count": 16,
+     "refs": [
+      [
+       2,
+       61
+      ],
+      [
+       3,
+       61
+      ],
+      [
+       7,
+       61
+      ],
+      [
+       8,
+       61
+      ],
+      [
+       9,
+       62
+      ],
+      [
+       10,
+       61
+      ],
+      [
+       12,
+       61
+      ],
+      [
+       18,
+       61
+      ],
+      [
+       21,
+       61
+      ],
+      [
+       28,
+       61
+      ],
+      [
+       33,
+       null
+      ],
+      [
+       36,
+       null
+      ],
+      [
+       37,
+       null
+      ],
+      [
+       38,
+       null
+      ],
+      [
+       39,
+       61
+      ],
+      [
+       41,
+       61
+      ]
+     ],
+     "err": false,
+     "clue": "If it rains tomorrow",
+     "why": "tomorrow ومطر ممكن. الجهة الثانية will wear.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا مطرت بكرة، بلبس جاكيت المطر.",
+     "simple": "rains مضارع، فالثانية will + V1. مثال: If it snows, I will stay home.",
+     "wrong": {
+      "0": "wear عادة، وهذي مرة وحدة.",
+      "1": "am wear غلط.",
+      "3": "going to ناقصة am."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf240",
+     "stem": "If you promise to keep a secret, I ....................... you what happened.",
+     "opts": [
+      "tell",
+      "telling",
+      "will tell",
+      "would tell"
+     ],
+     "ans": 2,
+     "count": 7,
+     "refs": [
+      [
+       7,
+       63
+      ],
+      [
+       21,
+       68
+      ],
+      [
+       33,
+       null
+      ],
+      [
+       36,
+       null
+      ],
+      [
+       37,
+       null
+      ],
+      [
+       38,
+       null
+      ],
+      [
+       39,
+       63
+      ]
+     ],
+     "err": false,
+     "clue": "If you promise",
+     "why": "promise مضارع، فالجواب will tell.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا وعدتيني تحفظين السر، بقولك وش صار.",
+     "simple": "وعد ممكن يصير، فالثانية will. مثال: If you help me, I will help you.",
+     "wrong": {
+      "0": "tell عادة، وهذي مرة وحدة.",
+      "1": "telling ناقصة.",
+      "3": "would للخيال."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf306",
+     "stem": "If the teacher gives me a bad grade on my essay, I…….. to him about it.",
+     "opts": [
+      "talk",
+      "am talk",
+      "will talk",
+      "going to talk"
+     ],
+     "ans": 2,
+     "count": 3,
+     "refs": [
+      [
+       9,
+       66
+      ],
+      [
+       13,
+       68
+      ],
+      [
+       17,
+       68
+      ]
+     ],
+     "err": false,
+     "clue": "If the teacher gives",
+     "why": "gives مضارع، فالجواب will talk.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا المعلم عطاني درجة سيئة في المقال، بكلمه عنها.",
+     "simple": "ممكن يصير، فالثانية will. مثال: If he is late, I will call him.",
+     "wrong": {
+      "0": "talk عادة.",
+      "1": "am talk غلط.",
+      "3": "going to ناقصة am."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf487",
+     "stem": "If you read chapter 6 in the book, you ….......… tomorrow's lecture much better.",
+     "opts": [
+      "understood",
+      "had understood",
+      "will understand",
+      "would understand"
+     ],
+     "ans": 2,
+     "count": 2,
+     "refs": [
+      [
+       14,
+       71
+      ],
+      [
+       23,
+       69
+      ]
+     ],
+     "err": false,
+     "clue": "If you read",
+     "why": "read مضارع وtomorrow. فالجواب will understand.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا قريت الفصل السادس، بتفهم محاضرة بكرة أحسن.",
+     "simple": "tomorrow تأكد إنها الأولى. مثال: If you study, you will understand.",
+     "wrong": {
+      "0": "understood ماضي.",
+      "1": "had understood ماضي تام.",
+      "3": "would للخيال."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf559",
+     "stem": "If they have the resources, they ……….. a public park.",
+     "opts": [
+      "built",
+      "had built",
+      "will build",
+      "would build"
+     ],
+     "ans": 2,
+     "count": 2,
+     "refs": [
+      [
+       16,
+       63
+      ],
+      [
+       43,
+       61
+      ]
+     ],
+     "err": false,
+     "clue": "If they have",
+     "why": "have مضارع، فالجواب will build.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا عندهم الموارد، بيبنون حديقة عامة.",
+     "simple": "if + V1 ← will. مثال: If we have money, we will build.",
+     "wrong": {
+      "0": "built ماضي.",
+      "1": "had built ماضي تام.",
+      "3": "would ما تركب مع have."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf92",
+     "stem": "If you watch Jonson’s lecture on YouTube, you ………... the finance course much better.",
+     "opts": [
+      "understood",
+      "will understand",
+      "had understood",
+      "would understand"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       3,
+       72
+      ]
+     ],
+     "err": false,
+     "clue": "If you watch",
+     "why": "ممكن تتفرج. فالنتيجة will understand.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا تفرجت محاضرة جونسون في يوتيوب، بتفهم كورس المالية أحسن.",
+     "simple": "watch مضارع، فالثانية will. مثال: If you read it, you will understand.",
+     "wrong": {
+      "0": "understood ماضي.",
+      "2": "had understood ماضي تام.",
+      "3": "would للخيال، وwatch مضارع."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf93",
+     "stem": "If Mrs. Hill finishes writing her new book, she ………… with her family.",
+     "opts": [
+      "celebrated",
+      "will celebrate",
+      "had celebrated",
+      "would celebrate"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       3,
+       73
+      ]
+     ],
+     "err": false,
+     "clue": "If Mrs. Hill finishes",
+     "why": "finishes مضارع، فالجواب will celebrate.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا مسز هيل خلصت كتابها الجديد، بتحتفل مع عيلتها.",
+     "simple": "if + V1 ← will + V1. مثال: If I pass, I will celebrate.",
+     "wrong": {
+      "0": "celebrated ماضي.",
+      "2": "had celebrated ماضي تام.",
+      "3": "would ما تركب مع finishes."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf232",
+     "stem": "If I get my car back from the mechanic tomorrow, I……….to Jordan for the weekend.",
+     "opts": [
+      "am driven",
+      "am going drive",
+      "will drive",
+      "will driving"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       6,
+       95
+      ]
+     ],
+     "err": false,
+     "clue": "If I get … tomorrow",
+     "why": "get مضارع وtomorrow. فالجواب will drive.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا رجعت سيارتي من الورشة بكرة، بسوق للأردن بالويكند.",
+     "simple": "will + V1 بدون ing. مثال: I will drive tomorrow.",
+     "wrong": {
+      "0": "am driven مبني للمجهول.",
+      "1": "am going drive ناقصة to.",
+      "3": "will driving غلط. بعد will يجي V1."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf249",
+     "stem": "If Ben gets a new job, he ……………. a nice apartment.",
+     "opts": [
+      "bought",
+      "had bought",
+      "will buy",
+      "would buy"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       7,
+       72
+      ]
+     ],
+     "err": false,
+     "clue": "If Ben gets",
+     "why": "gets مضارع، فالجواب will buy.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا بن لقى شغل جديد، بيشتري شقة حلوة.",
+     "simple": "if + V1 ← will. مثال: If he gets paid, he will travel.",
+     "wrong": {
+      "0": "bought ماضي.",
+      "1": "had bought ماضي تام.",
+      "3": "would ما تركب مع gets."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf250",
+     "stem": "Cathy ………….. a holiday if she completes her project.",
+     "opts": [
+      "would take",
+      "will take",
+      "had taken",
+      "took"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       7,
+       73
+      ]
+     ],
+     "err": false,
+     "clue": "if she completes",
+     "why": "completes مضارع، فالجواب will take.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "كاثي بتاخذ إجازة إذا خلصت مشروعها.",
+     "simple": "if ممكن تجي بالآخر. نفس القاعدة. مثال: I will rest if I finish.",
+     "wrong": {
+      "0": "would ما تركب مع completes.",
+      "2": "had taken ماضي تام.",
+      "3": "took ماضي."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf289",
+     "stem": "If she moves to Khobar, she …….. beach house.",
+     "opts": [
+      "bought",
+      "had bought",
+      "will buy",
+      "would buy"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       8,
+       72
+      ]
+     ],
+     "err": false,
+     "clue": "If she moves",
+     "why": "moves مضارع، فالجواب will buy.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا انتقلت للخبر، بتشتري بيت على البحر.",
+     "simple": "if + V1 ← will. مثال: If she moves, she will rent a flat.",
+     "wrong": {
+      "0": "bought ماضي.",
+      "1": "had bought ماضي تام.",
+      "3": "would ما تركب مع moves."
+     },
+     "trick": "T1",
+     "note": "السؤال في الملف ناقص كلمة a قبل beach house."
+    },
+    {
+     "id": "cf290",
+     "stem": "If the team scores two goals, they ……… the game.",
+     "opts": [
+      "would win",
+      "will win",
+      "had won",
+      "won"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       8,
+       73
+      ]
+     ],
+     "err": false,
+     "clue": "If the team scores",
+     "why": "scores مضارع، فالجواب will win.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا الفريق جاب قولين، بيفوز بالمباراة.",
+     "simple": "if + V1 ← will. مثال: If we score, we will win.",
+     "wrong": {
+      "0": "would ما تركب مع scores.",
+      "2": "had won ماضي تام.",
+      "3": "won ماضي."
+     },
+     "trick": "T1"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: will بالجهة الثانية",
+   "qs": [
+    {
+     "id": "cf383",
+     "stem": "If I graduate this year, I ……………... with my family.",
+     "opts": [
+      "would celebrate",
+      "will celebrate",
+      "had celebrated",
+      "celebrate"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       11,
+       77
+      ]
+     ],
+     "err": false,
+     "clue": "If I graduate this year",
+     "why": "graduate مضارع وthis year. فالجواب will celebrate.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا تخرجت هالسنة، بحتفل مع عيلتي.",
+     "simple": "if + V1 ← will. مثال: If I pass, I will travel.",
+     "wrong": {
+      "0": "would ما تركب مع graduate.",
+      "2": "had celebrated ماضي تام.",
+      "3": "celebrate عادة، وهذي مرة وحدة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf526",
+     "stem": "If Bob works hard, he ………………………",
+     "opts": [
+      "graduated",
+      "had graduated",
+      "will graduate",
+      "would graduate"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       15,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "If Bob works hard",
+     "why": "works مضارع، فالجواب will graduate.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا بوب اجتهد، بيتخرج.",
+     "simple": "if + V1 ← will. مثال: If she tries, she will win.",
+     "wrong": {
+      "0": "graduated ماضي.",
+      "1": "had graduated ماضي تام.",
+      "3": "would ما تركب مع works."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf846",
+     "stem": "If Bob passes his final exam, he …….. with his family.",
+     "opts": [
+      "celebrated",
+      "had celebrated",
+      "will celebrate",
+      "would celebrate"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       23,
+       70
+      ]
+     ],
+     "err": false,
+     "clue": "If Bob passes",
+     "why": "passes مضارع، فالجواب will celebrate.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا بوب نجح في اختباره النهائي، بيحتفل مع عيلته.",
+     "simple": "if + V1 ← will. مثال: If I pass, I will celebrate.",
+     "wrong": {
+      "0": "celebrated ماضي.",
+      "1": "had celebrated ماضي تام.",
+      "3": "would ما تركب مع passes."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf1013",
+     "stem": "If I have time tonight, I ………..… for the final exam.",
+     "opts": [
+      "study",
+      "am study",
+      "will study",
+      "going to study"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       27,
+       77
+      ]
+     ],
+     "err": false,
+     "clue": "If I have time tonight",
+     "why": "tonight مرة وحدة. فالجواب will study.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا عندي وقت الليلة، بذاكر للاختبار النهائي.",
+     "simple": "tonight = مرة وحدة = الأولى. مثال: If I am free, I will call.",
+     "wrong": {
+      "0": "study عادة، وtonight مرة وحدة.",
+      "1": "am study غلط.",
+      "3": "going to ناقصة am."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf1035",
+     "stem": "If Mr. Carter doesn't get a better salary, he …… teaching next year.",
+     "opts": [
+      "had stopped",
+      "would stop",
+      "will stop",
+      "stop"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       27,
+       99
+      ]
+     ],
+     "err": false,
+     "clue": "If … doesn't get … next year",
+     "why": "next year ممكن يصير. فالجواب will stop.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا مستر كارتر ما أخذ راتب أحسن، بيوقف تدريس السنة الجاية.",
+     "simple": "النفي doesn't مضارع برضو. مثال: If he doesn't come, I will leave.",
+     "wrong": {
+      "0": "had stopped ماضي تام.",
+      "1": "would ما تركب مع doesn't.",
+      "3": "stop عادة، وnext year مستقبل."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf1089",
+     "stem": "If business is good again this year, we ………. ourselves a second house.",
+     "opts": [
+      "were built",
+      "have built",
+      "would build",
+      "will build"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       29,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "If business is good",
+     "why": "is مضارع، فالجواب will build.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا الشغل زين هالسنة، بنبني لنا بيت ثاني.",
+     "simple": "if + V1 ← will. مثال: If sales are good, we will grow.",
+     "wrong": {
+      "0": "were built مجهول وماضي.",
+      "1": "have built مضارع تام.",
+      "2": "would ما تركب مع is."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf1278",
+     "stem": "If the company does well this year, they …...……… new offices.",
+     "opts": [
+      "were built",
+      "have built",
+      "would build",
+      "will build"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       34,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "If the company does well",
+     "why": "does مضارع، فالجواب will build.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا الشركة نجحت هالسنة، بيبنون مكاتب جديدة.",
+     "simple": "if + V1 ← will. مثال: If we win, we will build.",
+     "wrong": {
+      "0": "were built مجهول وماضي.",
+      "1": "have built مضارع تام.",
+      "2": "would ما تركب مع does."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf1316",
+     "stem": "If the company gets the permission, they ……...…. a new bridge.",
+     "opts": [
+      "were built",
+      "have built",
+      "would build",
+      "will build"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       35,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "If the company gets",
+     "why": "gets مضارع، فالجواب will build.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا الشركة أخذت التصريح، بيبنون جسر جديد.",
+     "simple": "if + V1 ← will. مثال: If they agree, we will start.",
+     "wrong": {
+      "0": "were built مجهول وماضي.",
+      "1": "have built مضارع تام.",
+      "2": "would ما تركب مع gets."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf1471",
+     "stem": "If I find the book, I ........... it to you.",
+     "opts": [
+      "will lend",
+      "lend",
+      "lending",
+      "going to lend"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       39,
+       72
+      ]
+     ],
+     "err": false,
+     "clue": "If I find",
+     "why": "find مضارع، فالجواب will lend.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا لقيت الكتاب، بسلفك إياه.",
+     "simple": "if + V1 ← will. مثال: If I find it, I will send it.",
+     "wrong": {
+      "1": "lend عادة، وهذي مرة وحدة.",
+      "2": "lending ناقصة.",
+      "3": "going to ناقصة am."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf1636",
+     "stem": "If I tell her the truth, she ……………… angry.",
+     "opts": [
+      "is",
+      "was",
+      "will be",
+      "would be"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       43,
+       77
+      ]
+     ],
+     "err": false,
+     "clue": "If I tell",
+     "why": "tell مضارع، فالجواب will be.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا قلت لها الحقيقة، بتزعل.",
+     "simple": "if + V1 ← will be. مثال: If I am late, he will be angry.",
+     "wrong": {
+      "0": "is حقيقة، وهذي نتيجة مرة وحدة.",
+      "1": "was ماضي.",
+      "3": "would ما تركب مع tell."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf1664",
+     "stem": "If he gets an A grade, his family…………him to New York for the summer.",
+     "opts": [
+      "sent",
+      "had sent",
+      "will send",
+      "would send"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       44,
+       5
+      ]
+     ],
+     "err": false,
+     "clue": "If he gets an A",
+     "why": "gets مضارع، فالجواب will send.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا جاب A، عيلته بترسله نيويورك بالصيف.",
+     "simple": "if + V1 ← will. مثال: If she wins, they will send her.",
+     "wrong": {
+      "0": "sent ماضي.",
+      "1": "had sent ماضي تام.",
+      "3": "would ما تركب مع gets."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cf1665",
+     "stem": "If Peter sees his students this week, he……………their assignments.",
+     "opts": [
+      "would return",
+      "will return",
+      "had retuned",
+      "returned"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       44,
+       6
+      ]
+     ],
+     "err": false,
+     "clue": "If Peter sees … this week",
+     "why": "sees مضارع، فالجواب will return.",
+     "mind": "if + V1 بجهة، و will بالجهة الثانية.",
+     "tr": "إذا بيتر شاف طلابه هالأسبوع، بيرجع لهم واجباتهم.",
+     "simple": "if + V1 ← will. مثال: If I see him, I will tell him.",
+     "wrong": {
+      "0": "would ما تركب مع sees.",
+      "2": "had returned ماضي تام، ومكتوبة غلط.",
+      "3": "returned ماضي."
+     },
+     "trick": "T1"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "دفعة 3: الفراغ بعد if",
+   "qs": [
+    {
+     "id": "cf24",
+     "stem": "If I ...... my car back from the mechanic tomorrow, I will travel to Dubai.",
+     "opts": [
+      "got",
+      "get",
+      "am getting",
+      "will get"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       1,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "I will travel",
+     "why": "الجهة الثانية will، فبعد if يجي V1: get.",
+     "mind": "will في جهة وحدة بس.",
+     "tr": "إذا رجعت سيارتي من الورشة بكرة، بسافر دبي.",
+     "simple": "لا will بعد if، حتى مع tomorrow. مثال: If it is sunny tomorrow, I will go.",
+     "wrong": {
+      "0": "got ماضي.",
+      "2": "am getting مستمر، ما يناسب.",
+      "3": "will ما تجي بعد if."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cf52",
+     "stem": "If you …………. a new phone, can I have your old one?",
+     "opts": [
+      "is buying",
+      "buy",
+      "will buy",
+      "bought"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       2,
+       72
+      ]
+     ],
+     "err": false,
+     "clue": "can I have",
+     "why": "الجهة الثانية سؤال عن الحين. فبعد if يجي buy.",
+     "mind": "can أو will بجهة، وV1 بجهة if.",
+     "tr": "إذا بتشتري جوال جديد، أقدر آخذ القديم؟",
+     "simple": "بعد if مضارع بسيط. مثال: If you finish, can I go?",
+     "wrong": {
+      "0": "is buying مع you غلط.",
+      "2": "will ما تجي بعد if.",
+      "3": "bought للخيال، والسؤال عادي."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cf122",
+     "stem": "If I ...... this year, I will celebrate with a big cake.",
+     "opts": [
+      "am graduating",
+      "am graduate",
+      "graduate",
+      "will graduate"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       4,
+       62
+      ]
+     ],
+     "err": false,
+     "clue": "I will celebrate",
+     "why": "الجهة الثانية will، فبعد if: graduate.",
+     "mind": "will في جهة وحدة بس.",
+     "tr": "إذا تخرجت هالسنة، بحتفل بكيكة كبيرة.",
+     "simple": "لا will بعد if. مثال: If I graduate, I will travel.",
+     "wrong": {
+      "0": "am graduating مستمر، ما يناسب.",
+      "1": "am graduate غلط.",
+      "3": "will ما تجي بعد if."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cf649",
+     "stem": "If I …………..this course, I will not be able to take the math course as well.",
+     "opts": [
+      "am taking",
+      "take",
+      "will take",
+      "took"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       18,
+       72
+      ]
+     ],
+     "err": false,
+     "clue": "I will not be able",
+     "why": "الجهة الثانية will، فبعد if: take.",
+     "mind": "will في جهة وحدة بس.",
+     "tr": "إذا أخذت هالكورس، ما بقدر آخذ كورس الرياضيات بعد.",
+     "simple": "بعد if مضارع. مثال: If I take it, I will be busy.",
+     "wrong": {
+      "0": "am taking مستمر، ما يناسب.",
+      "2": "will ما تجي بعد if.",
+      "3": "took للخيال."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cf891",
+     "stem": "If you......me, I can solve the math problem.",
+     "opts": [
+      "had taught ",
+      "teach ",
+      "have taught ",
+      "teaching "
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       24,
+       75
+      ]
+     ],
+     "err": false,
+     "clue": "I can solve",
+     "why": "الجهة الثانية can، فبعد if: teach.",
+     "mind": "can أو will بجهة، وV1 بجهة if.",
+     "tr": "إذا علمتني، أقدر أحل مسألة الرياضيات.",
+     "simple": "can مثل will هنا. وبعد if مضارع. مثال: If you help me, I can finish.",
+     "wrong": {
+      "0": "had taught ماضي تام.",
+      "2": "have taught ما تناسب.",
+      "3": "teaching ناقصة."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cf925",
+     "stem": "If we………..up early, we will miss the flight. We have to be at King International Airport at 7 AM.",
+     "opts": [
+      "get",
+      "don't get",
+      "did not get",
+      "had not get"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       25,
+       69
+      ]
+     ],
+     "err": false,
+     "clue": "we will miss the flight",
+     "why": "الجهة الثانية will. والمعنى: إذا ما صحينا. don't get.",
+     "mind": "اقري المعنى: صحينا ولا ما صحينا؟",
+     "tr": "إذا ما صحينا بدري، بتفوتنا الطيارة. لازم نكون بالمطار سبعة الصبح.",
+     "simple": "النفي بعد if: don't + V1. مثال: If we don't hurry, we will be late.",
+     "wrong": {
+      "0": "get عكس المعنى.",
+      "2": "did not ماضي.",
+      "3": "had not get غلط."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cf1241",
+     "stem": "I will go to the gym tomorrow morning if I ……… early enough.",
+     "opts": [
+      "will get up",
+      "get up",
+      "got up",
+      "am getting up"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       33,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "I will go … if",
+     "why": "الجهة الأولى will، فبعد if: get up.",
+     "mind": "will في جهة وحدة بس.",
+     "tr": "بروح النادي بكرة الصبح إذا صحيت بدري.",
+     "simple": "لا will بعد if. مثال: I will come if I wake up.",
+     "wrong": {
+      "0": "will ما تجي بعد if.",
+      "2": "got ماضي.",
+      "3": "am getting مستمر."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cf418",
+     "stem": "If my phone …………., I’ll buy a new one.",
+     "opts": [
+      "is breaking",
+      "breaks",
+      "will break",
+      "broke"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       12,
+       72
+      ]
+     ],
+     "err": false,
+     "clue": "I'll buy",
+     "why": "الجهة الثانية I'll = I will. فبعد if: breaks.",
+     "mind": "I'll = will. فجهة if تاخذ V1.",
+     "tr": "إذا جوالي خرب، بشتري واحد جديد.",
+     "simple": "phone مفرد، فـ breaks بالـ s. مثال: If it breaks, I'll fix it.",
+     "wrong": {
+      "0": "is breaking مستمر، ما يناسب.",
+      "2": "will ما تجي بعد if.",
+      "3": "broke للخيال."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cf1514",
+     "stem": "If Fatima……………….some money for her last birthday, she’ll buy a new phone.",
+     "opts": [
+      "had got",
+      "will get",
+      "gets",
+      "got"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       40,
+       75
+      ]
+     ],
+     "err": false,
+     "clue": "she'll buy",
+     "why": "الجهة الثانية she'll، فبعد if مضارع: gets.",
+     "mind": "she'll = will. فجهة if تاخذ V1.",
+     "tr": "إذا فاطمة جاها فلوس في عيد ميلادها، بتشتري جوال جديد.",
+     "simple": "بعد if مضارع، والفاعل مفرد. مثال: If she gets money, she'll travel.",
+     "wrong": {
+      "0": "had got ما يركب مع will.",
+      "1": "will ما تجي بعد if.",
+      "3": "got ما يركب مع she'll."
+     },
+     "trick": "T2",
+     "note": "last birthday ماضي، وما تركب مع gets ولا مع will. نص السؤال في الملف غالبًا فيه غلط، والمقصود next birthday."
+    }
+   ]
+  },
+  {
+   "key": "g4",
+   "title": "دفعة 4: unless و provided و in case و Should",
+   "qs": [
+    {
+     "id": "cf1637",
+     "stem": "Don’t take that job unless they ……………… you better pay.",
+     "opts": [
+      "offer",
+      "offered",
+      "will offer",
+      "would offer"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       43,
+       78
+      ]
+     ],
+     "err": false,
+     "clue": "Don't take … unless",
+     "why": "unless = إذا ما. وبعدها مضارع: offer.",
+     "mind": "unless = if not، ونفس القاعدة.",
+     "tr": "لا تاخذ هالشغل إلا إذا عطوك راتب أحسن.",
+     "simple": "unless زي if، تاخذ V1. مثال: Don't go unless they call.",
+     "wrong": {
+      "1": "offered ماضي.",
+      "2": "will ما تجي بعد unless.",
+      "3": "would للخيال."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cf1605",
+     "stem": "You can borrow my laptop provided you………………. me your course book.",
+     "opts": [
+      "will lend",
+      "lend",
+      "would lend",
+      "lended"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       42,
+       86
+      ]
+     ],
+     "err": false,
+     "clue": "You can … provided",
+     "why": "provided = بشرط. وبعدها مضارع: lend.",
+     "mind": "provided = if، ونفس القاعدة.",
+     "tr": "تقدر تستلف لابتوبي بشرط تسلفني كتاب الكورس.",
+     "simple": "provided زي if، تاخذ V1. مثال: You can go provided you finish.",
+     "wrong": {
+      "0": "will ما تجي بعد provided.",
+      "2": "would للخيال.",
+      "3": "lended غلط. الماضي lent."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cf1650",
+     "stem": "Take a sweater in case it……………….cold at night.",
+     "opts": [
+      "got",
+      "gets",
+      "will get",
+      "would get"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       43,
+       91
+      ]
+     ],
+     "err": false,
+     "clue": "Take a sweater in case",
+     "why": "in case = احتياط لو صار. وبعدها مضارع: gets.",
+     "mind": "in case = احتياط، وبعدها V1.",
+     "tr": "خذ جاكيت احتياط لو برد الجو بالليل.",
+     "simple": "in case + V1، والفاعل it مفرد. مثال: Take money in case you need it.",
+     "wrong": {
+      "0": "got ماضي.",
+      "2": "will ما تجي بعد in case.",
+      "3": "would للخيال."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cf1182",
+     "stem": "Should you come and visit us again in the future, we ............. happy to put you up.",
+     "opts": [
+      "have been",
+      "will be",
+      "can be",
+      "are"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       31,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "Should you come … in the future",
+     "why": "Should you = If you. فالثانية will be.",
+     "mind": "Should + فاعل = If بشكل رسمي.",
+     "tr": "إذا جيتوا تزورونا مرة ثانية، بنكون مبسوطين نضيفكم.",
+     "simple": "Should you come = If you come. مثال: Should you need help, I will be here.",
+     "wrong": {
+      "0": "have been ما يناسب المستقبل.",
+      "2": "can be ممكن معنى، بس will أدق للوعد.",
+      "3": "are ما يناسب in the future."
+     },
+     "trick": "T3"
+    }
+   ]
+  }
+ ]
+}

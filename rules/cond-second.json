@@ -1,0 +1,1176 @@
+{
+ "slug": "cond-second",
+ "title": "الشرطية الثانية",
+ "en": "Second Conditional",
+ "family": "الشرط",
+ "stats": {
+  "total": 45,
+  "unique": 29,
+  "models": 27
+ },
+ "lesson": [
+  {
+   "t": "كيف أفكر",
+   "lines": [
+    "شوفي الجهة الثانية ← حددي النوع ← اختاري.",
+    "العمود الأول جهة if، والثاني الجهة الثانية.",
+    "الجهة اللي فيها if ما يجيها will."
+   ],
+   "pairs": [
+    [
+     "V1 , V1",
+     "حقيقة أو عادة: الصفرية"
+    ],
+    [
+     "V1 , will",
+     "ممكن يصير: الأولى"
+    ],
+    [
+     "V2 , would",
+     "خيال الحين: الثانية"
+    ],
+    [
+     "had V3 , would have",
+     "ندم على الماضي: الثالثة"
+    ]
+   ],
+   "ex": "If I <b class=\"v\">had</b> wings, I <b class=\"v\">would fly</b>.",
+   "ar": "لو عندي جناحات، طرت. خيال.",
+   "check": {
+    "q": "If I had a car, I ____ you home.",
+    "opts": [
+     "will drive",
+     "would drive",
+     "drive",
+     "drove"
+    ],
+    "ans": 1,
+    "why": "had = خيال، فالثانية would."
+   }
+  },
+  {
+   "t": "الفكرة",
+   "lines": [
+    "الثانية لخيال الحين: شي مو صاحي أو صعب.",
+    "الشكل ماضي، بس المعنى الحين."
+   ],
+   "ex": "If {Name} <b class=\"v\">had</b> time, {he} <b class=\"v\">would travel</b>.",
+   "ar": "لو {name} {عندها|عنده} وقت، {سافرت|سافر}. بس ما عنده.",
+   "check": {
+    "q": "If she knew the answer, she ____ us.",
+    "opts": [
+     "will tell",
+     "would tell",
+     "tells",
+     "told"
+    ],
+    "ans": 1,
+    "why": "knew = V2 خيال: would tell."
+   }
+  },
+  {
+   "t": "were مع الكل",
+   "lines": [
+    "في الخيال نقول were مع I و he و she.",
+    "If I were you = لو كنت مكانك."
+   ],
+   "ex": "If I <b class=\"v\">were</b> you, I <b class=\"v\">would rest</b>.",
+   "ar": "لو كنت مكانك، ارتحت.",
+   "check": {
+    "q": "If he ____ taller, he would play basketball.",
+    "opts": [
+     "is",
+     "were",
+     "be",
+     "been"
+    ],
+    "ans": 1,
+    "why": "خيال: were مع الكل."
+   }
+  },
+  {
+   "t": "الكلمات الدليل",
+   "lines": [
+    "but I don't، but I am busy = الواقع غير.",
+    "could = would + قدرة. وI'd = I would."
+   ],
+   "chips": [
+    "If I were you",
+    "but …",
+    "could",
+    "I'd",
+    "Would it be ok if"
+   ],
+   "ex": "I <b class=\"v\">would help</b> if I <b class=\"v\">could</b>, but I'm busy.",
+   "ar": "كان ساعدت لو أقدر، بس مشغولة.",
+   "check": {
+    "q": "Would it be ok if I ____ the window?",
+    "opts": [
+     "open",
+     "opened",
+     "will open",
+     "am opening"
+    ],
+    "ans": 1,
+    "why": "Would + if + V2: opened."
+   }
+  },
+  {
+   "t": "الفرق عن الأولى",
+   "lines": [
+    "الأولى: ممكن يصير. الثانية: خيال أو صعب.",
+    "V1 مع will. V2 مع would. لا تخلطينها."
+   ],
+   "pairs": [
+    [
+     "If I win, I will travel",
+     "ممكن: الأولى"
+    ],
+    [
+     "If I won, I would travel",
+     "خيال: الثانية"
+    ]
+   ],
+   "ex": "If I <b class=\"v\">won</b> the lottery, I <b class=\"v\">would buy</b> a house.",
+   "ar": "لو فزت باليانصيب، اشتريت بيت.",
+   "check": {
+    "q": "If it ____ tomorrow, I will stay home.",
+    "opts": [
+     "rained",
+     "rains",
+     "would rain",
+     "were rain"
+    ],
+    "ans": 1,
+    "why": "will بالثانية = الأولى: rains."
+   }
+  }
+ ],
+ "review": {
+  "rule": "خيال الحين: شي مو صاحي.",
+  "think": "كيف أفكر: شوفي الجهة الثانية ← حددي النوع ← اختاري.",
+  "formula": "If + <b class=\"v\">V2 / were</b> , <b class=\"v\">would + V1</b>",
+  "see": [
+   [
+    "If I ___ you",
+    "were",
+    "9/9"
+   ],
+   [
+    "if + V2 ، الفراغ بالجهة الثانية",
+    "would + V1",
+    "9/10"
+   ],
+   [
+    "would + V1 ، الفراغ بعد if",
+    "V2 / were",
+    "9/10"
+   ]
+  ],
+  "traps": [
+   [
+    "If I was you",
+    "If I were you"
+   ],
+   [
+    "If I had time, I will help",
+    "I would help"
+   ],
+   [
+    "If I would have money",
+    "If I had money"
+   ]
+  ],
+  "mind": "V2 و would يمشون سوا مثل التوأم."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "If I ___ you ← were",
+   "how": "شفتي If I … you؟ اختاري were على طول.",
+   "test": "جربته على 9 أسئلة، منها سؤال حددي الخطأ. نجح في 9.",
+   "except": []
+  },
+  {
+   "key": "T2",
+   "name": "if + V2 ← would + V1 بالجهة الثانية",
+   "how": "جهة if فيها V2 أو were أو could؟ اختاري would + V1.",
+   "test": "جربته على 10 أسئلة. نجح في 9.",
+   "except": [
+    "إذا المعنى قدرة، الجواب could (سؤال واحد)."
+   ]
+  },
+  {
+   "key": "T3",
+   "name": "would + V1 ← V2 بعد if",
+   "how": "الجهة الثانية would + V1، والفراغ بعد if؟ اختاري V2 أو were.",
+   "test": "جربته على 10 أسئلة. نجح في 9.",
+   "except": [
+    "الحدث صار قبل (with a guarantee) ← had + V3. سؤال واحد، شرط مختلط."
+   ]
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: were",
+   "qs": [
+    {
+     "id": "cs66",
+     "stem": "If I ………. you, I would definitely watch the new Saudi drama series.",
+     "opts": [
+      "be",
+      "am",
+      "been",
+      "were"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       2,
+       86
+      ]
+     ],
+     "err": false,
+     "clue": "I would … If I ___ you",
+     "why": "لو كنت مكانك = خيال. والجواب were.",
+     "mind": "If I were you = لو كنت مكانك. دايم were.",
+     "tr": "لو كنت مكانك، أكيد بتفرج المسلسل السعودي الجديد.",
+     "simple": "were مع I في الخيال. مثال: If I were you, I would rest.",
+     "wrong": {
+      "0": "be ما تجي بعد I.",
+      "1": "am مضارع، والجملة خيال.",
+      "2": "been ناقصة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cs106",
+     "stem": "I wouldn’t study art history if I ……………….. you.",
+     "opts": [
+      "am",
+      "been",
+      "were",
+      "being"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       3,
+       86
+      ]
+     ],
+     "err": false,
+     "clue": "I wouldn't … if I ___ you",
+     "why": "would بالجهة الأولى. لو كنت مكانك: were.",
+     "mind": "If I were you = لو كنت مكانك. دايم were.",
+     "tr": "ما كنت بدرس تاريخ الفن لو كنت مكانك.",
+     "simple": "if ممكن تجي بالآخر. مثال: I wouldn't go if I were you.",
+     "wrong": {
+      "0": "am مضارع.",
+      "1": "been ناقصة.",
+      "3": "being ناقصة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cs263",
+     "stem": "If I ………….. you, I'd stop eating so many sweets. It'll rot your teeth.",
+     "opts": [
+      "am",
+      "were",
+      "being",
+      "been"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       7,
+       86
+      ]
+     ],
+     "err": false,
+     "clue": "I'd stop",
+     "why": "I'd = I would. لو كنت مكانك: were.",
+     "mind": "If I were you = لو كنت مكانك. دايم were.",
+     "tr": "لو كنت مكانك، وقفت أكل حلا كثير. بيخرب سنونك.",
+     "simple": "I'd stop = I would stop. مثال: If I were you, I'd sleep.",
+     "wrong": {
+      "0": "am مضارع.",
+      "2": "being ناقصة.",
+      "3": "been ناقصة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cs432",
+     "stem": "If I ……………. you, I would start waking up much earlier .",
+     "opts": [
+      "be",
+      "am",
+      "been",
+      "were"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       12,
+       86
+      ]
+     ],
+     "err": false,
+     "clue": "I would start",
+     "why": "لو كنت مكانك = خيال. were.",
+     "mind": "If I were you = لو كنت مكانك. دايم were.",
+     "tr": "لو كنت مكانك، بديت أصحى بدري أكثر.",
+     "simple": "were مع I. مثال: If I were you, I would wake up early.",
+     "wrong": {
+      "0": "be ما تجي بعد I.",
+      "1": "am مضارع.",
+      "2": "been ناقصة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cs469",
+     "stem": "I wouldn't go to that university if I …………… you.",
+     "opts": [
+      "am",
+      "were",
+      "being",
+      "been"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       13,
+       83
+      ]
+     ],
+     "err": false,
+     "clue": "I wouldn't go … if I ___ you",
+     "why": "would بالجهة الأولى. were.",
+     "mind": "If I were you = لو كنت مكانك. دايم were.",
+     "tr": "ما كنت بروح هالجامعة لو كنت مكانك.",
+     "simple": "were مع الكل في الخيال. مثال: I wouldn't buy it if I were you.",
+     "wrong": {
+      "0": "am مضارع.",
+      "2": "being ناقصة.",
+      "3": "been ناقصة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cs663",
+     "stem": "If I ……………… you, I would take a year off before starting university.",
+     "opts": [
+      "were",
+      "been",
+      "am",
+      "be"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       18,
+       86
+      ]
+     ],
+     "err": false,
+     "clue": "I would take",
+     "why": "لو كنت مكانك. were.",
+     "mind": "If I were you = لو كنت مكانك. دايم were.",
+     "tr": "لو كنت مكانك، أخذت سنة راحة قبل الجامعة.",
+     "simple": "were مع I. مثال: If I were you, I would travel.",
+     "wrong": {
+      "1": "been ناقصة.",
+      "2": "am مضارع.",
+      "3": "be ما تجي بعد I."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cs977",
+     "stem": "If I ................... you, I would study Economics instead of Law.",
+     "opts": [
+      "be",
+      "am",
+      "been",
+      "were"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       26,
+       81
+      ]
+     ],
+     "err": false,
+     "clue": "I would study",
+     "why": "لو كنت مكانك. were.",
+     "mind": "If I were you = لو كنت مكانك. دايم were.",
+     "tr": "لو كنت مكانك، درست اقتصاد بدل القانون.",
+     "simple": "were مع I. مثال: If I were you, I would study math.",
+     "wrong": {
+      "0": "be ما تجي بعد I.",
+      "1": "am مضارع.",
+      "2": "been ناقصة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cs1242",
+     "stem": "If I ………. you, I would accept the offer.",
+     "opts": [
+      "am",
+      "were",
+      "will be",
+      "had been"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       33,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "I would accept",
+     "why": "لو كنت مكانك. were.",
+     "mind": "If I were you = لو كنت مكانك. دايم were.",
+     "tr": "لو كنت مكانك، قبلت العرض.",
+     "simple": "were مع I. مثال: If I were you, I would say yes.",
+     "wrong": {
+      "0": "am مضارع.",
+      "2": "will be ما تجي بعد if.",
+      "3": "had been للماضي، والجهة الثانية would + V1."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cs197",
+     "stem": "If I……. a bird, I would fly far away from this cold weather.",
+     "opts": [
+      "be",
+      "am",
+      "been",
+      "were"
+     ],
+     "ans": 3,
+     "count": 2,
+     "refs": [
+      [
+       5,
+       100
+      ],
+      [
+       29,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "If I … a bird, I would fly",
+     "why": "أنا مو طير، يعني خيال. were.",
+     "mind": "were مع الكل في الخيال.",
+     "tr": "لو كنت طير، طرت بعيد عن هالبرد.",
+     "simple": "الخيال ياخذ were مع I. مثال: If I were a fish, I would swim.",
+     "wrong": {
+      "0": "be ما تجي بعد I.",
+      "1": "am مضارع، وهي مو طير.",
+      "2": "been ناقصة."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "cs756",
+     "stem": "If I ……………..........…., I would buy a beautiful house.",
+     "opts": [
+      "am rich",
+      "were rich",
+      "will be rich",
+      "was being rich"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       20,
+       100
+      ]
+     ],
+     "err": false,
+     "clue": "I would buy",
+     "why": "would بالجهة الثانية، فبعد if: were rich.",
+     "mind": "were مع الكل في الخيال.",
+     "tr": "لو كنت غني، اشتريت بيت حلو.",
+     "simple": "الخيال: were + صفة. مثال: If I were taller, I would play.",
+     "wrong": {
+      "0": "am rich مضارع.",
+      "2": "will be ما تجي بعد if.",
+      "3": "was being غلط هنا."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "cs1027",
+     "stem": "If I …… younger, I would study to become a lawyer.",
+     "opts": [
+      "am",
+      "were",
+      "will be",
+      "was being"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       27,
+       91
+      ]
+     ],
+     "err": false,
+     "clue": "I would study",
+     "why": "would بالجهة الثانية، فبعد if: were.",
+     "mind": "were مع الكل في الخيال.",
+     "tr": "لو كنت أصغر، درست عشان أصير محامية.",
+     "simple": "الخيال: were. مثال: If I were older, I would drive.",
+     "wrong": {
+      "0": "am مضارع.",
+      "2": "will be ما تجي بعد if.",
+      "3": "was being غلط هنا."
+     },
+     "trick": "T3"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: would بالجهة الثانية",
+   "qs": [
+    {
+     "id": "cs274",
+     "stem": "If she had more talent, she …………. in art school.",
+     "opts": [
+      "enrolls",
+      "would enroll",
+      "had enrolled",
+      "is going to enroll"
+     ],
+     "ans": 1,
+     "count": 8,
+     "refs": [
+      [
+       7,
+       97
+      ],
+      [
+       21,
+       79
+      ],
+      [
+       28,
+       97
+      ],
+      [
+       33,
+       null
+      ],
+      [
+       36,
+       null
+      ],
+      [
+       37,
+       null
+      ],
+      [
+       38,
+       null
+      ],
+      [
+       39,
+       97
+      ]
+     ],
+     "err": false,
+     "clue": "If she had more talent",
+     "why": "had بجهة if = خيال. فالجواب would enroll.",
+     "mind": "V2 بجهة if، وwould بالجهة الثانية.",
+     "tr": "لو عندها موهبة أكثر، سجلت في مدرسة الفن.",
+     "simple": "if + V2 ← would + V1. مثال: If I had money, I would travel.",
+     "wrong": {
+      "0": "enrolls مضارع.",
+      "2": "had enrolled ماضي تام.",
+      "3": "is going to خطة، مو خيال."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cs384",
+     "stem": "If Susan had more time, she ………………… every day after school.",
+     "opts": [
+      "works out",
+      "would work out",
+      "had worked out",
+      "is going to work out"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       11,
+       78
+      ]
+     ],
+     "err": false,
+     "clue": "If Susan had more time",
+     "why": "had = خيال، فالجواب would work out.",
+     "mind": "every day ما تكفي. شوفي جهة if: had.",
+     "tr": "لو عند سوزان وقت أكثر، تمرنت كل يوم بعد المدرسة.",
+     "simple": "every day هنا ما تعني صفرية. had يحسم. مثال: If he had time, he would read.",
+     "wrong": {
+      "0": "works out للعادة، وhad للخيال.",
+      "2": "had worked out ماضي تام.",
+      "3": "is going to خطة."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cs394",
+     "stem": "If I had more money, I ………… all my course books right now.",
+     "opts": [
+      "buy",
+      "would buy",
+      "had bought",
+      "am going to buy"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       11,
+       88
+      ]
+     ],
+     "err": false,
+     "clue": "If I had more money … right now",
+     "why": "had = خيال. فالجواب would buy.",
+     "mind": "V2 بجهة if، وwould بالجهة الثانية.",
+     "tr": "لو عندي فلوس أكثر، اشتريت كل كتب الكورس الحين.",
+     "simple": "right now = خيال الحين. would + V1. مثال: If I had a car, I would drive now.",
+     "wrong": {
+      "0": "buy مضارع.",
+      "2": "had bought ماضي تام.",
+      "3": "am going to خطة."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cs505",
+     "stem": "If the teacher thought this part of the book was important, he ………… it to us.",
+     "opts": [
+      "will teach",
+      "would teach",
+      "teaches",
+      "taught"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       14,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "If the teacher thought",
+     "why": "thought = V2، يعني خيال. would teach.",
+     "mind": "V2 بجهة if، وwould بالجهة الثانية.",
+     "tr": "لو المعلم يشوف هالجزء مهم، كان شرحه لنا.",
+     "simple": "if + V2 ← would + V1. مثال: If he knew, he would tell us.",
+     "wrong": {
+      "0": "will ما تركب مع thought.",
+      "2": "teaches مضارع.",
+      "3": "taught ماضي، مو نتيجة."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cs704",
+     "stem": "If I were you, I ………… buy a small Japanese car.",
+     "opts": [
+      "did",
+      "will",
+      "should",
+      "would"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       19,
+       88
+      ]
+     ],
+     "err": false,
+     "clue": "If I were you",
+     "why": "were you = لو كنت مكانك. الثانية would.",
+     "mind": "V2 بجهة if، وwould بالجهة الثانية.",
+     "tr": "لو كنت مكانك، اشتريت سيارة يابانية صغيرة.",
+     "simple": "If I were you ← I would. مثال: If I were you, I would wait.",
+     "wrong": {
+      "0": "did ما تناسب.",
+      "1": "will ما تركب مع were.",
+      "2": "should معناها لازم، والجملة خيال."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cs142",
+     "stem": "I ...... become an engineer if I could, but I don't have good grades.",
+     "opts": [
+      "can",
+      "will",
+      "shall",
+      "would"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       4,
+       83
+      ]
+     ],
+     "err": false,
+     "clue": "if I could, but I don't",
+     "why": "could بجهة if، والواقع غير. فالجواب would.",
+     "mind": "but I don't = خيال = would.",
+     "tr": "كان صرت مهندس لو أقدر، بس درجاتي مو زينة.",
+     "simple": "could = V2 من can. والثانية would. مثال: I would help if I could.",
+     "wrong": {
+      "0": "can مضارع.",
+      "1": "will ما تركب مع could.",
+      "2": "shall ما تناسب."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cs234",
+     "stem": "I……… do it if I could, but I am already busy with something else.",
+     "opts": [
+      "can",
+      "will",
+      "shall",
+      "would"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       6,
+       97
+      ]
+     ],
+     "err": false,
+     "clue": "if I could, but I am busy",
+     "why": "could بجهة if، والواقع غير. would.",
+     "mind": "but + الواقع = خيال = would.",
+     "tr": "كان سويتها لو أقدر، بس أنا مشغولة بشي ثاني.",
+     "simple": "could + but = خيال. مثال: I would come if I could.",
+     "wrong": {
+      "0": "can مضارع.",
+      "1": "will ما تركب مع could.",
+      "2": "shall ما تناسب."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cs1061",
+     "stem": "If I spoke French, I ……....… help the people, but I only speak English.",
+     "opts": [
+      "can",
+      "could",
+      "must",
+      "will"
+     ],
+     "ans": 1,
+     "count": 3,
+     "refs": [
+      [
+       28,
+       85
+      ],
+      [
+       36,
+       null
+      ],
+      [
+       38,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "If I spoke French … but",
+     "why": "spoke V2 = خيال. والمعنى قدرة: could.",
+     "mind": "خيال + قدرة = could.",
+     "tr": "لو أتكلم فرنسي، قدرت أساعد الناس، بس أتكلم إنجليزي بس.",
+     "simple": "could = would + قدرة. مثال: If I had a car, I could drive you.",
+     "wrong": {
+      "0": "can مضارع.",
+      "2": "must معناها لازم.",
+      "3": "will ما تركب مع spoke."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cs1405",
+     "stem": "If I were less busy, I ............... help you with your homework.",
+     "opts": [
+      "would",
+      "will",
+      "did",
+      "can"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       37,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "If I were less busy",
+     "why": "were = خيال. فالجواب would.",
+     "mind": "V2 بجهة if، وwould بالجهة الثانية.",
+     "tr": "لو كنت أقل انشغال، ساعدتك في واجبك.",
+     "simple": "were ← would + V1. مثال: If I were free, I would come.",
+     "wrong": {
+      "1": "will ما تركب مع were.",
+      "2": "did ما تناسب.",
+      "3": "can مضارع."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cs1484",
+     "stem": "If Dave decided to sell his car, I think I............ It.",
+     "opts": [
+      "bought",
+      "will buy",
+      "would've bought",
+      "would buy"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       39,
+       85
+      ]
+     ],
+     "err": false,
+     "clue": "If Dave decided",
+     "why": "decided V2 = خيال. فالجواب would buy.",
+     "mind": "V2 بجهة if، وwould بالجهة الثانية.",
+     "tr": "لو ديف قرر يبيع سيارته، أظن بشتريها.",
+     "simple": "if + V2 ← would + V1. مثال: If she sold it, I would buy it.",
+     "wrong": {
+      "0": "bought ماضي.",
+      "1": "will ما تركب مع decided.",
+      "2": "would've للماضي، والجهة الأولى V2."
+     },
+     "trick": "T2"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "دفعة 3: الفراغ بعد if",
+   "qs": [
+    {
+     "id": "cs860",
+     "stem": "If Muhammed …… hard he would become a great Engineer.",
+     "opts": [
+      "studied",
+      "will study",
+      "had studies",
+      "studies"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       23,
+       84
+      ]
+     ],
+     "err": false,
+     "clue": "he would become",
+     "why": "would بالجهة الثانية. فبعد if: studied.",
+     "mind": "V2 بجهة if، وwould بالجهة الثانية.",
+     "tr": "لو محمد اجتهد، صار مهندس عظيم.",
+     "simple": "would + V1 ← if + V2. مثال: If he tried, he would win.",
+     "wrong": {
+      "1": "will ما تجي بعد if.",
+      "2": "had studies غلط.",
+      "3": "studies ما تركب مع would."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "cs1168",
+     "stem": "Would it be ok if I .................. a break now?",
+     "opts": [
+      "take",
+      "took",
+      "am taking",
+      "have taken"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       31,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "Would it be ok",
+     "why": "Would بالسؤال، فبعد if: took.",
+     "mind": "Would + if + V2 = طلب مؤدب.",
+     "tr": "عادي آخذ استراحة الحين؟",
+     "simple": "Would it be ok if + V2 = طلب بأدب. مثال: Would you mind if I sat here?",
+     "wrong": {
+      "0": "take ما تركب مع would.",
+      "2": "am taking ما تركب مع would.",
+      "3": "have taken ما تناسب."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "cs1591",
+     "stem": "If the university……………………. accept you, what would you do?",
+     "opts": [
+      "didn’t",
+      "doesn’t",
+      "hasn’t",
+      "can’t"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       42,
+       72
+      ]
+     ],
+     "err": false,
+     "clue": "what would you do",
+     "why": "would بالسؤال. فبعد if: didn't.",
+     "mind": "V2 بجهة if، وwould بالجهة الثانية.",
+     "tr": "لو الجامعة ما قبلتك، وش بتسوي؟",
+     "simple": "would ← if + V2. والنفي didn't. مثال: If it didn't rain, what would you do?",
+     "wrong": {
+      "1": "doesn't ما تركب مع would.",
+      "2": "hasn't ما تركب مع would.",
+      "3": "can't ما تركب مع would."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "cs1638",
+     "stem": "Would you work tomorrow if you………………….?",
+     "opts": [
+      "don’t have to",
+      "didn’t have to",
+      "won’t have to",
+      "wouldn’t have to"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       43,
+       79
+      ]
+     ],
+     "err": false,
+     "clue": "Would you work",
+     "why": "Would بالسؤال. فبعد if: didn't have to.",
+     "mind": "V2 بجهة if، وwould بالجهة الثانية.",
+     "tr": "بتشتغل بكرة لو ما كان لازم عليك؟",
+     "simple": "would ← if + V2: didn't have to. مثال: Would you go if you didn't have to?",
+     "wrong": {
+      "0": "don't ما تركب مع would.",
+      "2": "will ما تجي بعد if.",
+      "3": "would ما تجي بعد if."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "cs1635",
+     "stem": "I’d be very frightened if a lion ………………….me.",
+     "opts": [
+      "attacks",
+      "will attack",
+      "has attacked",
+      "attacked"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       43,
+       76
+      ]
+     ],
+     "err": false,
+     "clue": "I'd be very frightened",
+     "why": "I'd = I would. فبعد if: attacked.",
+     "mind": "I'd = would. فجهة if تاخذ V2.",
+     "tr": "بخاف مرة لو أسد هجم علي.",
+     "simple": "would ← if + V2. الأسد ما هجم، هذا خيال. مثال: I'd scream if I saw a snake.",
+     "wrong": {
+      "0": "attacks ما تركب مع would.",
+      "1": "will ما تجي بعد if.",
+      "2": "has attacked ما تركب مع would."
+     },
+     "trick": "T3"
+    }
+   ]
+  },
+  {
+   "key": "g4",
+   "title": "دفعة 4: فراغين وحددي الخطأ",
+   "qs": [
+    {
+     "id": "cs277",
+     "stem": "If I ………….. more time, I ………….. more languages.",
+     "opts": [
+      "had / learn",
+      "have / learn",
+      "had / would learn",
+      "have / would learn"
+     ],
+     "ans": 2,
+     "count": 5,
+     "refs": [
+      [
+       7,
+       100
+      ],
+      [
+       21,
+       100
+      ],
+      [
+       33,
+       null
+      ],
+      [
+       36,
+       null
+      ],
+      [
+       37,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "If I … more time, I … more languages",
+     "why": "خيال: الفراغ الأول had، والثاني would learn.",
+     "mind": "فراغين؟ ركبي النمط كامل: V2 ثم would.",
+     "tr": "لو عندي وقت أكثر، تعلمت لغات أكثر.",
+     "simple": "if + V2 ، would + V1. مثال: If I had money, I would travel.",
+     "wrong": {
+      "0": "learn بدون would.",
+      "1": "have مضارع، وlearn بدون would.",
+      "3": "have مضارع، ما تركب مع would."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cs1076",
+     "stem": "If I ….....…. More time, I ……...... More.",
+     "opts": [
+      "had/ learn",
+      "have/ learn",
+      "had/ would learn",
+      "have/ would learn"
+     ],
+     "ans": 2,
+     "count": 3,
+     "refs": [
+      [
+       28,
+       100
+      ],
+      [
+       38,
+       null
+      ],
+      [
+       39,
+       100
+      ]
+     ],
+     "err": false,
+     "clue": "If I … more time, I … more",
+     "why": "خيال: had ثم would learn.",
+     "mind": "فراغين؟ ركبي النمط كامل: V2 ثم would.",
+     "tr": "لو عندي وقت أكثر، تعلمت أكثر.",
+     "simple": "if + V2 ، would + V1. مثال: If I had time, I would read more.",
+     "wrong": {
+      "0": "learn بدون would.",
+      "1": "have مضارع.",
+      "3": "have ما تركب مع would."
+     },
+     "trick": "T2",
+     "note": "نفس فكرة السؤال اللي قبله، بس الجملة أقصر."
+    },
+    {
+     "id": "cs1006",
+     "stem": "Which one of the underlined words or phrases is INCORRECT? If I was you, I would have told Mike exactly the same thing.",
+     "opts": [
+      "was",
+      "would",
+      "exactly",
+      "thing"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       27,
+       70
+      ]
+     ],
+     "err": true,
+     "clue": "If I was you",
+     "why": "لو كنت مكانك: were مو was. فالغلط was.",
+     "mind": "If I were you = لو كنت مكانك. دايم were.",
+     "tr": "لو كنت مكانك، كان قلت لمايك نفس الكلام بالضبط.",
+     "simple": "If I were you ثابتة دايم. مثال: If I were you, I would wait.",
+     "wrong": {
+      "1": "would صح.",
+      "2": "exactly صح.",
+      "3": "thing صح."
+     },
+     "trick": "T1",
+     "note": "الجهة الثانية would have لأنها عن موقف صار. بس If I were you ثابتة."
+    }
+   ]
+  }
+ ]
+}

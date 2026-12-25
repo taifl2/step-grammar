@@ -1,0 +1,427 @@
+{
+ "slug": "cond-zero",
+ "title": "الشرطية الصفرية",
+ "en": "Zero Conditional",
+ "family": "الشرط",
+ "stats": {
+  "total": 8,
+  "unique": 8,
+  "models": 8
+ },
+ "lesson": [
+  {
+   "t": "كيف أفكر",
+   "lines": [
+    "شوفي الجهة الثانية ← حددي النوع ← اختاري.",
+    "العمود الأول جهة if، والثاني الجهة الثانية.",
+    "الجهة اللي فيها if ما يجيها will."
+   ],
+   "pairs": [
+    [
+     "V1 , V1",
+     "حقيقة أو عادة: الصفرية"
+    ],
+    [
+     "V1 , will",
+     "ممكن يصير: الأولى"
+    ],
+    [
+     "V2 , would",
+     "خيال الحين: الثانية"
+    ],
+    [
+     "had V3 , would have",
+     "ندم على الماضي: الثالثة"
+    ]
+   ],
+   "ex": "If you <b class=\"v\">heat</b> ice, it <b class=\"v\">melts</b>.",
+   "ar": "إذا سخنتي الثلج، يذوب. كل مرة.",
+   "check": {
+    "q": "If water reaches 100°C, it ____.",
+    "opts": [
+     "boils",
+     "will boiled",
+     "boiled",
+     "would boil"
+    ],
+    "ans": 0,
+    "why": "حقيقة علمية: V1 مع V1."
+   }
+  },
+  {
+   "t": "الفكرة",
+   "lines": [
+    "الصفرية لشي يصير كل مرة.",
+    "حقيقة علمية، أو عادة عندك."
+   ],
+   "ex": "If {Name} <b class=\"v\">is</b> tired, {he} <b class=\"v\">sleeps</b> early.",
+   "ar": "إذا {name} {تعبانة|تعبان}، {تنام|ينام} بدري. دايم كذا.",
+   "check": {
+    "q": "If I drink coffee at night, I ____ sleep.",
+    "opts": [
+     "won't to",
+     "didn't",
+     "can't",
+     "wouldn't"
+    ],
+    "ans": 2,
+    "why": "عادة تصير كل مرة: can't مضارع."
+   }
+  },
+  {
+   "t": "الشكل والكلمات الدليل",
+   "lines": [
+    "If أو When + V1 ، V1.",
+    "ودليلها: always، every time، Everybody knows."
+   ],
+   "chips": [
+    "always",
+    "every time",
+    "Everybody knows",
+    "When = If"
+   ],
+   "ex": "When I <b class=\"v\">have</b> snacks, I always <b class=\"v\">share</b> them.",
+   "ar": "لما يكون عندي سناكات، دايم أقسمها.",
+   "check": {
+    "q": "If he has extra time, he always ____ his mom.",
+    "opts": [
+     "will help",
+     "helps",
+     "helped",
+     "would help"
+    ],
+    "ans": 1,
+    "why": "always = عادة = V1. والفاعل مفرد: helps."
+   }
+  },
+  {
+   "t": "الفرق عن الأولى",
+   "lines": [
+    "الصفرية: كل مرة. الأولى: مرة وحدة ممكن تصير.",
+    "tomorrow أو this year = الأولى. always = الصفرية."
+   ],
+   "pairs": [
+    [
+     "If I have snacks, I always share",
+     "عادة: الصفرية"
+    ],
+    [
+     "If I have time tomorrow, I will call",
+     "مرة وحدة: الأولى"
+    ]
+   ],
+   "ex": "If I <b class=\"v\">have</b> time <b class=\"k\">tomorrow</b>, I <b class=\"v\">will call</b> you.",
+   "ar": "بكرة مرة وحدة، فهذي الأولى.",
+   "check": {
+    "q": "If it rains tomorrow, we ____ at home.",
+    "opts": [
+     "stay",
+     "will stay",
+     "stayed",
+     "had stayed"
+    ],
+    "ans": 1,
+    "why": "tomorrow مرة وحدة: will."
+   }
+  }
+ ],
+ "review": {
+  "rule": "شي يصير كل مرة: حقيقة أو عادة.",
+  "think": "كيف أفكر: شوفي الجهة الثانية ← حددي النوع ← اختاري.",
+  "formula": "If + <b class=\"v\">V1</b> , <b class=\"v\">V1</b>",
+  "see": [
+   [
+    "always / Everybody knows",
+    "V1",
+    "4/5"
+   ],
+   [
+    "if + V1، وما فيه will بالخيارات",
+    "V1",
+    "7/7"
+   ]
+  ],
+  "traps": [
+   [
+    "If I have snacks, I always will share",
+    "I always share"
+   ],
+   [
+    "If he has time, he watch",
+    "he watches"
+   ],
+   [
+    "If you heat ice, it would melt",
+    "it melts"
+   ]
+  ],
+  "mind": "الصفرية مثل المنبه: كل يوم نفس الشي."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "always أو Everybody knows ← V1",
+   "how": "شفتي always أو every أو Everybody knows؟ اختاري V1 بدون will.",
+   "test": "جربته على 5 أسئلة فيها هالكلمات. نجح في 4.",
+   "except": [
+    "إذا جهة if فيها V2 (had)، الجواب would + V1 (سؤال واحد)."
+   ]
+  },
+  {
+   "key": "T2",
+   "name": "if + V1 وما فيه will ← V1",
+   "how": "جهة if مضارع، والخيارات ما فيها will؟ اختاري V1.",
+   "test": "جربته على 7 أسئلة. نجح في 7.",
+   "except": []
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: حقيقة أو عادة",
+   "qs": [
+    {
+     "id": "cz207",
+     "stem": "If I have snacks, I always ………. them with my friends.",
+     "opts": [
+      "share",
+      "shared",
+      "had shared",
+      "am going to share"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       6,
+       70
+      ]
+     ],
+     "err": false,
+     "clue": "If I have … always",
+     "why": "always تقول عادة. والعادة V1: share.",
+     "mind": "always = عادة = V1 بدون will.",
+     "tr": "إذا معي سناكات، دايم أقسمها مع صحباتي.",
+     "simple": "if + V1 وبعدها always، فالجهة الثانية V1. مثال: If I have time, I always read.",
+     "wrong": {
+      "1": "shared ماضي، وhave مضارع.",
+      "2": "had shared ماضي تام.",
+      "3": "am going to خطة، مو عادة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cz382",
+     "stem": "If I have extra pens, I always ……………. them to other students.",
+     "opts": [
+      "lend",
+      "lended",
+      "had lent",
+      "am going to lend"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       11,
+       76
+      ]
+     ],
+     "err": false,
+     "clue": "If I have … always",
+     "why": "always = عادة. فالجواب lend.",
+     "mind": "always = V1.",
+     "tr": "إذا عندي أقلام زيادة، دايم أسلفها للطلاب.",
+     "simple": "عادة تتكرر، فالجهتين V1. مثال: If it rains, I always stay home.",
+     "wrong": {
+      "1": "lended غلط. الماضي lent.",
+      "2": "had lent ماضي تام.",
+      "3": "am going to خطة، مو عادة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cz483",
+     "stem": "If I take notes in class, I always …………. them with the other students.",
+     "opts": [
+      "share",
+      "shared",
+      "had shared",
+      "am going to share"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       14,
+       67
+      ]
+     ],
+     "err": false,
+     "clue": "If I take notes … always",
+     "why": "always = عادة. فالجواب share.",
+     "mind": "always تقفل الباب على will.",
+     "tr": "إذا كتبت ملاحظات في الكلاس، دايم أشاركها مع الطلاب.",
+     "simple": "if + V1 مع always = V1. مثال: If I cook, I always share.",
+     "wrong": {
+      "1": "shared ماضي.",
+      "2": "had shared ماضي تام.",
+      "3": "am going to خطة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cz1390",
+     "stem": "If you eat a lot of fast food, you .................... fat. Everybody knows that.",
+     "opts": [
+      "got",
+      "get",
+      "would get",
+      "going to get"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       37,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "Everybody knows that",
+     "why": "حقيقة يعرفها الكل. فالجواب get.",
+     "mind": "Everybody knows = حقيقة = V1.",
+     "tr": "إذا أكلت أكل سريع كثير، تسمن. الكل يعرف هذا.",
+     "simple": "الحقيقة العامة: V1 مع V1. مثال: If you heat ice, it melts.",
+     "wrong": {
+      "0": "got ماضي.",
+      "2": "would get للخيال.",
+      "3": "going to ناقصة are."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cz340",
+     "stem": "If Sarah has free time, she ……………. her favorite programs on Netflix.",
+     "opts": [
+      "going to watch",
+      "had watched",
+      "watched",
+      "watches"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       10,
+       74
+      ]
+     ],
+     "err": false,
+     "clue": "If Sarah has free time",
+     "why": "عادة عندها: إذا فضت، تتفرج. watches.",
+     "mind": "Sarah مفرد = watches بالـ s.",
+     "tr": "إذا سارة فاضية، تتفرج برامجها المفضلة في نتفلكس.",
+     "simple": "عادة، فالجهتين V1. والفاعل مفرد: watches. مثال: If he is hungry, he eats.",
+     "wrong": {
+      "0": "going to ناقصة is، وهي خطة.",
+      "1": "had watched ماضي تام.",
+      "2": "watched ماضي، وhas مضارع."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cz1279",
+     "stem": "If Mark has some spare clothes, he ……...…. them with poor people.",
+     "opts": [
+      "would share",
+      "shared",
+      "shares",
+      "had shared"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       34,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "If Mark has … shares",
+     "why": "عادة عند مارك: إذا عنده، يعطي. shares.",
+     "mind": "Mark مفرد = shares.",
+     "tr": "إذا عند مارك ملابس زيادة، يعطيها الفقراء.",
+     "simple": "عادة، فالجهتين V1. والفاعل مفرد. مثال: If she has money, she gives it.",
+     "wrong": {
+      "0": "would للخيال، وhas مضارع.",
+      "1": "shared ماضي.",
+      "3": "had shared ماضي تام."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cz1553",
+     "stem": "If Steve wakes up before 6 a.m., he …………… for a jog.",
+     "opts": [
+      "going to go",
+      "went",
+      "had gone",
+      "goes"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       41,
+       74
+      ]
+     ],
+     "err": false,
+     "clue": "If Steve wakes up before 6",
+     "why": "عادة عند ستيف. فالجهتين V1: goes.",
+     "mind": "wakes و goes = نفس الزمن.",
+     "tr": "إذا ستيف صحي قبل ست الصبح، يطلع يركض.",
+     "simple": "عادة، فالجهة الثانية V1. مثال: If he finishes early, he goes home.",
+     "wrong": {
+      "0": "going to ناقصة is.",
+      "1": "went ماضي.",
+      "2": "had gone ماضي تام."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cz131",
+     "stem": "When the students ...... hard, they pass their exams.",
+     "opts": [
+      "study",
+      "studied",
+      "will study",
+      "would study"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       4,
+       71
+      ]
+     ],
+     "err": false,
+     "clue": "When … they pass",
+     "why": "الجهة الثانية pass، يعني حقيقة. فالفراغ study.",
+     "mind": "V1 مع V1 = شي يصير كل مرة.",
+     "tr": "لما الطلاب يذاكرون زين، ينجحون في اختباراتهم.",
+     "simple": "الجهتين مضارع بسيط لأنها حقيقة. مثال: When I sleep late, I feel tired.",
+     "wrong": {
+      "1": "studied ماضي، والجملة عن كل مرة.",
+      "2": "will ما تجي بعد when.",
+      "3": "would للخيال، وهذي حقيقة."
+     },
+     "trick": "N"
+    }
+   ]
+  }
+ ]
+}

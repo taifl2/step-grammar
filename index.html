@@ -39,7 +39,7 @@ b.s{color:var(--s)}b.v{color:var(--v)}b.k{color:var(--k)}
 .mtl.in .bar{height:auto;overflow:visible;grid-column:auto;position:relative;background:var(--soft);border:2px solid var(--line);border-radius:10px;padding:4px 10px;direction:ltr;text-align:left}.mtl.in .pt{position:absolute;left:62%;top:-7px;width:14px;height:14px;border-radius:50%;background:var(--v)}.mtl.in .lab{margin-top:6px}
 .rev{padding:14px}.rev .one{font-size:18px;font-weight:700;margin:0 0 8px}.rev h3{font-size:15px;margin:10px 0 4px}.rev .mind{margin:10px 0 0;font-size:15px;padding:8px 12px}
 .fx{display:block;text-align:left;background:var(--bg);border-radius:10px;padding:6px 10px;font-size:16px}
-.see{width:100%;border-collapse:collapse;font-size:14px;line-height:1.4}.see td{border-bottom:1px solid var(--line);padding:5px 4px;vertical-align:middle}.see td[dir=ltr]{text-align:left}.see small{color:var(--mute);white-space:nowrap}
+.see{width:100%;border-collapse:collapse;font-size:14px;line-height:1.4}.see td{border-bottom:1px solid var(--line);padding:5px 4px;vertical-align:middle}.see td[dir=ltr]{text-align:left}.see small{color:var(--mute);white-space:nowrap}.think{font-weight:700;color:var(--main);margin:4px 0 8px}.see tr.wk td{border-bottom:0}.see tr.wkn small{white-space:normal;color:var(--warn,#ef6c00)}
 .tr3{list-style:none;margin:0;padding:0;display:grid;gap:6px}.tr3 li{background:var(--bg);border-radius:10px;padding:5px 10px;text-align:left;font-size:15px}.tr3 .en{display:block;text-align:left}.tr3 s{color:var(--bad)}.tr3 b{color:var(--ok)}.tr3 small{color:var(--mute)}
 .cover{margin-top:14px;background:var(--soft);border-radius:16px;padding:12px 14px;font-size:16px}.cover .bar{display:block;height:8px;border-radius:4px;background:var(--line);margin-top:8px;overflow:hidden}.cover .bar i{display:block;height:100%;background:var(--ok)}
 .irr{margin:10px 0}.irr summary{min-height:44px;display:flex;align-items:center;font-weight:600;cursor:pointer}.irr table{width:100%;border-collapse:collapse;font-size:15px}.irr th,.irr td{padding:4px 6px;border-bottom:1px solid var(--line);text-align:left}
@@ -259,15 +259,23 @@ footer{padding:20px 0 40px;color:var(--mute);font-size:14px}
 {
 
 const RULES = [
-  {slug:'past-simple', name:'الماضي البسيط', n:76, ready:true},
-  {slug:'present-simple', name:'المضارع البسيط', n:35, ready:true},
-  {slug:'present-perfect', name:'المضارع التام', n:25, ready:true},
-  {slug:'past-perfect', name:'الماضي التام', n:25, ready:true},
-  {slug:'past-continuous', name:'الماضي المستمر', n:25, ready:true},
-  {slug:'present-perfect-continuous', name:'المضارع التام المستمر', n:24, ready:true},
-  {slug:'future', name:'المستقبل', n:22, ready:true},
-  {slug:'present-continuous', name:'المضارع المستمر', n:23, ready:true}
+  {slug:'past-simple', name:'الماضي البسيط', n:76, ready:true, family:'الأزمنة'},
+  {slug:'present-simple', name:'المضارع البسيط', n:35, ready:true, family:'الأزمنة'},
+  {slug:'present-perfect', name:'المضارع التام', n:25, ready:true, family:'الأزمنة'},
+  {slug:'past-perfect', name:'الماضي التام', n:26, ready:true, family:'الأزمنة'},
+  {slug:'past-continuous', name:'الماضي المستمر', n:25, ready:true, family:'الأزمنة'},
+  {slug:'present-perfect-continuous', name:'المضارع التام المستمر', n:24, ready:true, family:'الأزمنة'},
+  {slug:'future', name:'المستقبل', n:22, ready:true, family:'الأزمنة'},
+  {slug:'present-continuous', name:'المضارع المستمر', n:23, ready:true, family:'الأزمنة'},
+  {slug:'cond-zero', name:'الشرطية الصفرية', n:8, ready:true, family:'الشرط'},
+  {slug:'cond-first', name:'الشرطية الأولى', n:62, ready:true, family:'الشرط'},
+  {slug:'cond-time', name:'جمل الوقت', n:20, ready:true, family:'الشرط'},
+  {slug:'cond-second', name:'الشرطية الثانية', n:45, ready:true, family:'الشرط'},
+  {slug:'cond-third', name:'الشرطية الثالثة', n:38, ready:true, family:'الشرط'},
+  {slug:'cond-wish', name:'wish و if only و as if', n:14, ready:true, family:'الشرط'}
 ];
+const FAMILIES = ['الأزمنة','الشرط'];
+const famOf = slug => (RULES.find(r=>r.slug===slug)||{}).family;
 const $ = id => document.getElementById(id);
 const app = $('app');
 const cache = {};
@@ -414,7 +422,7 @@ function confetti(){
 /* ---------- home ---------- */
 function covered(){ return RULES.filter(r=>r.ready && cache[r.slug]).reduce((n,r)=>n+cache[r.slug].stats.total,0); }
 function home(){
-  const rows = RULES.map(r => {
+  const row = r => {
     const d = cache[r.slug]; let txt = r.ready ? 'ابدئي' : 'قريبًا', bar = '';
     if (r.ready && d){
       const ids = d.groups.flatMap(g=>g.qs.map(q=>q.id)); const done = ids.filter(i=>S.answers[i]).length;
@@ -423,16 +431,18 @@ function home(){
       bar = `<span class="bar"><i style="width:${Math.round((ls + done)/(d.lesson.length + ids.length)*100)}%"></i></span>`;
     }
     return `<a class="rule ${r.ready?'':'off'}" href="${r.ready?'#'+r.slug:'#home'}"><span><b>${r.name}</b><br><small>${r.n} سؤال في الملف</small></span><span class="st">${txt}</span>${bar}</a>`;
-  }).join('');
+  };
+  const ctLast = (S.tests?.['cond-test']||[]).slice(-1)[0];
+  const fams = FAMILIES.map(f => `<h2 style="font-size:22px;margin-top:22px">${f}</h2><div class="rules">${RULES.filter(r=>r.family===f).map(row).join('')}${f==='الشرط'?`<a class="rule" href="#cond-test"><span><b>اختبار الشرط</b><br><small>15 سؤال مخلوط من الأنواع الست</small></span><span class="st">${ctLast?ctLast.ok+' / '+ctLast.n:'ابدئي'}</span></a>`:''}</div>`).join('');
   app.innerHTML = `<div class="home"><div class="top"><div class="wrap"><h1>${P().skip?'يلا نقفل القرامر':'يلا يا {name}، نقفل القرامر'}</h1>
       <div class="say" style="margin-top:12px">${buddy('cheer',88)}<div class="bubble" id="motive">${A(TODAY_MOTIVE)}</div></div>
       ${S.noExam?'':`<div class="cd"><b>${Math.max(daysLeft(),0)}</b><span>يوم على اختبارك. خطوة خطوة وبتوصلين.</span></div>`}
       <a class="exam" href="#me">${S.noExam?'حددي موعد اختبارك':'غيري الموعد أو الاسم'}</a></div></div>
-    <div class="wrap" style="padding-block:18px"><h2 style="font-size:22px">الأزمنة</h2>
+    <div class="wrap" style="padding-block:18px">
     <p class="lead" style="margin-top:6px">كل قاعدة 4 خطوات: افهمي، طبقي، راجعي، اختبري نفسك.</p>
     <div class="cover"><b>${covered().toLocaleString('en')}</b> من <b>1,700</b> سؤال في الملف صار لها شرح<span class="bar"><i style="width:${(covered()/1700*100).toFixed(1)}%"></i></span></div>
     <a class="mkcard" href="#mistakes"><b>دفتر الأخطاء</b><span>${dueList().length} مستحقة اليوم · ${Object.values(S.mistakes).filter(m=>!m.done).length} بالدفتر</span></a>
-    <div class="rules">${rows}</div>
+    ${fams}
     <details class="card sources" style="margin-top:22px"><summary><b>المصادر اللي اعتمدت عليها</b></summary>${SOURCES}</details></div></div>`;
 }
 const YT = id => 'https://www.youtube.com/watch?v=' + id;
@@ -608,10 +618,10 @@ function seeCell(s){
 function review(d){
   const r = d.review;
   $('stage').innerHTML = `<div class="card rev">
-    <p class="one">${A(r.rule)}</p>
+    <p class="one">${A(r.rule)}</p>${r.think?`<p class="think">${A(r.think)}</p>`:''}
     <span class="fx en" dir="ltr">${r.formula}</span>
     <h3>إذا شفتي ← اختاري</h3>
-    <table class="see"><tbody>${r.see.map(([s,c,n])=>`<tr><td>${seeCell(s)}</td><td><b>${A(c)}</b></td><td><small dir="ltr">${n}</small></td></tr>`).join('')}</tbody></table>
+    <table class="see"><tbody>${r.see.map(([s,c,n,w])=>`<tr${w?' class="wk"':''}><td>${seeCell(s)}</td><td><b>${A(c)}</b></td><td><small dir="ltr">${n}</small></td></tr>${w?`<tr class="wkn"><td colspan="3"><small>⚠ ${A(w)}</small></td></tr>`:''}`).join('')}</tbody></table>
     <h3>أهم 3 فخاخ</h3>
     <ul class="tr3">${r.traps.map(([w,c])=>`<li dir="ltr"><s>${esc(w)}</s> → <b>${esc(c)}</b></li>`).join('')}</ul>
     <div class="mind">${A(r.mind)}</div>
@@ -621,14 +631,14 @@ function review(d){
 /* ----- 4. self test: 10 mixed questions, no rule name ----- */
 function testPool(){
   const pool = [];
-  for (const r of RULES) if (r.ready && cache[r.slug]) for (const q of allQs(cache[r.slug])) pool.push([r.slug, q]);
+  for (const r of RULES) if (r.ready && cache[r.slug] && r.family===famOf(current)) for (const q of allQs(cache[r.slug])) pool.push([r.slug, q]);
   return pool;
 }
 function test(d){
   const st = $('stage'); const T = S.pos[current]?.t;
   if (!T){
     const hist = (S.tests?.[current]||[]).slice(-3).reverse();
-    st.innerHTML = `<div class="card"><h2>10 أسئلة مخلوطة</h2><p class="lead">بدون اسم القاعدة، مثل الاختبار. موزعة بالتساوي على كل القواعد الجاهزة.</p>
+    st.innerHTML = `<div class="card"><h2>10 أسئلة مخلوطة</h2><p class="lead">بدون اسم القاعدة، مثل الاختبار. موزعة بالتساوي على قواعد ${famOf(current)}.</p>
       ${hist.length?`<p>آخر محاولاتك: ${hist.map(h=>'<b dir="ltr">'+h.ok+'/'+h.n+'</b>').join(' · ')}</p>`:''}
       <div class="nav"><button class="btn" type="button" data-tstart="1">ابدئي</button></div></div>`;
     return;
@@ -689,7 +699,7 @@ app.addEventListener('click', e => {
     answer(g.qs[list[p.q||0]], +ds.qk); save(); rulePage(); return;
   }
   if (ds.tstart){
-    const ready = RULES.filter(r=>r.ready && cache[r.slug]).map(r=>r.slug);
+    const ready = RULES.filter(r=>r.ready && cache[r.slug] && r.family===famOf(current)).map(r=>r.slug);
     const sh = a => { for (let i = a.length-1; i > 0; i--){ const j = Math.floor(Math.random()*(i+1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
     const per = sh([...ready]).map((slug,k) => [slug, Math.floor(10/ready.length) + (k < 10 % ready.length ? 1 : 0)]);
     const ids = sh(per.flatMap(([slug,n]) => sh(allQs(cache[slug]).map(q=>q.id)).slice(0,n).map(id=>[slug,id])));
@@ -718,7 +728,7 @@ const userG = () => P().g === 'm' ? 'm' : 'f';  // how the site talks to the use
 const charG = () => P().g === 'f' ? 'f' : 'm';  // the character's gender (Nomi is a he)
 function names(){ const p = P(); return {en: (p.en||'').trim() || 'Nomi', ar: (p.ar||'').trim() || 'نومي'}; }
 /* user-facing Arabic in feminine form → masculine form */
-const MASC = {'أرسلتيها':'أرسلتها','أعيدي':'أعد','ابدئي':'ابدأ','احفظيه':'احفظه','واحفظيه':'واحفظه','اختاري':'اختر','اختبري':'اختبر','ارتاحي':'ارتاح','افتحي':'افتح','افهمي':'افهم','اقرئي':'اقرأ','انسخيه':'انسخه','الصقيه':'الصقه','تختارين':'تختار','تخيلي':'تخيل','تسوين':'تسوي','تشوفين':'تشوف','تقارنين':'تقارن','تكملين':'تكمل','توقفين':'توقف','حددي':'حدد','حدّثي':'حدّث','خلصتي':'خلصت','خلّي':'خلّ','دوري':'دور','ذاكرتيه':'ذاكرته','راجعي':'راجع','رجعي':'رجع','رجّعي':'رجّع','شفتي':'شفت','شوفي':'شوف','طبقي':'طبق','غيري':'غير','فهمتيها':'فهمتها','قارني':'قارن','كملي':'كمل','واضغطي':'واضغط','اضغطي':'اضغط','وبتوصلين':'وبتوصل','وتقدرين':'وتقدر','أنتِ':'أنت','تعبتي':'تعبت','جاهزة':'جاهز','لقيتيها':'لقيتها','غلطتي':'غلطت','قولي':'قل','جربي':'جرب','اختبري نفسك':'اختبر نفسك','تبين':'تبي','تحلين':'تحل','تحلينه':'تحله','تخلصينها':'تخلصها','تقدرين':'تقدر','تكتبين':'تكتب','موجودة':'موجود','متأكدة':'متأكد','بتوصلين':'بتوصل','تتدربين':'تتدرب','تذاكرين':'تذاكر','تفتحين':'تفتح','تقارني':'تقارن','نايمة':'نايم','حطي':'حط','رجعيه':'رجعه','بادية':'بادي','طالعة':'طالع','مبسوطة':'مبسوط','قريبة':'قريب','متأكدة':'متأكد','اكتبي':'اكتب','ادخلي':'ادخل'};
+const MASC = {'أرسلتيها':'أرسلتها','أعيدي':'أعد','ابدئي':'ابدأ','احفظيه':'احفظه','واحفظيه':'واحفظه','اختاري':'اختر','اختبري':'اختبر','ارتاحي':'ارتاح','افتحي':'افتح','افهمي':'افهم','اقرئي':'اقرأ','انسخيه':'انسخه','الصقيه':'الصقه','تختارين':'تختار','تخيلي':'تخيل','تسوين':'تسوي','تشوفين':'تشوف','تقارنين':'تقارن','تكملين':'تكمل','توقفين':'توقف','حددي':'حدد','حدّثي':'حدّث','خلصتي':'خلصت','خلّي':'خلّ','دوري':'دور','ذاكرتيه':'ذاكرته','راجعي':'راجع','رجعي':'رجع','رجّعي':'رجّع','شفتي':'شفت','شوفي':'شوف','طبقي':'طبق','غيري':'غير','فهمتيها':'فهمتها','قارني':'قارن','كملي':'كمل','واضغطي':'واضغط','اضغطي':'اضغط','وبتوصلين':'وبتوصل','وتقدرين':'وتقدر','أنتِ':'أنت','تعبتي':'تعبت','جاهزة':'جاهز','لقيتيها':'لقيتها','غلطتي':'غلطت','قولي':'قل','جربي':'جرب','اختبري نفسك':'اختبر نفسك','تبين':'تبي','تحلين':'تحل','تحلينه':'تحله','تخلصينها':'تخلصها','تقدرين':'تقدر','تكتبين':'تكتب','موجودة':'موجود','متأكدة':'متأكد','بتوصلين':'بتوصل','تتدربين':'تتدرب','تذاكرين':'تذاكر','تفتحين':'تفتح','تقارني':'تقارن','نايمة':'نايم','حطي':'حط','رجعيه':'رجعه','بادية':'بادي','طالعة':'طالع','مبسوطة':'مبسوط','قريبة':'قريب','متأكدة':'متأكد','اكتبي':'اكتب','ادخلي':'ادخل','روحي':'روح','ركبي':'ركب','كمّلي':'كمّل','اقري':'اقرا','انتبهي':'انتبه','اسألي':'اسأل','عامليها':'عاملها'};
 const TPL = /\{(Name|name|He|he|His|his|him|Him|nameAr)\}|\{([^{}|]+)\|([^{}|]+)\}/g;
 function T(s){
   if (!s.includes('{')) return s;
@@ -845,6 +855,57 @@ function mkShow(it, q){ // keep the answered card visible even though it left th
   const a = S.mistakes[it.id].lastAns;
   $('mkCard').innerHTML = qCard(q, a, {attr:'data-mk', open:openPanel, noGuess:true}) + `<div class="note">${a.ok ? (S.mistakes[it.id].done ? 'ثبتت! طلعت من الدفتر.' : 'بترجع لك بعد ' + GAPS[S.mistakes[it.id].stage] + ' أيام.') : 'بترجع لك بكرة.'}</div><div class="nav"><a class="btn ghost" href="#home">رجوع</a><button class="btn" type="button" data-mnext="1">التالي</button></div>`;
 }
+
+/* ---------- conditionals test: 15 mixed, no type name, then weakest type ---------- */
+const CT_TYPES = () => RULES.filter(r=>r.family==='الشرط' && r.ready && cache[r.slug]);
+function condTest(){
+  const T = S.pos['cond-test']?.t;
+  let body;
+  if (!T){
+    const hist = (S.tests?.['cond-test']||[]).slice(-3).reverse();
+    body = `<div class="card"><h2>15 سؤال مخلوط</h2><p class="lead">من الأنواع الست، بدون اسم النوع. شوفي الجهة الثانية، وحددي النوع بنفسك.</p>
+      ${hist.length?`<p>آخر محاولاتك: ${hist.map(h=>'<b dir="ltr">'+h.ok+'/'+h.n+'</b>').join(' · ')}</p>`:''}
+      <div class="nav"><button class="btn" type="button" data-cstart="1">ابدئي</button></div></div>`;
+  } else if (T.i >= T.ids.length){
+    const ok = T.ans.filter(x=>x.ok).length;
+    const per = CT_TYPES().map(r => { const k = T.ids.map((x,j)=>[x,j]).filter(([x])=>x[0]===r.slug); return {r, n:k.length, bad:k.filter(([,j])=>!T.ans[j]?.ok).length}; }).filter(x=>x.n);
+    const worst = per.slice().sort((a,b)=>b.bad-a.bad || b.bad/b.n - a.bad/a.n)[0];
+    body = `<div class="card win"><div style="display:grid;justify-items:center">${buddy(ok>=11?'cheer':'happy',100)}</div><h2>نتيجتك</h2><div class="score">${ok} / ${T.ids.length}</div>
+      ${worst && worst.bad ? `<p class="lead">أكثر نوع غلطتي فيه: <b>${worst.r.name}</b> (${worst.bad} من ${worst.n}).</p><div class="nav"><a class="btn" href="#${worst.r.slug}">روحي لصفحته</a></div>` : `<p class="lead">ولا غلطة! الشرط صار لك.</p>`}
+      <table class="see" style="margin-top:12px"><tbody>${per.map(x=>`<tr><td>${x.r.name}</td><td><small dir="ltr">${x.n-x.bad}/${x.n}</small></td></tr>`).join('')}</tbody></table>
+      <div class="nav"><button class="btn ghost" type="button" data-cstart="1">اختبار جديد</button></div></div>`;
+  } else {
+    const [slug, id] = T.ids[T.i], q = allQs(cache[slug]).find(x=>x.id===id), a = T.ans[T.i];
+    body = `<div class="count">سؤال ${T.i+1} من ${T.ids.length}</div>
+      <div class="card">${qCard(q, a, {attr:'data-ck', open:openPanel, hideMeta:!a, noGuess:true})}
+        <div class="nav"><button class="btn" type="button" data-cnext="1" ${a?'':'disabled style="opacity:.45"'}>${T.i+1===T.ids.length?'النتيجة':'التالي'}</button></div></div>`;
+  }
+  app.innerHTML = `<div class="hero"><div class="wrap"><h1>اختبار الشرط</h1><span class="en" dir="ltr">Conditionals Test</span></div></div><div class="wrap stage" id="stage">${body}</div>`;
+}
+app.addEventListener('click', e => {
+  if (current !== 'cond-test') return;
+  const t = e.target.closest('button'); if (!t || t.disabled) return;
+  const ds = t.dataset;
+  if (ds.open){ openPanel = openPanel===ds.open ? '' : ds.open; condTest(); return; }
+  openPanel = '';
+  if (ds.cstart){
+    const sh = a => { for (let i = a.length-1; i > 0; i--){ const j = Math.floor(Math.random()*(i+1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+    const types = sh(CT_TYPES().map(r=>r.slug)), N = 15;
+    const ids = sh(types.flatMap((slug,k) => sh(allQs(cache[slug]).map(q=>q.id)).slice(0, Math.floor(N/types.length) + (k < N % types.length ? 1 : 0)).map(id=>[slug,id])));
+    setPos({t:{ids, i:0, ans:[]}}); condTest(); scrollTo(0,0); return;
+  }
+  if (ds.ck != null){
+    const T = S.pos['cond-test'].t, [slug, id] = T.ids[T.i], q = allQs(cache[slug]).find(x=>x.id===id);
+    const k = +ds.ck, ok = k===q.ans; T.ans[T.i] = {c:k, ok};
+    if (ok) S.xp += 10; else addMistake(q.id, slug);
+    setPos({t:T}); condTest(); return;
+  }
+  if (ds.cnext){
+    const T = S.pos['cond-test'].t; T.i += 1;
+    if (T.i >= T.ids.length){ S.tests = S.tests || {}; (S.tests['cond-test'] = S.tests['cond-test'] || []).push({ok:T.ans.filter(x=>x.ok).length, n:T.ids.length, t:Date.now()}); }
+    setPos({t:T}); condTest(); scrollTo(0,0); return;
+  }
+});
 /* ---------- routing ---------- */
 async function load(slug){
   if (cache[slug]) return cache[slug];
@@ -860,6 +921,7 @@ async function render(){
     await Promise.all(RULES.filter(r=>r.ready).map(r=>load(r.slug)));
     if (rule){ current = h; rulePage(); }
     else if (h === 'mistakes'){ current = null; mistakesPage(); }
+    else if (h === 'cond-test'){ current = 'cond-test'; condTest(); }
     else { current = null; home(); }
   }catch(e){ app.innerHTML = '<div class="wrap" style="padding:30px 0">ما قدرت أفتح الصفحة. حدّثي الصفحة.</div>'; }
 }

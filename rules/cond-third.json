@@ -1,0 +1,1288 @@
+{
+ "slug": "cond-third",
+ "title": "الشرطية الثالثة",
+ "en": "Third Conditional",
+ "family": "الشرط",
+ "stats": {
+  "total": 38,
+  "unique": 34,
+  "models": 32
+ },
+ "lesson": [
+  {
+   "t": "كيف أفكر",
+   "lines": [
+    "شوفي الجهة الثانية ← حددي النوع ← اختاري.",
+    "العمود الأول جهة if، والثاني الجهة الثانية.",
+    "الجهة اللي فيها if ما يجيها will."
+   ],
+   "pairs": [
+    [
+     "V1 , V1",
+     "حقيقة أو عادة: الصفرية"
+    ],
+    [
+     "V1 , will",
+     "ممكن يصير: الأولى"
+    ],
+    [
+     "V2 , would",
+     "خيال الحين: الثانية"
+    ],
+    [
+     "had V3 , would have",
+     "ندم على الماضي: الثالثة"
+    ]
+   ],
+   "ex": "If I <b class=\"v\">had studied</b>, I <b class=\"v\">would have passed</b>.",
+   "ar": "لو ذاكرت، كان نجحت. بس ما ذاكرت.",
+   "check": {
+    "q": "If she had left early, she ____ the bus.",
+    "opts": [
+     "will catch",
+     "would catch",
+     "would have caught",
+     "had caught"
+    ],
+    "ans": 2,
+    "why": "had left ← would have caught."
+   }
+  },
+  {
+   "t": "الفكرة",
+   "lines": [
+    "الثالثة ندم على شي صار وخلص.",
+    "الواقع عكس الجملة."
+   ],
+   "ex": "If {Name} <b class=\"v\">had woken up</b> early, {he} <b class=\"v\">wouldn't have missed</b> the bus.",
+   "ar": "لو {name} {صحت|صحى} بدري، ما {فاتها|فاته} الباص. بس {فاتها|فاته}.",
+   "check": {
+    "q": "If I ____ the answer, I would have told you.",
+    "opts": [
+     "knew",
+     "had known",
+     "know",
+     "would know"
+    ],
+    "ans": 1,
+    "why": "would have ← had + V3."
+   }
+  },
+  {
+   "t": "had had و I'd",
+   "lines": [
+    "had had صح: had مساعد، وhad الفعل.",
+    "I'd + V3 = I had. وI'd + V1 = I would."
+   ],
+   "ex": "If I <b class=\"v\">had had</b> time, I<b class=\"v\">'d have visited</b> you.",
+   "ar": "لو كان عندي وقت، كان زرتك.",
+   "check": {
+    "q": "If they ____ more money, they would have bought a house.",
+    "opts": [
+     "have had",
+     "had had",
+     "had have",
+     "has had"
+    ],
+    "ans": 1,
+    "why": "had had = had + V3 من have."
+   }
+  },
+  {
+   "t": "المقلوب و could و might",
+   "lines": [
+    "Had we not = If we hadn't. بدون if.",
+    "could have و might have مثل would have."
+   ],
+   "chips": [
+    "Had I known",
+    "could have",
+    "might have",
+    "yesterday / ago"
+   ],
+   "ex": "<b class=\"v\">Had</b> I <b class=\"v\">known</b>, I <b class=\"v\">would have come</b>.",
+   "ar": "لو دريت، كان جيت.",
+   "check": {
+    "q": "____ the train, we would have been late.",
+    "opts": [
+     "Had we not taken",
+     "Have we not taken",
+     "We had not taken",
+     "Hadn't we take"
+    ],
+    "ans": 0,
+    "why": "Had + فاعل + not + V3 = If we hadn't."
+   }
+  },
+  {
+   "t": "الشرط المختلط",
+   "lines": [
+    "السبب ماضي، والنتيجة الحين.",
+    "ودليله now: had + V3 ثم would + V1."
+   ],
+   "pairs": [
+    [
+     "had V3 , would have",
+     "ماضي وماضي: الثالثة"
+    ],
+    [
+     "had V3 , would + now",
+     "ماضي والحين: مختلط"
+    ]
+   ],
+   "ex": "If I <b class=\"v\">had saved</b> money, I <b class=\"v\">would be</b> rich <b class=\"k\">now</b>.",
+   "ar": "لو وفرت فلوس قبل، كان أنا غني الحين.",
+   "check": {
+    "q": "If I hadn't eaten so much, I ____ sick now.",
+    "opts": [
+     "wouldn't have felt",
+     "wouldn't feel",
+     "didn't feel",
+     "hadn't felt"
+    ],
+    "ans": 1,
+    "why": "now = النتيجة الحين: wouldn't feel."
+   }
+  }
+ ],
+ "review": {
+  "rule": "ندم على شي صار وخلص.",
+  "think": "كيف أفكر: شوفي الجهة الثانية ← حددي النوع ← اختاري.",
+  "formula": "If + <b class=\"v\">had + V3</b> , <b class=\"v\">would have + V3</b>",
+  "see": [
+   [
+    "would have + V3 ، الفراغ بعد if",
+    "had + V3",
+    "19/19"
+   ],
+   [
+    "if + had + V3 ، الفراغ بالثانية",
+    "would have + V3",
+    "9/10",
+    "إذا فيه now، النتيجة would + V1 (مختلط)."
+   ],
+   [
+    "___ we not moved (بأول الجملة)",
+    "Had we not",
+    "1/1"
+   ]
+  ],
+  "traps": [
+   [
+    "If I had have time",
+    "If I had had time"
+   ],
+   [
+    "I would had said",
+    "I would have said"
+   ],
+   [
+    "I wouldn't have had a car now",
+    "I wouldn't have a car now"
+   ]
+  ],
+  "mind": "had + V3 ندمة، وwould have صورتها اللي ما صارت."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "would have بالثانية ← had + V3 بعد if",
+   "how": "الجهة الثانية would have أو could have؟ الفراغ بعد if ياخذ had + V3.",
+   "test": "جربته على 19 سؤال. نجح في 19.",
+   "except": []
+  },
+  {
+   "key": "T2",
+   "name": "if + had + V3 ← would have + V3",
+   "how": "جهة if فيها had + V3؟ الجهة الثانية would have + V3.",
+   "test": "جربته على 10 أسئلة. نجح في 9.",
+   "except": [
+    "فيه now ← would + V1 (سؤال واحد، شرط مختلط)."
+   ]
+  },
+  {
+   "key": "T3",
+   "name": "ago أو yesterday أو حدث صار قبل ← had + V3",
+   "how": "جهة if عن شي صار قبل والنتيجة now؟ had + V3 ثم would + V1.",
+   "test": "جربته على سؤالين. نجح في 1 حسب الملف.",
+   "except": [
+    "سؤال إجابة الملف فيه paid، وأنا أشوف had paid أقوى (مشكوك فيه)."
+   ]
+  },
+  {
+   "key": "T4",
+   "name": "Had + فاعل + not = If … hadn't",
+   "how": "الجملة تبدأ بفراغ وبعده would have؟ دوري Had + فاعل.",
+   "test": "جربته على سؤال واحد. نجح.",
+   "except": []
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: had + V3 بعد if",
+   "qs": [
+    {
+     "id": "ch352",
+     "stem": "If Tim ………………. better at work, he would have received a promotion.",
+     "opts": [
+      "had performed",
+      "performed",
+      "has performed",
+      "would perform"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       10,
+       86
+      ]
+     ],
+     "err": false,
+     "clue": "he would have received",
+     "why": "would have بالثانية. فبعد if: had performed.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "لو تيم اشتغل أحسن، كان أخذ ترقية.",
+     "simple": "would have ← if + had + V3. مثال: If I had tried, I would have won.",
+     "wrong": {
+      "1": "performed للثانية، والجهة الثانية would have.",
+      "2": "has performed مضارع تام.",
+      "3": "would ما تجي بعد if."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ch356",
+     "stem": "I wouldn't have bought a Chinese car if I ……………. they were unreliable.",
+     "opts": [
+      "know",
+      "knew",
+      "have known",
+      "had known"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       10,
+       90
+      ]
+     ],
+     "err": false,
+     "clue": "I wouldn't have bought",
+     "why": "would have بالجهة الأولى. فبعد if: had known.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "ما كان اشتريت سيارة صينية لو كنت أدري إنها مو موثوقة.",
+     "simple": "if بالآخر، نفس القاعدة. مثال: I wouldn't have gone if I had known.",
+     "wrong": {
+      "0": "know مضارع.",
+      "1": "knew للثانية.",
+      "2": "have known مضارع تام."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ch386",
+     "stem": "If Jenny ………………. that her friend Kate was in the same course, she would have asked to borrow her books.",
+     "opts": [
+      "know",
+      "knew",
+      "has known",
+      "had known"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       11,
+       80
+      ]
+     ],
+     "err": false,
+     "clue": "she would have asked",
+     "why": "would have بالثانية. فبعد if: had known.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "لو جيني دارية إن صاحبتها كيت معها في الكورس، كان طلبت تستلف كتبها.",
+     "simple": "would have ← had + V3. مثال: If I had known, I would have called.",
+     "wrong": {
+      "0": "know مضارع.",
+      "1": "knew للثانية.",
+      "2": "has known مضارع تام."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ch461",
+     "stem": "If you …………….. your essay on time, you wouldn’t have lost any points.",
+     "opts": [
+      "submitted",
+      "had submitted",
+      "have submitted",
+      "would submit"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       13,
+       75
+      ]
+     ],
+     "err": false,
+     "clue": "you wouldn't have lost",
+     "why": "would have بالثانية. فبعد if: had submitted.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "لو سلمت مقالك بوقته، ما كان نقصت عليك درجات.",
+     "simple": "would have ← had + V3. مثال: If you had come, you wouldn't have missed it.",
+     "wrong": {
+      "0": "submitted للثانية.",
+      "2": "have submitted مضارع تام.",
+      "3": "would ما تجي بعد if."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ch496",
+     "stem": "If Will …………… his term paper on time, he wouldn't have failed the class.",
+     "opts": [
+      "had submitted",
+      "submitted",
+      "has submitted",
+      "would submit"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       14,
+       80
+      ]
+     ],
+     "err": false,
+     "clue": "he wouldn't have failed",
+     "why": "would have بالثانية. فبعد if: had submitted.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "لو ويل سلم بحثه بوقته، ما كان رسب بالمادة.",
+     "simple": "would have ← had + V3. مثال: If he had studied, he wouldn't have failed.",
+     "wrong": {
+      "1": "submitted للثانية.",
+      "2": "has submitted مضارع تام.",
+      "3": "would ما تجي بعد if."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ch500",
+     "stem": "If George …………. how difficult the exam was going to be, he would have prepared better.",
+     "opts": [
+      "know",
+      "knew",
+      "has known",
+      "had known"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       14,
+       84
+      ]
+     ],
+     "err": false,
+     "clue": "he would have prepared",
+     "why": "would have بالثانية. فبعد if: had known.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "لو جورج كان داري قد إيش الاختبار صعب، كان استعد أحسن.",
+     "simple": "would have ← had + V3. مثال: If she had known, she would have come.",
+     "wrong": {
+      "0": "know مضارع.",
+      "1": "knew للثانية.",
+      "2": "has known مضارع تام."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ch595",
+     "stem": "If he…………harder, he would have passed his examinations.",
+     "opts": [
+      "works",
+      "will work",
+      "worked",
+      "had worked"
+     ],
+     "ans": 3,
+     "count": 2,
+     "refs": [
+      [
+       16,
+       98
+      ],
+      [
+       43,
+       100
+      ]
+     ],
+     "err": false,
+     "clue": "he would have passed",
+     "why": "would have بالثانية. فبعد if: had worked.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "لو اجتهد أكثر، كان نجح في اختباراته.",
+     "simple": "would have ← had + V3. مثال: If I had run, I would have caught it.",
+     "wrong": {
+      "0": "works مضارع.",
+      "1": "will ما تجي بعد if.",
+      "2": "worked للثانية."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ch627",
+     "stem": "If I.…….......how a good teacher Mr. Taylor was, I would have enrolled in his class years ago.",
+     "opts": [
+      "know",
+      "knew",
+      "had known",
+      "have known"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       17,
+       90
+      ]
+     ],
+     "err": false,
+     "clue": "I would have enrolled … years ago",
+     "why": "would have وyears ago. فبعد if: had known.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "لو كنت أدري قد إيش مستر تايلور معلم زين، كان سجلت عنده من سنين.",
+     "simple": "would have ← had + V3. مثال: If I had known, I would have joined.",
+     "wrong": {
+      "0": "know مضارع.",
+      "1": "knew للثانية.",
+      "3": "have known مضارع تام."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ch790",
+     "stem": "If Sara .............. earlier, she would not have missed the first lecture.",
+     "opts": [
+      "had arrived",
+      "arrived",
+      "has arrived",
+      "would arrive"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       21,
+       94
+      ]
+     ],
+     "err": false,
+     "clue": "she would not have missed",
+     "why": "would have بالثانية. فبعد if: had arrived.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "لو سارة وصلت بدري، ما كان فاتتها أول محاضرة.",
+     "simple": "would have ← had + V3. مثال: If he had left early, he wouldn't have been late.",
+     "wrong": {
+      "1": "arrived للثانية.",
+      "2": "has arrived مضارع تام.",
+      "3": "would ما تجي بعد if."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ch865",
+     "stem": "If Mrs. Nora …… more, her lecture would have been much better.",
+     "opts": [
+      "had prepared",
+      "has prepared",
+      "prepared",
+      "prepare"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       23,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "her lecture would have been",
+     "why": "would have بالثانية. فبعد if: had prepared.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "لو مسز نورة حضرت أكثر، كانت محاضرتها أحسن بكثير.",
+     "simple": "would have ← had + V3. مثال: If I had practiced, it would have been better.",
+     "wrong": {
+      "1": "has prepared مضارع تام.",
+      "2": "prepared للثانية.",
+      "3": "prepare مضارع."
+     },
+     "trick": "T1"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: had had و yesterday",
+   "qs": [
+    {
+     "id": "ch67",
+     "stem": "If I ……… enough time, I would have visited Oxford.",
+     "opts": [
+      "had had",
+      "have had",
+      "had have",
+      "have got"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       2,
+       87
+      ]
+     ],
+     "err": false,
+     "clue": "I would have visited",
+     "why": "would have بالثانية. فبعد if: had had.",
+     "mind": "had had مو غلطة. هذا had + V3 لفعل have.",
+     "tr": "لو كان عندي وقت كافي، كان زرت أكسفورد.",
+     "simple": "had had صح: had الأولى مساعد، والثانية الفعل. مثال: If I had had money, I would have bought it.",
+     "wrong": {
+      "1": "have had مضارع تام.",
+      "2": "had have غلط.",
+      "3": "have got مضارع."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ch433",
+     "stem": "If we ………… more doctors, we could have treated all of the patients.",
+     "opts": [
+      "had had",
+      "have had",
+      "had have",
+      "have got"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       12,
+       87
+      ]
+     ],
+     "err": false,
+     "clue": "we could have treated",
+     "why": "could have بالثانية. فبعد if: had had.",
+     "mind": "had had مو غلطة. هذا had + V3 لفعل have.",
+     "tr": "لو كان عندنا دكاترة أكثر، كان عالجنا كل المرضى.",
+     "simple": "could have = would have + قدرة. مثال: If we had had time, we could have won.",
+     "wrong": {
+      "1": "have had مضارع تام.",
+      "2": "had have غلط.",
+      "3": "have got مضارع."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ch664",
+     "stem": "If we …………………… better teachers, we would have learned more.",
+     "opts": [
+      "have got",
+      "have had",
+      "had have",
+      "had had"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       18,
+       87
+      ]
+     ],
+     "err": false,
+     "clue": "we would have learned",
+     "why": "would have بالثانية. فبعد if: had had.",
+     "mind": "had had مو غلطة. هذا had + V3 لفعل have.",
+     "tr": "لو كان عندنا معلمين أحسن، كان تعلمنا أكثر.",
+     "simple": "had + had = ماضي تام من have. مثال: If she had had help, she would have finished.",
+     "wrong": {
+      "0": "have got مضارع.",
+      "1": "have had مضارع تام.",
+      "2": "had have غلط."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ch915",
+     "stem": "If they ……… enough money, they would have built modern villas.",
+     "opts": [
+      "have got",
+      "had had",
+      "have had",
+      "had have"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       24,
+       99
+      ]
+     ],
+     "err": false,
+     "clue": "they would have built",
+     "why": "would have بالثانية. فبعد if: had had.",
+     "mind": "had had مو غلطة. هذا had + V3 لفعل have.",
+     "tr": "لو كان عندهم فلوس كفاية، كان بنوا فلل حديثة.",
+     "simple": "had had = had + V3. مثال: If I had had a map, I would have found it.",
+     "wrong": {
+      "0": "have got مضارع.",
+      "2": "have had مضارع تام.",
+      "3": "had have غلط."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ch978",
+     "stem": "If Mrs. Taylor and Mrs. Wilson........... fewer students, they would have been a lot less busy.",
+     "opts": [
+      "had had",
+      "have had",
+      "had have",
+      "have got"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       26,
+       82
+      ]
+     ],
+     "err": false,
+     "clue": "they would have been",
+     "why": "would have بالثانية. فبعد if: had had.",
+     "mind": "had had مو غلطة. هذا had + V3 لفعل have.",
+     "tr": "لو كان عندهم طلاب أقل، كان انشغلوا أقل بكثير.",
+     "simple": "had had = had + V3. مثال: If he had had time, he would have come.",
+     "wrong": {
+      "1": "have had مضارع تام.",
+      "2": "had have غلط.",
+      "3": "have got مضارع."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ch1002",
+     "stem": "The teacher might have accepted my late essay if I …… him yesterday.",
+     "opts": [
+      "asked",
+      "would ask",
+      "had asked",
+      "has asked"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       27,
+       66
+      ]
+     ],
+     "err": false,
+     "clue": "might have accepted … yesterday",
+     "why": "might have بالأولى وyesterday. فبعد if: had asked.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "كان ممكن المعلم يقبل مقالي المتأخر لو طلبته أمس.",
+     "simple": "might have مثل would have، بس مع احتمال. مثال: He might have come if I had asked.",
+     "wrong": {
+      "0": "asked للثانية، وyesterday ماضي.",
+      "1": "would ما تجي بعد if.",
+      "3": "has asked ما يركب مع yesterday."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ch1565",
+     "stem": "If Ali ……………. early enough, we would have seen the amazing sunrise this morning.",
+     "opts": [
+      "had woken up",
+      "woke up",
+      "has woken up",
+      "would wake up"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       41,
+       86
+      ]
+     ],
+     "err": false,
+     "clue": "we would have seen … this morning",
+     "why": "would have وthis morning خلص. فبعد if: had woken up.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "لو علي صحي بدري، كان شفنا الشروق الحلو الصبح.",
+     "simple": "this morning خلص، فهذا ندم. مثال: If I had woken up, I would have seen it.",
+     "wrong": {
+      "1": "woke up للثانية.",
+      "2": "has woken up مضارع تام.",
+      "3": "would ما تجي بعد if."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ch1569",
+     "stem": "I would have received a bonus if I ……………. my sales target.",
+     "opts": [
+      "reach",
+      "reached",
+      "have reached",
+      "had reached"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       41,
+       90
+      ]
+     ],
+     "err": false,
+     "clue": "I would have received",
+     "why": "would have بالأولى. فبعد if: had reached.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "كان أخذت مكافأة لو وصلت هدف المبيعات.",
+     "simple": "would have ← had + V3. مثال: I would have won if I had tried.",
+     "wrong": {
+      "0": "reach مضارع.",
+      "1": "reached للثانية.",
+      "2": "have reached مضارع تام."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ch1676",
+     "stem": "If the storm……………., they would have been able to travel.",
+     "opts": [
+      "ended",
+      "will end",
+      "had ended",
+      "ends"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       44,
+       17
+      ]
+     ],
+     "err": false,
+     "clue": "they would have been able",
+     "why": "would have بالثانية. فبعد if: had ended.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "لو العاصفة خلصت، كان قدروا يسافرون.",
+     "simple": "would have ← had + V3. مثال: If it had stopped, we would have gone.",
+     "wrong": {
+      "0": "ended للثانية.",
+      "1": "will ما تجي بعد if.",
+      "3": "ends مضارع."
+     },
+     "trick": "T1"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "دفعة 3: would have بالجهة الثانية",
+   "qs": [
+    {
+     "id": "ch139",
+     "stem": "If Mrs. Smith had had more time, she ...... have planned her lessons better.",
+     "opts": [
+      "would",
+      "must",
+      "can",
+      "will"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       4,
+       79
+      ]
+     ],
+     "err": false,
+     "clue": "If … had had more time",
+     "why": "had had = had + V3. فالثانية would have planned.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "لو مسز سميث كان عندها وقت أكثر، كان خططت دروسها أحسن.",
+     "simple": "had + V3 ← would have. مثال: If he had had time, he would have come.",
+     "wrong": {
+      "1": "must have = أكيد، مو نتيجة شرط.",
+      "2": "can have ما تجي هنا.",
+      "3": "will ما تركب مع had had."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ch539",
+     "stem": "If I had been a serious student, I ............................ from university.",
+     "opts": [
+      "graduated",
+      "had graduated",
+      "would graduate",
+      "would have graduated"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       15,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "If I had been",
+     "why": "had been = had + V3. فالثانية would have graduated.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "لو كنت طالب جاد، كان تخرجت من الجامعة.",
+     "simple": "had + V3 ← would have + V3. مثال: If I had studied, I would have passed.",
+     "wrong": {
+      "0": "graduated ماضي بسيط.",
+      "1": "had graduated بالجهة الثانية غلط.",
+      "2": "would graduate للثانية."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ch601",
+     "stem": "If I had known how difficult the exam was, I …… much better.",
+     "opts": [
+      "prepared",
+      "had prepared",
+      "would prepare",
+      "would have prepared"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       17,
+       64
+      ]
+     ],
+     "err": false,
+     "clue": "If I had known",
+     "why": "had known. فالثانية would have prepared.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "لو كنت أدري قد إيش الاختبار صعب، كان استعديت أحسن بكثير.",
+     "simple": "had + V3 ← would have + V3. مثال: If I had known, I would have come.",
+     "wrong": {
+      "0": "prepared ماضي بسيط.",
+      "1": "had prepared بالجهة الثانية غلط.",
+      "2": "would prepare للثانية."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ch712",
+     "stem": "If you had turned up the volume, I ……. The TV much better.",
+     "opts": [
+      "heard",
+      "could hear",
+      "am hearing",
+      "would have heard"
+     ],
+     "ans": 3,
+     "count": 2,
+     "refs": [
+      [
+       19,
+       96
+      ],
+      [
+       22,
+       93
+      ]
+     ],
+     "err": false,
+     "clue": "If you had turned up",
+     "why": "had turned. فالثانية would have heard.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "لو علّيت الصوت، كان سمعت التلفزيون أحسن.",
+     "simple": "had + V3 ← would have + V3. مثال: If you had called, I would have answered.",
+     "wrong": {
+      "0": "heard ماضي بسيط.",
+      "1": "could hear للثانية.",
+      "2": "am hearing مضارع."
+     },
+     "trick": "T2",
+     "note": "في نموذج 22 الخيارات مرتبة أو مكتوبة بشكل ثاني، والجواب نفسه."
+    },
+    {
+     "id": "ch951",
+     "stem": "If Chris had wanted to go on the trip, he would ................to you.",
+     "opts": [
+      "have responded",
+      "be responding",
+      "responding",
+      "responded"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       25,
+       95
+      ]
+     ],
+     "err": false,
+     "clue": "If Chris had wanted … he would",
+     "why": "would موجودة. يكمل have responded.",
+     "mind": "would + فراغ؟ كمّلي have + V3.",
+     "tr": "لو كريس كان يبي يروح الرحلة، كان رد عليك.",
+     "simple": "would + have + V3. مثال: She would have called if she had known.",
+     "wrong": {
+      "1": "be responding للثانية.",
+      "2": "responding ناقصة.",
+      "3": "responded بعد would غلط."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ch1062",
+     "stem": "If Cathy had not spent all her money, she ….......…. to borrow 20 dollars from me.",
+     "opts": [
+      "hadn’t had",
+      "won’t have had",
+      "wouldn’t have had",
+      "hasn’t had"
+     ],
+     "ans": 2,
+     "count": 3,
+     "refs": [
+      [
+       28,
+       86
+      ],
+      [
+       36,
+       null
+      ],
+      [
+       38,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "If Cathy had not spent",
+     "why": "had not spent. فالثانية wouldn't have had.",
+     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "tr": "لو كاثي ما صرفت كل فلوسها، ما كان احتاجت تستلف مني 20 دولار.",
+     "simple": "had + V3 ← wouldn't have + V3. مثال: If I hadn't lost it, I wouldn't have cried.",
+     "wrong": {
+      "0": "hadn't had بالجهة الثانية غلط.",
+      "1": "won't ما تركب مع had not.",
+      "3": "hasn't had مضارع تام."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ch1243",
+     "stem": "If I had known you were going to be here, I wouldn’t ……..................….",
+     "opts": [
+      "have come",
+      "had come",
+      "come",
+      "came"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       33,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "I wouldn't … If I had known",
+     "why": "wouldn't موجودة. يكمل have come.",
+     "mind": "would + فراغ؟ كمّلي have + V3.",
+     "tr": "لو كنت أدري إنك بتكون هنا، ما كان جيت.",
+     "simple": "would + have + V3. مثال: I wouldn't have gone if I had known.",
+     "wrong": {
+      "1": "had come بعد would غلط.",
+      "2": "come للثانية.",
+      "3": "came بعد would غلط."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ch1404",
+     "stem": "I didn't know you were in town. If I had known, we ............... have gone out for lunch.",
+     "opts": [
+      "did",
+      "will",
+      "could",
+      "must"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       37,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "If I had known … have gone",
+     "why": "had known، والفراغ قبل have. could.",
+     "mind": "___ have + V3؟ اختاري would أو could.",
+     "tr": "ما دريت إنك بالمدينة. لو دريت، كان طلعنا نتغدى.",
+     "simple": "could have = would have + قدرة. مثال: If I had known, we could have met.",
+     "wrong": {
+      "0": "did ما تجي قبل have gone.",
+      "1": "will ما تركب مع had known.",
+      "3": "must have = أكيد صار، وهو ما صار."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ch1483",
+     "stem": "If I'd been offered the Job, I ............ have taken It.",
+     "opts": [
+      "will",
+      "would",
+      "shall",
+      "can"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       39,
+       84
+      ]
+     ],
+     "err": false,
+     "clue": "If I'd been offered",
+     "why": "I'd been = I had been. والفراغ قبل have: would.",
+     "mind": "I'd + V3 = I had. I'd + V1 = I would.",
+     "tr": "لو انعرض علي الشغل، كان قبلته.",
+     "simple": "I'd هنا = I had، لأن بعدها been. مثال: If I'd known, I would have come.",
+     "wrong": {
+      "0": "will ما تركب مع had been.",
+      "2": "shall ما تناسب.",
+      "3": "can have ما تجي هنا."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ch37",
+     "stem": "if I ....................... there, I ....................... said something to the manager.",
+     "opts": [
+      "was/ would had",
+      "have been/will have",
+      "had been / would have",
+      "were / would had"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       1,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "I … said something",
+     "why": "said = V3. فالنمط: had been ثم would have.",
+     "mind": "فراغين؟ ركبي النمط كامل.",
+     "tr": "لو كنت هناك، كان قلت شي للمدير.",
+     "simple": "فراغين: had + V3 ثم would have + V3. مثال: If I had been there, I would have helped.",
+     "wrong": {
+      "0": "was/would had غلط. بعد would يجي have.",
+      "1": "have been/will have ما يركب مع if.",
+      "3": "were/would had غلط. بعد would يجي have."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ch1244",
+     "stem": "Eric …………………. half an hour in the shower.",
+     "opts": [
+      "won’t miss the plane if he didn’t spend",
+      "hadn’t missed his plane if he wouldn’t have spent",
+      "wouldn’t have missed his plane if he hadn’t spent",
+      "didn’t miss his plane if he hadn’t spent"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       33,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "Eric … half an hour in the shower",
+     "why": "ندم على الماضي: wouldn't have missed … hadn't spent.",
+     "mind": "دوري الخيار اللي فيه would have و had مع بعض.",
+     "tr": "إيرك ما كان فاتته الطيارة لو ما قعد نص ساعة في الشاور.",
+     "simple": "النتيجة would have، والشرط had + V3. مثال: I wouldn't have been late if I hadn't slept.",
+     "wrong": {
+      "0": "won't ما تركب مع didn't spend.",
+      "1": "wouldn't have بعد if غلط.",
+      "3": "didn't miss ما تركب مع hadn't spent."
+     },
+     "trick": "T1"
+    }
+   ]
+  },
+  {
+   "key": "g4",
+   "title": "دفعة 4: المقلوب والشرط المختلط",
+   "qs": [
+    {
+     "id": "ch1183",
+     "stem": "I used to tell my parents that ................... to California, I'd never have met my wife.",
+     "opts": [
+      "haven't we moved",
+      "have we not moved",
+      "hadn't we moved",
+      "had we not moved"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       31,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "I'd never have met … ___ to California",
+     "why": "had we not moved = If we hadn't moved.",
+     "mind": "Had + فاعل بأول الجملة = If بدون if.",
+     "tr": "كنت أقول لأهلي: لو ما انتقلنا لكاليفورنيا، ما كان قابلت زوجتي.",
+     "simple": "Had + فاعل + not + V3 = If + فاعل + hadn't + V3. مثال: Had I known, I would have come.",
+     "wrong": {
+      "0": "haven't we مضارع تام، ومو قلب if.",
+      "1": "have we not مضارع تام.",
+      "2": "hadn't we moved ما تجي مقلوبة كذا."
+     },
+     "trick": "T4"
+    },
+    {
+     "id": "ch268",
+     "stem": "If they ………… with a guarantee, they would be able to get it fixed now.",
+     "opts": [
+      "purchased",
+      "will purchase",
+      "had purchased",
+      "purchases"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       7,
+       91
+      ]
+     ],
+     "err": false,
+     "clue": "would be able … now",
+     "why": "now، والشراء صار قبل. had purchased.",
+     "mind": "الشراء خلص قبل = had + V3، والنتيجة now = would.",
+     "tr": "لو اشتروها بضمان، كان قدروا يصلحونها الحين.",
+     "simple": "شرط مختلط: السبب ماضي (الشراء)، والنتيجة الحين. مثال: If I had saved, I would be rich now.",
+     "wrong": {
+      "0": "purchased للثانية، والشراء صار قبل.",
+      "1": "will ما تجي بعد if.",
+      "3": "purchases مضارع ومفرد."
+     },
+     "trick": "T3",
+     "second": "الشرط المختلط"
+    },
+    {
+     "id": "ch1211",
+     "stem": "If I hadn’t worked so hard, I ……...……. a new car now.",
+     "opts": [
+      "wouldn’t have had",
+      "wouldn’t have",
+      "hadn’t had",
+      "don’t have"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       32,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "If I hadn't worked … now",
+     "why": "now يقول النتيجة الحين. فالجواب wouldn't have.",
+     "mind": "now؟ النتيجة would + V1، حتى لو السبب ماضي.",
+     "tr": "لو ما اشتغلت بجد، ما كان عندي سيارة جديدة الحين.",
+     "simple": "شرط مختلط: السبب ماضي، والنتيجة الحين. مثال: If I had slept, I wouldn't be tired now.",
+     "wrong": {
+      "0": "wouldn't have had للماضي، وnow للحين.",
+      "2": "hadn't had بالجهة الثانية غلط.",
+      "3": "don't have واقع، مو نتيجة شرط."
+     },
+     "trick": "T2",
+     "second": "الشرط المختلط"
+    },
+    {
+     "id": "ch1408",
+     "stem": "If you .............. your speeding tickets like I told you ages ago, you wouldn't be in trouble.",
+     "opts": [
+      "have paid",
+      "pay",
+      "paid",
+      "had paid"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       37,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "like I told you ages ago … wouldn't be",
+     "why": "ages ago ماضي، والنتيجة الحين. had paid أقوى.",
+     "mind": "ages ago = الدفع كان المفروض قبل = had paid.",
+     "tr": "لو دفعت مخالفاتك مثل ما قلت لك من زمان، ما كنت بمشكلة الحين.",
+     "simple": "شرط مختلط: had + V3 ثم would + V1. مثال: If you had listened, you wouldn't be lost now.",
+     "wrong": {
+      "0": "have paid ما تجي بعد if.",
+      "1": "pay مضارع.",
+      "3": "had paid أقوى لأن فيها ages ago. شوفي الملاحظة."
+     },
+     "trick": "T3",
+     "second": "الشرط المختلط",
+     "doubt": "إجابة الملف paid. بس had paid أقوى. ages ago تقول الدفع كان المفروض من زمان. paid تمشي بس لو المعنى «لو كنت شخص يدفع مخالفاته»."
+    }
+   ]
+  }
+ ]
+}

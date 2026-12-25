@@ -1,0 +1,593 @@
+{
+ "slug": "cond-wish",
+ "title": "wish و if only و as if",
+ "en": "Wish / If only / As if",
+ "family": "الشرط",
+ "stats": {
+  "total": 14,
+  "unique": 12,
+  "models": 12
+ },
+ "lesson": [
+  {
+   "t": "كيف أفكر",
+   "lines": [
+    "شوفي الجهة الثانية ← حددي النوع ← اختاري.",
+    "العمود الأول جهة if، والثاني الجهة الثانية.",
+    "الجهة اللي فيها if ما يجيها will."
+   ],
+   "pairs": [
+    [
+     "V1 , V1",
+     "حقيقة أو عادة: الصفرية"
+    ],
+    [
+     "V1 , will",
+     "ممكن يصير: الأولى"
+    ],
+    [
+     "V2 , would",
+     "خيال الحين: الثانية"
+    ],
+    [
+     "had V3 , would have",
+     "ندم على الماضي: الثالثة"
+    ]
+   ],
+   "ex": "I wish I <b class=\"v\">were</b> taller.",
+   "ar": "ياليتني أطول. أنا مو طويلة.",
+   "check": {
+    "q": "I wish it ____ the weekend.",
+    "opts": [
+     "is",
+     "were",
+     "will be",
+     "be"
+    ],
+    "ans": 1,
+    "why": "wish + الحين = were."
+   }
+  },
+  {
+   "t": "wish عن الحين",
+   "lines": [
+    "wish و If only = ياليت.",
+    "للحين نرجع خطوة: V2 أو were."
+   ],
+   "ex": "I <b class=\"k\">wish</b> {Name} <b class=\"v\">were</b> here.",
+   "ar": "ياليت {name} هنا.",
+   "check": {
+    "q": "If only I ____ more money.",
+    "opts": [
+     "have",
+     "had",
+     "will have",
+     "am having"
+    ],
+    "ans": 1,
+    "why": "If only + الحين = V2."
+   }
+  },
+  {
+   "t": "wish عن الماضي",
+   "lines": [
+    "ندم على شي صار؟ نرجع خطوتين: had + V3.",
+    "ودليلها: made، were، Instead، Unfortunately."
+   ],
+   "chips": [
+    "Unfortunately",
+    "Instead",
+    "were too …",
+    "made"
+   ],
+   "ex": "I wish I <b class=\"v\">hadn't eaten</b> so much.",
+   "ar": "ياليتني ما أكلت كثير. أكلت خلاص.",
+   "check": {
+    "q": "I wish I ____ to the party. It was great.",
+    "opts": [
+     "went",
+     "had gone",
+     "go",
+     "would go"
+    ],
+    "ans": 1,
+    "why": "الحفلة صارت. ندم: had gone."
+   }
+  },
+  {
+   "t": "as if و would rather",
+   "lines": [
+    "as if = كأن. الحين: V2. قبل حدث ماضي: had + V3.",
+    "I'd rather you + V2 = أفضل إنك."
+   ],
+   "pairs": [
+    [
+     "as if she knew",
+     "الحين، مو حقيقي"
+    ],
+    [
+     "as if we had never met",
+     "قبل حدث ماضي"
+    ],
+    [
+     "I'd rather you stayed",
+     "شخص ثاني: V2"
+    ]
+   ],
+   "ex": "He talks <b class=\"k\">as if</b> he <b class=\"v\">knew</b> everything.",
+   "ar": "يتكلم كأنه يعرف كل شي. وهو ما يعرف.",
+   "check": {
+    "q": "I'd rather you ____ me tomorrow.",
+    "opts": [
+     "call",
+     "called",
+     "will call",
+     "calling"
+    ],
+    "ans": 1,
+    "why": "I'd rather + you = V2."
+   }
+  }
+ ],
+ "review": {
+  "rule": "تمني: الحين خطوة لورا، والماضي خطوتين.",
+  "think": "كيف أفكر: الحين أو الماضي؟ ← خطوة أو خطوتين ← اختاري.",
+  "formula": "wish + <b class=\"v\">were / V2</b> · wish + <b class=\"v\">had + V3</b>",
+  "see": [
+   [
+    "wish / If only + الحين",
+    "were / V2",
+    "5/5"
+   ],
+   [
+    "wish / If only + ندم (made، were)",
+    "had + V3",
+    "3/3"
+   ],
+   [
+    "as if + in fact",
+    "V2، أو had + V3 للأقدم",
+    "3/3"
+   ],
+   [
+    "I'd rather you",
+    "V2",
+    "1/1"
+   ]
+  ],
+  "traps": [
+   [
+    "I wish it is Saturday",
+    "I wish it were Saturday"
+   ],
+   [
+    "I wish I didn't buy them (اشتريتها)",
+    "I wish I hadn't bought them"
+   ],
+   [
+    "I'd rather you eat",
+    "I'd rather you ate"
+   ]
+  ],
+  "mind": "wish ترجعك لورا: خطوة للحين، وخطوتين للماضي."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "wish أو If only + الحين ← were / V2",
+   "how": "تتمنى شي غير الواقع الحين؟ اختاري were أو V2.",
+   "test": "جربته على 5 أسئلة. نجح في 5.",
+   "except": []
+  },
+  {
+   "key": "T2",
+   "name": "wish أو If only + ندم ← had + V3",
+   "how": "الجملة اللي بعدها ماضي (made، were)؟ اختاري had + V3.",
+   "test": "جربته على 3 أسئلة. نجح في 3.",
+   "except": []
+  },
+  {
+   "key": "T3",
+   "name": "as if ← V2، أو had + V3 للأقدم",
+   "how": "as if والحقيقة عكس؟ الحين: V2. قبل حدث ماضي: had + V3.",
+   "test": "جربته على 3 أسئلة. نجح في 3.",
+   "except": []
+  },
+  {
+   "key": "T4",
+   "name": "I'd rather you ← V2",
+   "how": "would rather وبعدها شخص ثاني؟ اختاري V2.",
+   "test": "جربته على سؤال واحد. نجح.",
+   "except": []
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: wish عن الحين",
+   "qs": [
+    {
+     "id": "cw321",
+     "stem": "I hate Sundays. I wish it …………… Saturday.",
+     "opts": [
+      "is",
+      "will be",
+      "may be",
+      "were"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       9,
+       81
+      ]
+     ],
+     "err": false,
+     "clue": "I hate Sundays. I wish",
+     "why": "تتمنى شي غير الحين. were.",
+     "mind": "wish = خيال، فنرجع خطوة: were.",
+     "tr": "أكره الأحد. ياليته سبت.",
+     "simple": "wish + الحين = V2 أو were. مثال: I wish it were Friday.",
+     "wrong": {
+      "0": "is واقع، ما يناسب التمني.",
+      "1": "will be ما تجي بعد wish هنا.",
+      "2": "may be احتمال، مو تمني."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cw375",
+     "stem": "There is so much work in this course! I wish there ……………. a lot less.",
+     "opts": [
+      "is",
+      "will be",
+      "were",
+      "may be"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       11,
+       69
+      ]
+     ],
+     "err": false,
+     "clue": "There is so much work … I wish",
+     "why": "الواقع فيه شغل كثير. تتمنى الحين: were.",
+     "mind": "wish = خيال، فنرجع خطوة: were.",
+     "tr": "فيه شغل كثير بهالكورس! ياليته أقل بكثير.",
+     "simple": "wish + الحين = were. مثال: I wish there were more time.",
+     "wrong": {
+      "0": "is واقع.",
+      "1": "will be ما تناسب.",
+      "3": "may be احتمال."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cw1023",
+     "stem": "The term has just started, but I wish that it …………… already over.",
+     "opts": [
+      "is",
+      "will be",
+      "were",
+      "may be"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       27,
+       87
+      ]
+     ],
+     "err": false,
+     "clue": "has just started, but I wish",
+     "why": "الترم توه بادي. تتمنى الحين: were over.",
+     "mind": "wish = خيال، فنرجع خطوة: were.",
+     "tr": "الترم توه بادي، بس ياليته خلص.",
+     "simple": "wish + الحين = were. مثال: I wish it were summer.",
+     "wrong": {
+      "0": "is واقع.",
+      "1": "will be ما تناسب.",
+      "3": "may be احتمال."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cw1055",
+     "stem": "I miss my best friend. If only he ……. Here with me!",
+     "opts": [
+      "were",
+      "had been",
+      "will be",
+      "is"
+     ],
+     "ans": 0,
+     "count": 3,
+     "refs": [
+      [
+       28,
+       79
+      ],
+      [
+       36,
+       null
+      ],
+      [
+       38,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "I miss … If only",
+     "why": "If only = ياليت. والحين: were.",
+     "mind": "If only = wish.",
+     "tr": "اشتقت لصاحبي. ياليته هنا معي!",
+     "simple": "If only مثل wish. والحين: were. مثال: If only she were here.",
+     "wrong": {
+      "1": "had been للماضي، وهو يبيه الحين.",
+      "2": "will be ما تناسب.",
+      "3": "is واقع."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "cw1324",
+     "stem": "I miss my wife. I wish she…....……here.",
+     "opts": [
+      "is",
+      "were",
+      "will be",
+      "may be"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       35,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "I miss my wife. I wish",
+     "why": "تتمنى تكون هنا الحين: were.",
+     "mind": "wish = خيال، فنرجع خطوة: were.",
+     "tr": "اشتقت لزوجتي. ياليتها هنا.",
+     "simple": "wish + الحين = were. مثال: I wish you were here.",
+     "wrong": {
+      "0": "is واقع.",
+      "2": "will be ما تناسب.",
+      "3": "may be احتمال."
+     },
+     "trick": "T1"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: ندم على الماضي",
+   "qs": [
+    {
+     "id": "cw1147",
+     "stem": "I wish I ............ harder to achieve my goals. Instead, I'd hang out with my friends every night.",
+     "opts": [
+      "would work",
+      "was working",
+      "have worked",
+      "had worked"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       30,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "Instead, I'd hang out",
+     "why": "ندم على شي ما صار قبل. had worked.",
+     "mind": "I'd hang out = كنت أطلع، يعني ماضي.",
+     "tr": "ياليتني اشتغلت أكثر على أهدافي. بدال كنت أطلع مع صحباتي كل ليلة.",
+     "simple": "wish + ندم الماضي = had + V3. مثال: I wish I had studied.",
+     "wrong": {
+      "0": "would work ما تناسب الندم.",
+      "1": "was working للحين، والندم عن قبل.",
+      "2": "have worked ما تجي بعد wish."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cw1215",
+     "stem": "If only I …….....….. more carefully. Unfortunately, I made too many mistakes.",
+     "opts": [
+      "would work",
+      "was working",
+      "have worked",
+      "had worked"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       32,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "Unfortunately, I made",
+     "why": "made ماضي، فالندم عن قبل. had worked.",
+     "mind": "made = خلاص صار، فنرجع خطوتين: had.",
+     "tr": "ياليتني اشتغلت بحرص أكثر. للأسف غلطت أغلاط كثير.",
+     "simple": "If only + ماضي = had + V3. مثال: If only I had listened.",
+     "wrong": {
+      "0": "would work ما تناسب الندم.",
+      "1": "was working ما يناسب.",
+      "2": "have worked ما تجي بعد if only."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "cw1528",
+     "stem": "I wish I………….those shoes. They were too expensive.",
+     "opts": [
+      "didn’t buy",
+      "wouldn’t buy",
+      "hadn’t bought",
+      "haven’t bought"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       40,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "They were too expensive",
+     "why": "الشراء صار. ندم عليه: hadn't bought.",
+     "mind": "were = صار، فنرجع خطوتين: hadn't + V3.",
+     "tr": "ياليتني ما اشتريت هالجزمة. كانت غالية مرة.",
+     "simple": "wish + ماضي = had + V3. مثال: I wish I hadn't said that.",
+     "wrong": {
+      "0": "didn't buy للحين، والشراء صار قبل.",
+      "1": "wouldn't buy ما تناسب.",
+      "3": "haven't bought ما تجي بعد wish."
+     },
+     "trick": "T2"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "دفعة 3: as if و would rather",
+   "qs": [
+    {
+     "id": "cw1102",
+     "stem": "Judy acts as if she ……….upset, while in fact she just wants to attract your attention.",
+     "opts": [
+      "had been",
+      "has been",
+      "was",
+      "is"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       29,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "while in fact",
+     "why": "في الحقيقة مو زعلانة. as if + خيال الحين: was.",
+     "mind": "in fact = الحقيقة عكس، فنرجع خطوة: was.",
+     "tr": "جودي تتصرف كأنها زعلانة، وهي بس تبي تلفت انتباهك.",
+     "simple": "as if + مو حقيقي الحين = V2. مثال: He acts as if he was rich.",
+     "wrong": {
+      "0": "had been للماضي، والتصرف الحين.",
+      "1": "has been ما يناسب.",
+      "3": "is يعني صدق زعلانة، وهي لا."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "cw1144",
+     "stem": "My own sister didn't recognize me at first, so she talked to me as if we ...................... before.",
+     "opts": [
+      "had never met",
+      "have never met",
+      "were never meeting",
+      "were never going to meet"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       30,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "didn't recognize … before",
+     "why": "الكلام ماضي، وكأنهم ما التقوا قبل. had never met.",
+     "mind": "before + ماضي = had + V3.",
+     "tr": "أختي ما عرفتني أول، فكلمتني كأننا ما التقينا أبد.",
+     "simple": "as if + قبل حدث ماضي = had + V3. مثال: He looked as if he had seen a ghost.",
+     "wrong": {
+      "1": "have never met ما يركب مع talked.",
+      "2": "were never meeting غلط.",
+      "3": "were never going to ما تناسب."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "cw1295",
+     "stem": "Susan behaves as if she ……....… everyone, while in fact she’s only been with the company for a week.",
+     "opts": [
+      "had known",
+      "has known",
+      "knows",
+      "knew"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       34,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "while in fact … only been … a week",
+     "why": "مو صحيح إنها تعرف الكل. as if + الحين: knew.",
+     "mind": "in fact = الحقيقة عكس، فنرجع خطوة: knew.",
+     "tr": "سوزان تتصرف كأنها تعرف الكل، وهي لها أسبوع بس بالشركة.",
+     "simple": "as if + خيال الحين = V2. مثال: She talks as if she knew everything.",
+     "wrong": {
+      "0": "had known للماضي، والتصرف الحين.",
+      "1": "has known ما تناسب as if هنا.",
+      "2": "knows يعني صدق تعرفهم."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "cw1335",
+     "stem": "I'd rather you …………. the sandwich in the kitchen.",
+     "opts": [
+      "would eat",
+      "will eat",
+      "ate",
+      "eat"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       35,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "I'd rather you",
+     "why": "would rather + شخص ثاني = V2. ate.",
+     "mind": "I'd rather + you = V2.",
+     "tr": "أفضل إنك تاكل الساندويتش بالمطبخ.",
+     "simple": "I'd rather + شخص + V2. مثال: I'd rather you stayed.",
+     "wrong": {
+      "0": "would eat ما تجي بعد rather you.",
+      "1": "will eat ما تناسب.",
+      "3": "eat تجي لما الشخص نفسه: I'd rather eat."
+     },
+     "trick": "T4"
+    }
+   ]
+  }
+ ]
+}

@@ -4,9 +4,9 @@
  "en": "Past Perfect",
  "family": "الأزمنة",
  "stats": {
-  "total": 25,
-  "unique": 23,
-  "models": 17
+  "total": 26,
+  "unique": 24,
+  "models": 18
  },
  "lesson": [
   {
@@ -147,7 +147,8 @@
    [
     "because / knew / found out ___",
     "had + V3",
-    "12/20"
+    "12/20",
+    "تريك ضعيف. اسألي: الحدث صار قبل؟ had. كان شغال وقتها؟ was + ing."
    ],
    [
     "by the time / when + V2، والفراغ للأقدم",
@@ -1008,6 +1009,37 @@
       "3": "his صح."
      },
      "trick": "T4"
+    },
+    {
+     "id": "pap548",
+     "stem": "Which one of the underlined words or phrases is WRONG? She couldn't come to the party because she had see her grandfather.",
+     "opts": [
+      "couldn't",
+      "the",
+      "had see",
+      "her"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       15,
+       null
+      ]
+     ],
+     "err": true,
+     "clue": "couldn't … because she had",
+     "why": "بعد had يجي V3 دايم. see غلط، والصح seen.",
+     "mind": "had + V1 = غلط. had + V3 = صح.",
+     "tr": "ما قدرت تجي الحفلة لأنها كان عندها موعد مع جدها.",
+     "simple": "had see غلط. لازم had seen. مثال: I had seen the film before.",
+     "wrong": {
+      "0": "couldn't صح.",
+      "1": "the صح.",
+      "3": "her صح."
+     },
+     "trick": "N",
+     "note": "الغلط had see مهما كان التصحيح. had seen صح نحويًا. وhad to see (كان لازم تشوفه) أقرب للمعنى."
     }
    ]
   },

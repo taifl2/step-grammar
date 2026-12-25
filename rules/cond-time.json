@@ -1,0 +1,735 @@
+{
+ "slug": "cond-time",
+ "title": "جمل الوقت",
+ "en": "Time Clauses",
+ "family": "الشرط",
+ "stats": {
+  "total": 20,
+  "unique": 18,
+  "models": 17
+ },
+ "lesson": [
+  {
+   "t": "كيف أفكر",
+   "lines": [
+    "شوفي الجهة الثانية ← حددي النوع ← اختاري.",
+    "العمود الأول جهة if، والثاني الجهة الثانية.",
+    "الجهة اللي فيها if ما يجيها will."
+   ],
+   "pairs": [
+    [
+     "V1 , V1",
+     "حقيقة أو عادة: الصفرية"
+    ],
+    [
+     "V1 , will",
+     "ممكن يصير: الأولى"
+    ],
+    [
+     "V2 , would",
+     "خيال الحين: الثانية"
+    ],
+    [
+     "had V3 , would have",
+     "ندم على الماضي: الثالثة"
+    ]
+   ],
+   "ex": "<b class=\"k\">When</b> I <b class=\"v\">finish</b>, I <b class=\"v\">will call</b> you.",
+   "ar": "لما أخلص، بتصل عليك.",
+   "check": {
+    "q": "When he ____, we will start the meeting.",
+    "opts": [
+     "will arrive",
+     "arrives",
+     "arrived",
+     "arriving"
+    ],
+    "ans": 1,
+    "why": "بعد when عن المستقبل: V1 بالـ s."
+   }
+  },
+  {
+   "t": "الفكرة",
+   "lines": [
+    "when و until و as soon as و before زي if.",
+    "وإذا الكلام عن المستقبل، بعدها V1."
+   ],
+   "chips": [
+    "when",
+    "until",
+    "as soon as",
+    "before",
+    "after"
+   ],
+   "ex": "{Name} <b class=\"v\">will rest</b> <b class=\"k\">when</b> {he} <b class=\"v\">finishes</b>.",
+   "ar": "{name} {بترتاح|بيرتاح} لما {تخلص|يخلص}.",
+   "check": {
+    "q": "I won't leave until you ____.",
+    "opts": [
+     "will come",
+     "come",
+     "came",
+     "coming"
+    ],
+    "ans": 1,
+    "why": "بعد until: V1."
+   }
+  },
+  {
+   "t": "مع الأمر",
+   "lines": [
+    "Let me know أو Take أو Call = أمر.",
+    "والأمر عن المستقبل، فبعد when يجي V1."
+   ],
+   "ex": "Call me <b class=\"k\">when</b> you <b class=\"v\">arrive</b>.",
+   "ar": "اتصل علي لما توصل.",
+   "check": {
+    "q": "Tell me when you ____ ready.",
+    "opts": [
+     "will be",
+     "are",
+     "were",
+     "being"
+    ],
+    "ans": 1,
+    "why": "أمر + when + V1: are."
+   }
+  },
+  {
+   "t": "الفخاخ",
+   "lines": [
+    "انتبهي للفاعل: he و she و it ياخذون s.",
+    "وبعد until ممكن have + V3."
+   ],
+   "ex": "He'll understand when he <b class=\"v\">gets</b> older.",
+   "ar": "بيفهم لما يكبر. he مفرد: gets.",
+   "check": {
+    "q": "When the film ____, we will go home.",
+    "opts": [
+     "end",
+     "ends",
+     "will end",
+     "ended"
+    ],
+    "ans": 1,
+    "why": "film مفرد: ends."
+   }
+  }
+ ],
+ "review": {
+  "rule": "when و until و as soon as و before عن المستقبل.",
+  "think": "كيف أفكر: شوفي الجهة الثانية ← حددي النوع ← اختاري.",
+  "formula": "<b class=\"k\">When</b> + <b class=\"v\">V1</b> , <b class=\"v\">will + V1</b>",
+  "see": [
+   [
+    "when / until / as soon as / before ___",
+    "V1",
+    "17/19"
+   ],
+   [
+    "أمر (Let me know) + when ___",
+    "V1",
+    "4/4"
+   ]
+  ],
+  "traps": [
+   [
+    "When I will finish",
+    "When I finish"
+   ],
+   [
+    "until I will complete",
+    "until I complete"
+   ],
+   [
+    "when he get older",
+    "when he gets older"
+   ]
+  ],
+  "mind": "when و if أخوات: الثنتين ما يحبون will."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "when / until / as soon as / before ← V1",
+   "how": "الفراغ بعدها، والكلام عن المستقبل؟ اختاري V1 بدون will.",
+   "test": "جربته على 19 سؤال. نجح في 17.",
+   "except": [
+    "until ممكن ياخذ have + V3 (سؤال واحد).",
+    "ما فيه فاعل بعد when ← finishing (سؤال مشكوك فيه)."
+   ]
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: when + V1",
+   "qs": [
+    {
+     "id": "ct314",
+     "stem": "When I ………. writing this paper, I’m going for a coffee.",
+     "opts": [
+      "finish",
+      "finished",
+      "will finish",
+      "would finish"
+     ],
+     "ans": 0,
+     "count": 2,
+     "refs": [
+      [
+       9,
+       74
+      ],
+      [
+       17,
+       74
+      ]
+     ],
+     "err": false,
+     "clue": "I'm going for a coffee",
+     "why": "الجهة الثانية مستقبل. فبعد when: finish.",
+     "mind": "when + V1، وwill بالجهة الثانية.",
+     "tr": "لما أخلص كتابة هالورقة، بروح أشرب قهوة.",
+     "simple": "when عن المستقبل تاخذ V1. مثال: When I finish, I'm going out.",
+     "wrong": {
+      "1": "finished ماضي.",
+      "2": "will ما تجي بعد when.",
+      "3": "would للخيال."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ct317",
+     "stem": "The teacher will leave the classroom when her students ……... their exams.",
+     "opts": [
+      "finishes",
+      "finished",
+      "finish",
+      "finishing"
+     ],
+     "ans": 2,
+     "count": 2,
+     "refs": [
+      [
+       9,
+       77
+      ],
+      [
+       21,
+       82
+      ]
+     ],
+     "err": false,
+     "clue": "will leave … when",
+     "why": "الجهة الأولى will. فبعد when: finish.",
+     "mind": "when + V1، وwill بالجهة الثانية.",
+     "tr": "المعلمة بتطلع من الفصل لما طالباتها يخلصون اختباراتهم.",
+     "simple": "students جمع، فـ finish بدون s. مثال: We will go when they arrive.",
+     "wrong": {
+      "0": "finishes للمفرد، وstudents جمع.",
+      "1": "finished ماضي.",
+      "3": "finishing ناقصة."
+     },
+     "trick": "T1",
+     "note": "في نموذج 21 الخيارات مرتبة أو مكتوبة بشكل ثاني، والجواب نفسه."
+    },
+    {
+     "id": "ct523",
+     "stem": "When the students ..................... their exam, they will go home.",
+     "opts": [
+      "finish",
+      "finished",
+      "will finish",
+      "would finish"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       15,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "they will go home",
+     "why": "الجهة الثانية will. فبعد when: finish.",
+     "mind": "when + V1، وwill بالجهة الثانية.",
+     "tr": "لما الطلاب يخلصون اختبارهم، بيروحون البيت.",
+     "simple": "when + V1 ، will. مثال: When I arrive, I will call.",
+     "wrong": {
+      "1": "finished ماضي.",
+      "2": "will ما تجي بعد when.",
+      "3": "would للخيال."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ct573",
+     "stem": "When they……. their examinations, the students will go on summer holiday.",
+     "opts": [
+      "finish",
+      "finished",
+      "will finish",
+      "would finish"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       16,
+       77
+      ]
+     ],
+     "err": false,
+     "clue": "the students will go",
+     "why": "الجهة الثانية will. فبعد when: finish.",
+     "mind": "when + V1، وwill بالجهة الثانية.",
+     "tr": "لما يخلصون اختباراتهم، الطلاب بيروحون إجازة الصيف.",
+     "simple": "when + V1 ، will. مثال: When school ends, we will travel.",
+     "wrong": {
+      "1": "finished ماضي.",
+      "2": "will ما تجي بعد when.",
+      "3": "would للخيال."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ct613",
+     "stem": "When the teachers …… grading the tests, we'll get Our scores.",
+     "opts": [
+      "finish",
+      "finished",
+      "will finish",
+      "would finish"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       17,
+       76
+      ]
+     ],
+     "err": false,
+     "clue": "we'll get",
+     "why": "we'll = will. فبعد when: finish.",
+     "mind": "when + V1، وwill بالجهة الثانية.",
+     "tr": "لما المعلمات يخلصون تصحيح الاختبارات، بناخذ درجاتنا.",
+     "simple": "when + V1 ، will. مثال: When they finish, we'll leave.",
+     "wrong": {
+      "1": "finished ماضي.",
+      "2": "will ما تجي بعد when.",
+      "3": "would للخيال."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ct970",
+     "stem": "When teachers ......... marking the exams, the students will get their scores.",
+     "opts": [
+      "finish",
+      "finished",
+      "will finish",
+      "would finish"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       26,
+       74
+      ]
+     ],
+     "err": false,
+     "clue": "the students will get",
+     "why": "الجهة الثانية will. فبعد when: finish.",
+     "mind": "when + V1، وwill بالجهة الثانية.",
+     "tr": "لما المعلمين يخلصون تصحيح الاختبارات، الطلاب بياخذون درجاتهم.",
+     "simple": "when + V1 ، will. مثال: When it stops, we will go.",
+     "wrong": {
+      "1": "finished ماضي.",
+      "2": "will ما تجي بعد when.",
+      "3": "would للخيال."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ct465",
+     "stem": "When the term ……………, I will go on holiday.",
+     "opts": [
+      "would end",
+      "will end",
+      "ended",
+      "ends"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       13,
+       79
+      ]
+     ],
+     "err": false,
+     "clue": "I will go on holiday",
+     "why": "الجهة الثانية will. فبعد when: ends.",
+     "mind": "when + V1، وwill بالجهة الثانية.",
+     "tr": "لما يخلص الترم، بروح إجازة.",
+     "simple": "term مفرد، فـ ends بالـ s. مثال: When the class ends, I will rest.",
+     "wrong": {
+      "0": "would للخيال.",
+      "1": "will ما تجي بعد when.",
+      "2": "ended ماضي."
+     },
+     "trick": "T1",
+     "note": "في الملف الخيار مكتوب «(D ends»، والمقصود ends."
+    },
+    {
+     "id": "ct896",
+     "stem": "When they........, we'll all go together to the end-of-the-year party.",
+     "opts": [
+      "had arrived",
+      "arrive",
+      "arrived",
+      "will arrive"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       24,
+       80
+      ]
+     ],
+     "err": false,
+     "clue": "we'll all go",
+     "why": "we'll = will. فبعد when: arrive.",
+     "mind": "when + V1، وwill بالجهة الثانية.",
+     "tr": "لما يوصلون، بنروح كلنا سوا لحفلة نهاية السنة.",
+     "simple": "when + V1 ، will. مثال: When they come, we'll eat.",
+     "wrong": {
+      "0": "had arrived ماضي تام.",
+      "2": "arrived ماضي.",
+      "3": "will ما تجي بعد when."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ct1399",
+     "stem": "I know it's difficult for him now, but he'll understand when he ................... older.",
+     "opts": [
+      "get",
+      "gets",
+      "got",
+      "getting"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       37,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "he'll understand when",
+     "why": "الجهة الأولى will. فبعد when: gets.",
+     "mind": "when + V1، وwill بالجهة الثانية.",
+     "tr": "أدري إنها صعبة عليه الحين، بس بيفهم لما يكبر.",
+     "simple": "he مفرد، فـ gets بالـ s. مثال: She'll see when she gets older.",
+     "wrong": {
+      "0": "get بدون s، وhe مفرد.",
+      "2": "got ماضي.",
+      "3": "getting ناقصة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ct349",
+     "stem": "Let me know when you …………………. the task. I will give you another to do.",
+     "opts": [
+      "completed",
+      "complete",
+      "completes",
+      "completing"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       10,
+       83
+      ]
+     ],
+     "err": false,
+     "clue": "I will give you another",
+     "why": "الجهة الثانية will. فبعد when: complete.",
+     "mind": "when + V1، وwill بالجهة الثانية.",
+     "tr": "علمني لما تخلص المهمة. بعطيك وحدة ثانية.",
+     "simple": "when عن المستقبل تاخذ V1. مثال: Tell me when you finish.",
+     "wrong": {
+      "0": "completed ماضي.",
+      "2": "completes للمفرد، وyou ما تاخذ s.",
+      "3": "completing ناقصة."
+     },
+     "trick": "T1"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: أمر + when",
+   "qs": [
+    {
+     "id": "ct310",
+     "stem": "Let me know when you ………… reading. I want to know how long you work for.",
+     "opts": [
+      "stopped",
+      "stop",
+      "stops",
+      "stopping"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       9,
+       70
+      ]
+     ],
+     "err": false,
+     "clue": "Let me know when",
+     "why": "أمر عن المستقبل. فبعد when: stop.",
+     "mind": "أمر + when + V1.",
+     "tr": "علمني لما توقف قراءة. أبي أعرف كم تشتغل.",
+     "simple": "الأمر مثل will. وبعد when يجي V1. مثال: Call me when you arrive.",
+     "wrong": {
+      "0": "stopped ماضي.",
+      "2": "stops للمفرد، وyou ما تاخذ s.",
+      "3": "stopping ناقصة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ct492",
+     "stem": "Take a break when you …………. feeling tired from all the reading.",
+     "opts": [
+      "started",
+      "start",
+      "starts",
+      "starting"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       14,
+       76
+      ]
+     ],
+     "err": false,
+     "clue": "Take a break when",
+     "why": "أمر عن المستقبل. فبعد when: start.",
+     "mind": "أمر + when + V1.",
+     "tr": "خذ استراحة لما تبدأ تحس بتعب من القراءة.",
+     "simple": "الأمر مثل will، وبعد when يجي V1. مثال: Rest when you feel tired.",
+     "wrong": {
+      "0": "started ماضي.",
+      "2": "starts للمفرد، وyou ما تاخذ s.",
+      "3": "starting ناقصة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ct1562",
+     "stem": "Let me know when you …………… your meal and I will bring you coffee.",
+     "opts": [
+      "finished",
+      "finish",
+      "finishes",
+      "finishing"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       41,
+       83
+      ]
+     ],
+     "err": false,
+     "clue": "and I will bring you coffee",
+     "why": "أمر وwill بالجهة الثانية. فبعد when: finish.",
+     "mind": "أمر + when + V1.",
+     "tr": "علمني لما تخلص أكلك، وبجيب لك قهوة.",
+     "simple": "when + V1 مع you بدون s. مثال: Tell me when you finish.",
+     "wrong": {
+      "0": "finished ماضي.",
+      "2": "finishes للمفرد.",
+      "3": "finishing ناقصة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ct380",
+     "stem": "Let's go for a coffee when ……………. writing your paper.",
+     "opts": [
+      "finished",
+      "finish",
+      "finishes",
+      "finishing"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       11,
+       74
+      ]
+     ],
+     "err": false,
+     "clue": "Let's go … when ___ writing",
+     "why": "ما فيه فاعل بعد when. فالملف اختار finishing.",
+     "mind": "انتبهي: بعد when فيه فاعل؟",
+     "tr": "خلنا نروح نشرب قهوة لما تخلص كتابة ورقتك.",
+     "simple": "لو كانت when you ___ فالجواب finish.",
+     "wrong": {
+      "0": "finished (when finished) ممكن تركب. ولهذا السؤال مشكوك.",
+      "1": "finish تبي فاعل قبلها.",
+      "2": "finishes تبي فاعل مفرد."
+     },
+     "trick": "N",
+     "doubt": "الجملة ما فيها فاعل بعد when، وهذا نادر. غالبًا النص ناقص you، ويكون الجواب finish. وبالشكل الحالي finishing تعني «وأنت تخلص»، وfinished أقرب للمعنى «بعد ما تخلص»."
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "دفعة 3: until و as soon as و before",
+   "qs": [
+    {
+     "id": "ct750",
+     "stem": "I will not go to bed until I ……………. all of my homework assignments.",
+     "opts": [
+      "had finished",
+      "will finish",
+      "finished",
+      "finish"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       20,
+       94
+      ]
+     ],
+     "err": false,
+     "clue": "I will not go … until",
+     "why": "until مثل when. فبعدها V1: finish.",
+     "mind": "until = لين، وبعدها V1.",
+     "tr": "ما بنام لين أخلص كل واجباتي.",
+     "simple": "until + V1 ، will. مثال: I won't leave until you come.",
+     "wrong": {
+      "0": "had finished ماضي تام.",
+      "1": "will ما تجي بعد until.",
+      "2": "finished ماضي."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ct1011",
+     "stem": "I will not go on holiday until I ……. all my work.",
+     "opts": [
+      "have completed",
+      "will complete",
+      "completed",
+      "did complete"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       27,
+       75
+      ]
+     ],
+     "err": false,
+     "clue": "I will not go … until",
+     "why": "until عن المستقبل. والخيار الصح have completed.",
+     "mind": "until + have + V3 = لين {أكون مخلصة|أكون مخلص}.",
+     "tr": "ما بروح إجازة لين أخلص كل شغلي.",
+     "simple": "بعد until يجي V1 أو have + V3. مثال: I won't sleep until I have finished.",
+     "wrong": {
+      "1": "will ما تجي بعد until.",
+      "2": "completed ماضي.",
+      "3": "did complete ماضي."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "ct1321",
+     "stem": "I'll join you for lunch as soon as I …...………. the call.",
+     "opts": [
+      "will finish",
+      "finished",
+      "finish",
+      "would finish"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       35,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "I'll join you … as soon as",
+     "why": "as soon as = أول ما. وبعدها V1: finish.",
+     "mind": "as soon as = when، وبعدها V1.",
+     "tr": "بجيكم للغدا أول ما أخلص المكالمة.",
+     "simple": "as soon as + V1 ، will. مثال: I'll call as soon as I land.",
+     "wrong": {
+      "0": "will ما تجي بعد as soon as.",
+      "1": "finished ماضي.",
+      "3": "would للخيال."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ct1435",
+     "stem": "I will call you before I ……......……. home so you know I’m on my way.",
+     "opts": [
+      "leave",
+      "will leave",
+      "had left",
+      "left"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       38,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "I will call you before",
+     "why": "before عن المستقبل. فبعدها V1: leave.",
+     "mind": "before مثل when، وبعدها V1.",
+     "tr": "بتصل عليك قبل ما أطلع من البيت، عشان تعرف إني جاية.",
+     "simple": "before + V1 ، will. مثال: I will eat before I go.",
+     "wrong": {
+      "1": "will ما تجي بعد before.",
+      "2": "had left ماضي تام.",
+      "3": "left ماضي."
+     },
+     "trick": "T1"
+    }
+   ]
+  }
+ ]
+}
