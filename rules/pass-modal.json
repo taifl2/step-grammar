@@ -1,0 +1,789 @@
+{
+ "slug": "pass-modal",
+ "title": "المجهول مع الأفعال الناقصة",
+ "en": "Passive with Modals",
+ "family": "المبني للمجهول",
+ "stats": {
+  "total": 20,
+  "unique": 19,
+  "models": 13
+ },
+ "lesson": [
+  {
+   "t": "كيف أفكر",
+   "lines": [
+    "الفاعل يسوي الفعل ولا ينسوى فيه؟",
+    "ينسوى فيه = be + V3.",
+    "الزمن من الكلمة الدليل، وبعدها مفرد ولا جمع."
+   ],
+   "pairs": [
+    [
+     "is / are + V3",
+     "الحين أو عادة"
+    ],
+    [
+     "was / were + V3",
+     "ماضي خلص"
+    ],
+    [
+     "has / had been + V3",
+     "تام"
+    ],
+    [
+     "will / must + be + V3",
+     "بعد فعل ناقص"
+    ]
+   ],
+   "ex": "The form <b class=\"v\">must be signed</b>.",
+   "ar": "الورقة لازم تنوقع.",
+   "check": {
+    "q": "The report should ____ by Friday.",
+    "opts": [
+     "finish",
+     "be finished",
+     "be finish",
+     "finishing"
+    ],
+    "ans": 1,
+    "why": "should + be + V3."
+   }
+  },
+  {
+   "t": "مع الأفعال الناقصة",
+   "lines": [
+    "will / should / must / may + be + V3.",
+    "بعد الفعل الناقص be، مو is."
+   ],
+   "ex": "The exam results <b class=\"v\">will be sent</b> tomorrow.",
+   "ar": "النتايج بتنرسل بكرة.",
+   "check": {
+    "q": "Your phone must ____ off in the exam.",
+    "opts": [
+     "turn",
+     "be turned",
+     "turned",
+     "be turning"
+    ],
+    "ans": 1,
+    "why": "must + be + V3."
+   }
+  },
+  {
+   "t": "could have been + V3",
+   "lines": [
+    "كان ممكن ينسوى، بس ما صار.",
+    "غالبًا مع if + had + V3."
+   ],
+   "ex": "If we had hurried, time <b class=\"v\">could have been saved</b>.",
+   "ar": "لو استعجلنا، كان توفر وقت.",
+   "check": {
+    "q": "The accident could ____ if he had slowed down.",
+    "opts": [
+     "be avoided",
+     "have been avoided",
+     "have avoided",
+     "avoid"
+    ],
+    "ans": 1,
+    "why": "شرط ماضي + مجهول: have been avoided."
+   }
+  },
+  {
+   "t": "have / get it + V3",
+   "lines": [
+    "خليت أحد يسوي الشي لي.",
+    "have + الشي + V3. وget نفس المعنى."
+   ],
+   "pairs": [
+    [
+     "I cut my hair",
+     "قصيته بنفسي"
+    ],
+    [
+     "I had my hair cut",
+     "الحلاق قصه لي"
+    ]
+   ],
+   "ex": "{Name} <b class=\"v\">had {his} car washed</b>.",
+   "ar": "{name} {خلت|خلى} أحد يغسل سيارته.",
+   "check": {
+    "q": "I'm going to ____ my phone fixed.",
+    "opts": [
+     "have",
+     "do",
+     "make",
+     "be"
+    ],
+    "ans": 0,
+    "why": "have + الشي + V3."
+   }
+  }
+ ],
+ "review": {
+  "rule": "المجهول بعد الفعل الناقص.",
+  "think": "كيف أفكر: يسوي ولا ينسوى فيه؟ ← be + V3 ← الزمن من الدليل ← مفرد ولا جمع.",
+  "formula": "<b class=\"v\">will / should / must</b> + be + V3",
+  "see": [
+   [
+    "will / should / must / may ___",
+    "be + V3",
+    "13/13"
+   ],
+   [
+    "could … if we had",
+    "have been + V3",
+    "3/3"
+   ],
+   [
+    "have / get + it + ___",
+    "V3",
+    "2/2"
+   ],
+   [
+    "are supposed to ___",
+    "be + V3",
+    "1/1"
+   ]
+  ],
+  "traps": [
+   [
+    "should be refrigerate",
+    "should be refrigerated"
+   ],
+   [
+    "must submitted",
+    "must be submitted"
+   ],
+   [
+    "he had it fixing",
+    "he had it fixed"
+   ]
+  ],
+  "mind": "الفعل الناقص يفتح الباب، وbe + V3 تدخل."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "will / should / must / may + ___ ← be + V3",
+   "how": "بعد الفعل الناقص، والشي ينسوى فيه؟ اختاري be + V3.",
+   "test": "جربته على 13 سؤال. نجح في 13.",
+   "except": []
+  },
+  {
+   "key": "T2",
+   "name": "could … if + had ← have been + V3",
+   "how": "شرط ماضي والشي ينسوى؟ could have been + V3.",
+   "test": "جربته على 3 أسئلة. نجح في 3.",
+   "except": []
+  },
+  {
+   "key": "T3",
+   "name": "have / get + it + V3",
+   "how": "أحد ثاني سوى الشي؟ have أو get + it + V3.",
+   "test": "جربته على سؤالين. نجح في 2.",
+   "except": []
+  },
+  {
+   "key": "T4",
+   "name": "are supposed to + be + V3",
+   "how": "المفروض ينسوى؟ are supposed to be + V3.",
+   "test": "جربته على سؤال واحد. نجح.",
+   "except": []
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: will be + V3",
+   "qs": [
+    {
+     "id": "pm12",
+     "stem": "At tomorrow's event, a large sum of money ...... by an anonymous supporter.",
+     "opts": [
+      "have donated",
+      "will donate",
+      "will be donated",
+      "are being donated"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       1,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "At tomorrow's event … by",
+     "why": "tomorrow والفلوس تنتبرع: will be donated.",
+     "mind": "بكرة، والفلوس تجي من متبرع مجهول: will be donated.",
+     "tr": "بحفل بكرة، بيتبرع داعم مجهول بمبلغ كبير.",
+     "simple": "tomorrow + by = will be + V3. مثال: The prizes will be given tomorrow.",
+     "wrong": {
+      "0": "have donated معلوم.",
+      "1": "will donate يعني الفلوس تتبرع.",
+      "3": "are being donated للحين، والحفل بكرة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pm61",
+     "stem": "A huge amount of cake ………. at the party.",
+     "opts": [
+      "have eaten",
+      "will eat",
+      "will be eaten",
+      "is being eaten"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       2,
+       81
+      ]
+     ],
+     "err": false,
+     "clue": "at the party",
+     "why": "الكيك بينوكل بالحفلة: will be eaten.",
+     "mind": "الحفلة جاية، والكيك بيخلص فيها: will be eaten.",
+     "tr": "بينوكل كيك كثير بالحفلة.",
+     "simple": "حدث جاي: will be + V3. مثال: A lot of food will be cooked.",
+     "wrong": {
+      "0": "have eaten معلوم.",
+      "1": "will eat يعني الكيك ياكل.",
+      "3": "is being eaten للحين. بدون دليل وقت، will أقرب."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pm427",
+     "stem": "All necessary material to do the job …………………..",
+     "opts": [
+      "have provided",
+      "will provide",
+      "will be provided",
+      "are being provided"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       12,
+       81
+      ]
+     ],
+     "err": false,
+     "clue": "All necessary material",
+     "why": "المواد بتنعطى: will be provided.",
+     "mind": "المواد ما تجيب نفسها: will be provided.",
+     "tr": "كل المواد اللازمة للشغل بتنوفر.",
+     "simple": "المواد تنعطى، مو تعطي: will be + V3. مثال: Lunch will be provided.",
+     "wrong": {
+      "0": "have provided معلوم.",
+      "1": "will provide يعني المواد توفر شي.",
+      "3": "are being provided للحين. والجملة وعد."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pm1294",
+     "stem": "The pizza ……......……. within half an hour.",
+     "opts": [
+      "is going to be delivered",
+      "is going to deliver",
+      "will be delivered",
+      "will deliver"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       34,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "within half an hour",
+     "why": "البيتزا بتوصل خلال نص ساعة: will be delivered.",
+     "mind": "المطعم وعد، والبيتزا بتجي: will be delivered.",
+     "tr": "البيتزا بتوصل خلال نص ساعة.",
+     "simple": "وعد بالمستقبل: will be + V3. مثال: Your order will be shipped tomorrow.",
+     "wrong": {
+      "0": "is going to be delivered صح نحويًا، بس will أنسب للوعد.",
+      "1": "is going to deliver يعني البيتزا توصل.",
+      "3": "will deliver يعني البيتزا توصل شي."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pm1336",
+     "stem": "The new project …………….. in two years.",
+     "opts": [
+      "is being finished",
+      "is going to finish",
+      "will be finishing",
+      "will be finished"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       35,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "in two years",
+     "why": "المشروع بيخلص بعد سنتين: will be finished.",
+     "mind": "سنتين والمشروع يتسلم: will be finished.",
+     "tr": "المشروع الجديد بيخلص بعد سنتين.",
+     "simple": "in + مدة = مستقبل: will be + V3. مثال: The work will be done in a week.",
+     "wrong": {
+      "0": "is being finished للحين.",
+      "1": "is going to finish يعني المشروع يخلص شي.",
+      "2": "will be finishing معلوم."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pm1395",
+     "stem": "I have ordered a book from Amazon. It says here it will ................ in two to three days.",
+     "opts": [
+      "should deliver",
+      "delivered",
+      "be delivered",
+      "deliver"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       37,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "it will … in two to three days",
+     "why": "will قبل الفراغ. والكتاب يوصل: be delivered.",
+     "mind": "أمازون يرسل، والكتاب ينوصل: be delivered.",
+     "tr": "طلبت كتاب من أمازون. مكتوب إنه بيوصل خلال يومين لثلاث.",
+     "simple": "will + be + V3. مثال: It will be sent soon.",
+     "wrong": {
+      "0": "should deliver ما تجي بعد will.",
+      "1": "delivered ما تجي بعد will.",
+      "3": "deliver يعني الكتاب يوصل شي."
+     },
+     "trick": "T1"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: should / must / may + be + V3",
+   "qs": [
+    {
+     "id": "pm35",
+     "stem": "Dairy products should ......................... to keep them fresh.",
+     "opts": [
+      "refrigerate",
+      "refrigerating",
+      "be refrigerate",
+      "be refrigerated"
+     ],
+     "ans": 3,
+     "count": 2,
+     "refs": [
+      [
+       1,
+       null
+      ],
+      [
+       30,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "should … to keep them fresh",
+     "why": "should وبعدها be + V3: be refrigerated.",
+     "mind": "الحليب ما يدخل الثلاجة لحاله: be refrigerated.",
+     "tr": "منتجات الألبان لازم تنحط بالثلاجة عشان تبقى طازجة.",
+     "simple": "بعد should: be + V3. مثال: Milk should be kept cold.",
+     "wrong": {
+      "0": "refrigerate يعني الألبان تبرد شي.",
+      "1": "refrigerating ما تجي بعد should.",
+      "2": "be refrigerate غلط. بعد be يجي V3."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pm395",
+     "stem": "The report must ……………….. before the end of work on Wednesday.",
+     "opts": [
+      "submit",
+      "submitting",
+      "be submit",
+      "be submitted"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       11,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "must … before … Wednesday",
+     "why": "must وبعدها be + V3: be submitted.",
+     "mind": "التقرير ما يسلم نفسه: be submitted.",
+     "tr": "التقرير لازم ينسلم قبل نهاية دوام الأربعاء.",
+     "simple": "بعد must: be + V3. مثال: The form must be signed.",
+     "wrong": {
+      "0": "submit يعني التقرير يسلم شي.",
+      "1": "submitting ما تجي بعد must.",
+      "2": "be submit غلط. بعد be يجي V3."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pm861",
+     "stem": "Teachers should….…before the start of the term to make sure classes can start.",
+     "opts": [
+      "hire",
+      "hiring",
+      "be hire",
+      "be hired"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       23,
+       85
+      ]
+     ],
+     "err": false,
+     "clue": "should … before the start of the term",
+     "why": "should وبعدها be + V3: be hired.",
+     "mind": "المعلمين ينطلبون للدوام: be hired.",
+     "tr": "المفروض المعلمين يتوظفون قبل بداية الترم عشان الكلاسات تبدأ.",
+     "simple": "بعد should: be + V3. مثال: Staff should be trained.",
+     "wrong": {
+      "0": "hire يعني المعلمين يوظفون.",
+      "1": "hiring ما تجي بعد should.",
+      "2": "be hire غلط. بعد be يجي V3."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pm1103",
+     "stem": "The new office block should ……..by the spring, so we can move in before the summer break starts.",
+     "opts": [
+      "build",
+      "be built",
+      "be building",
+      "have been built"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       29,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "should … by the spring",
+     "why": "should وبعدها be + V3: be built.",
+     "mind": "المبنى بيخلص بالربيع، ونسكنه: be built.",
+     "tr": "المفروض المبنى الجديد يخلص بالربيع، عشان ننتقل قبل الصيف.",
+     "simple": "بعد should: be + V3. مثال: The road should be finished soon.",
+     "wrong": {
+      "0": "build يعني المبنى يبني.",
+      "2": "be building معلوم.",
+      "3": "have been built للماضي، والكلام مستقبل."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pm1212",
+     "stem": "The washing machine ………… for only a small charge. I don’t know why it is so expensive.",
+     "opts": [
+      "should be fixing",
+      "should be fixed",
+      "ought have fixed",
+      "ought have been fixing"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       32,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "for only a small charge",
+     "why": "الغسالة تنصلح: should be fixed.",
+     "mind": "الغسالة ما تصلح نفسها: should be fixed.",
+     "tr": "الغسالة المفروض تنصلح بمبلغ بسيط. ما أدري ليش غالية كذا.",
+     "simple": "should + be + V3. مثال: The phone should be repaired cheaply.",
+     "wrong": {
+      "0": "should be fixing يعني الغسالة تصلح.",
+      "2": "ought have fixed ناقصة to.",
+      "3": "ought have been fixing ناقصة to."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pm1213",
+     "stem": "The new airport should ……........... by the end of the next year.",
+     "opts": [
+      "build",
+      "be built",
+      "be building",
+      "have been built"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       32,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "should … by the end of the next year",
+     "why": "should وبعدها be + V3: be built.",
+     "mind": "المطار ما يبني نفسه: be built.",
+     "tr": "المفروض المطار الجديد ينبني بنهاية السنة الجاية.",
+     "simple": "بعد should: be + V3. مثال: The hospital should be opened next year.",
+     "wrong": {
+      "0": "build يعني المطار يبني.",
+      "2": "be building معلوم.",
+      "3": "have been built للماضي."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pm1523",
+     "stem": "The final decision may……….....…until next month.",
+     "opts": [
+      "had been delayed",
+      "be delayed",
+      "be delaying",
+      "have been delaying"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       40,
+       84
+      ]
+     ],
+     "err": false,
+     "clue": "may … until next month",
+     "why": "may وبعدها be + V3: be delayed.",
+     "mind": "القرار ما يأجل نفسه: be delayed.",
+     "tr": "القرار النهائي ممكن يتأجل للشهر الجاي.",
+     "simple": "بعد may: be + V3. مثال: The trip may be canceled.",
+     "wrong": {
+      "0": "had been delayed ما تجي بعد may.",
+      "2": "be delaying معلوم.",
+      "3": "have been delaying معلوم."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pm1527",
+     "stem": "Fruit and vegetables…………..in a cool and dry place.",
+     "opts": [
+      "supposed to be kept",
+      "are supposed to be kept",
+      "are supposed to keep",
+      "supposed to keep"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       40,
+       88
+      ]
+     ],
+     "err": false,
+     "clue": "in a cool and dry place",
+     "why": "supposed to تبي are قبلها، وbe kept بعدها.",
+     "mind": "الخضار ما تحفظ نفسها: are supposed to be kept.",
+     "tr": "الفواكه والخضار المفروض تنحفظ بمكان بارد وناشف.",
+     "simple": "are supposed to + be + V3 = المفروض ينسوى. مثال: Medicine is supposed to be stored cold.",
+     "wrong": {
+      "0": "supposed ناقصة are.",
+      "2": "are supposed to keep يعني الخضار تحفظ شي.",
+      "3": "supposed to keep ناقصة are ومعلوم."
+     },
+     "trick": "T4"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "دفعة 3: could have been و have it",
+   "qs": [
+    {
+     "id": "pm1101",
+     "stem": "If you had taken better care to do your research, a lot of time could……..",
+     "opts": [
+      "be saving",
+      "be saved",
+      "have been saving",
+      "have been saved"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       29,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "If you had taken … could",
+     "why": "شرط ثالث، والوقت ينحفظ: have been saved.",
+     "mind": "البحث المرتب كان بيوفر وقت: have been saved.",
+     "tr": "لو اهتميت ببحثك أكثر، كان توفر وقت كثير.",
+     "simple": "could + have been + V3 = كان ممكن ينسوى. مثال: Lives could have been saved.",
+     "wrong": {
+      "0": "be saving للحين.",
+      "1": "be saved للمستقبل، والكلام ماضي.",
+      "2": "have been saving معلوم."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "pm1290",
+     "stem": "If we had left immediately, a lot of time could ……..…………",
+     "opts": [
+      "be saving",
+      "be saved",
+      "have been saving",
+      "have been saved"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       34,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "If we had left … could",
+     "why": "شرط ثالث، والوقت ينحفظ: have been saved.",
+     "mind": "لو طلعنا بدري، كان الوقت معنا: have been saved.",
+     "tr": "لو طلعنا على طول، كان توفر وقت كثير.",
+     "simple": "could + have been + V3. مثال: The game could have been won.",
+     "wrong": {
+      "0": "be saving للحين.",
+      "1": "be saved للمستقبل.",
+      "2": "have been saving معلوم."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "pm1330",
+     "stem": "If we had planned the project more carefully, millions of dollars could…...……...",
+     "opts": [
+      "be saving",
+      "be saved",
+      "have been saving",
+      "have been saved"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       35,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "If we had planned … could",
+     "why": "شرط ثالث، والفلوس تنحفظ: have been saved.",
+     "mind": "الملايين راحت لأن التخطيط ناقص: have been saved.",
+     "tr": "لو خططنا للمشروع أحسن، كان توفرت ملايين.",
+     "simple": "could + have been + V3. مثال: Money could have been saved.",
+     "wrong": {
+      "0": "be saving للحين.",
+      "1": "be saved للمستقبل.",
+      "2": "have been saving معلوم."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "pm1332",
+     "stem": "Tom's car broke down, so he's ……...…. He didn’t know how to fix it himself.",
+     "opts": [
+      "got it fixing",
+      "had it fixed",
+      "been it fixing",
+      "done it fixed"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       35,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "He didn't know how to fix it himself",
+     "why": "ما عرف يصلحها، فخلّى أحد يصلحها: had it fixed.",
+     "mind": "توم دفع للورشة، والسيارة تصلحت: had it fixed.",
+     "tr": "سيارة توم خربت، فودّاها أحد يصلحها. ما عرف يصلحها بنفسه.",
+     "simple": "have + الشي + V3 = خليت أحد يسويه لي. مثال: I had my hair cut (رحت للحلاق وقصه لي).",
+     "wrong": {
+      "0": "got it fixing غلط. بعد it يجي V3.",
+      "2": "been it fixing غلط.",
+      "3": "done it fixed غلط."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "pm1693",
+     "stem": "My father always cut his beard himself. Never did he…………………..by someone else.",
+     "opts": [
+      "get it cut",
+      "have it cutting",
+      "make it cutting",
+      "do it cut"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       44,
+       34
+      ]
+     ],
+     "err": false,
+     "clue": "always cut his beard himself",
+     "why": "يقص لحاله، وما خلّى أحد يقصها: get it cut.",
+     "mind": "أبوي ومقصه، ما دخل حلاق: get it cut.",
+     "tr": "أبوي دايم يقص لحيته بنفسه. ما عمره خلّى أحد غيره يقصها.",
+     "simple": "get + الشي + V3 = خليت أحد يسويه. مثال: She gets her nails done.",
+     "wrong": {
+      "1": "have it cutting غلط. بعد it يجي V3.",
+      "2": "make it cutting غلط.",
+      "3": "do it cut غلط."
+     },
+     "trick": "T3"
+    }
+   ]
+  }
+ ]
+}

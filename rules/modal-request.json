@@ -1,0 +1,875 @@
+{
+ "slug": "modal-request",
+ "title": "الطلب والعرض",
+ "en": "Requests & Offers",
+ "family": "الأفعال الناقصة",
+ "stats": {
+  "total": 23,
+  "unique": 22,
+  "models": 19
+ },
+ "lesson": [
+  {
+   "t": "كيف أفكر",
+   "lines": [
+    "طلب؟ Would you … please؟",
+    "عرض؟ Would you like to …؟",
+    "اقتراح؟ Shall we …؟",
+    "بعد الفعل الناقص الفعل الأصلي: بدون to وبدون ing.",
+    "الاستثناء: ought to و have to و be able to."
+   ],
+   "pairs": [
+    [
+     "Would you …, please?",
+     "طلب بأدب"
+    ],
+    [
+     "Would you like to …?",
+     "عرض"
+    ],
+    [
+     "Shall we …?",
+     "اقتراح"
+    ],
+    [
+     "I'll …",
+     "عرض بلحظته"
+    ]
+   ],
+   "ex": "Would you <b class=\"v\">open</b> the window, please?",
+   "ar": "ممكن تفتح الدريشة؟",
+   "check": {
+    "q": "____ you like some tea?",
+    "opts": [
+     "Will",
+     "Would",
+     "Shall",
+     "Must"
+    ],
+    "ans": 1,
+    "why": "عرض: Would you like."
+   }
+  },
+  {
+   "t": "الطلب",
+   "lines": [
+    "would you please + V1 = ممكن؟",
+    "shall و should و must ما تنفع للطلب."
+   ],
+   "ex": "Would you <b class=\"v\">help</b> {him}, please?",
+   "ar": "ممكن تساعد{ها|ه}؟",
+   "check": {
+    "q": "____ you please lower your voice?",
+    "opts": [
+     "Should",
+     "Would",
+     "Shall",
+     "Must"
+    ],
+    "ans": 1,
+    "why": "طلب: Would you please."
+   }
+  },
+  {
+   "t": "العرض والاقتراح",
+   "lines": [
+    "Would you like to + V1 = تحب؟",
+    "Shall we + V1 = وش رايكم؟ وLet's …, shall we?"
+   ],
+   "chips": [
+    "Would you like",
+    "Wouldn't you like",
+    "Shall we",
+    "Let's …, shall we?"
+   ],
+   "ex": "Let's <b class=\"v\">go</b> out, <b class=\"k\">shall we</b>?",
+   "ar": "يلا نطلع، وش رايكم؟",
+   "check": {
+    "q": "It's late. ____ we go home?",
+    "opts": [
+     "Would",
+     "Shall",
+     "Will",
+     "Must"
+    ],
+    "ans": 1,
+    "why": "اقتراح مع we: Shall."
+   }
+  },
+  {
+   "t": "الفخاخ",
+   "lines": [
+    "do you like = تحب عمومًا، مو عرض.",
+    "May I = أستأذن. May you غلط."
+   ],
+   "pairs": [
+    [
+     "Do you like tea?",
+     "تحب الشاي عمومًا؟"
+    ],
+    [
+     "Would you like tea?",
+     "تبي شاي الحين؟"
+    ]
+   ],
+   "ex": "<b class=\"v\">May</b> I come in?",
+   "ar": "أقدر أدخل؟ استئذان.",
+   "check": {
+    "q": "____ I borrow your pen?",
+    "opts": [
+     "May",
+     "Would",
+     "Shall",
+     "Must"
+    ],
+    "ans": 0,
+    "why": "استئذان مع I: May I."
+   }
+  }
+ ],
+ "review": {
+  "rule": "طلب، عرض، أو اقتراح.",
+  "think": "كيف أفكر: طلب ولا عرض ولا اقتراح؟ ← would أو would like أو shall.",
+  "formula": "<b class=\"v\">Would you</b> + V1 … please?",
+  "see": [
+   [
+    "___ you (please) + فعل … please?",
+    "would",
+    "15/15"
+   ],
+   [
+    "___ you like to …?",
+    "would / wouldn't",
+    "4/4"
+   ],
+   [
+    "Let's … / ___ we + فعل?",
+    "shall",
+    "2/2"
+   ]
+  ],
+  "traps": [
+   [
+    "Shall you help me?",
+    "Would you help me?"
+   ],
+   [
+    "Will you like to eat?",
+    "Would you like to eat?"
+   ],
+   [
+    "May you pass the butter?",
+    "Would you pass the butter?"
+   ]
+  ],
+  "mind": "would لبس رسمي للطلب، وshall تجمع الشلة."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "___ you … please? ← would",
+   "how": "سؤال فيه you و please؟ اختاري would.",
+   "test": "جربته على 15 سؤال. نجح في 15.",
+   "except": []
+  },
+  {
+   "key": "T2",
+   "name": "___ you like to …? ← would",
+   "how": "عرض فيه like to؟ اختاري would أو wouldn't.",
+   "test": "جربته على 4 أسئلة. نجح في 4.",
+   "except": []
+  },
+  {
+   "key": "T3",
+   "name": "Let's / ___ we …? ← shall",
+   "how": "اقتراح مع we؟ اختاري shall.",
+   "test": "جربته على سؤالين. نجح في 2.",
+   "except": []
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: Would you … please",
+   "qs": [
+    {
+     "id": "mr68",
+     "stem": "When you go to the shop, ………………... you get me some milk, please?",
+     "opts": [
+      "shall",
+      "would",
+      "should",
+      "must"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       2,
+       88
+      ]
+     ],
+     "err": false,
+     "clue": "… you get me some milk, please?",
+     "why": "طلب بأدب: would.",
+     "mind": "الحليب طلب لطيف: would you.",
+     "tr": "لما تروح المحل، ممكن تجيب لي حليب؟",
+     "simple": "Would you + V1 … please? = طلب مؤدب. مثال: Would you open the door, please?",
+     "wrong": {
+      "0": "shall مع I و we للاقتراح.",
+      "2": "should نصيحة، مو طلب.",
+      "3": "must أمر، مو طلب."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mr90",
+     "stem": "Excuse me Jan, …………... you please buy some pens from the bookshop for me?",
+     "opts": [
+      "would",
+      "should",
+      "shall",
+      "must"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       3,
+       70
+      ]
+     ],
+     "err": false,
+     "clue": "Excuse me Jan … please",
+     "why": "طلب بأدب: would.",
+     "mind": "أقلام المكتبة طلب لطيف من جان: would.",
+     "tr": "لو سمحتي يا جان، ممكن تشترين لي أقلام من المكتبة؟",
+     "simple": "Would you please + V1 = طلب. مثال: Would you please help me?",
+     "wrong": {
+      "1": "should نصيحة.",
+      "2": "shall مع I و we.",
+      "3": "must أمر."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mr143",
+     "stem": "When you submit your essays, ...... you leave the room quietly, please?",
+     "opts": [
+      "shall",
+      "would",
+      "should",
+      "must"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       4,
+       84
+      ]
+     ],
+     "err": false,
+     "clue": "… you leave the room quietly, please?",
+     "why": "طلب بأدب: would.",
+     "mind": "الخروج بهدوء بعد التسليم: would you.",
+     "tr": "لما تسلمون مقالاتكم، ممكن تطلعون من الغرفة بهدوء؟",
+     "simple": "Would you + V1 = طلب. مثال: Would you wait outside, please?",
+     "wrong": {
+      "0": "shall مع I و we.",
+      "2": "should نصيحة.",
+      "3": "must أمر."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mr247",
+     "stem": "Alex, ………… you please help me with my homework?",
+     "opts": [
+      "shall",
+      "would",
+      "should",
+      "must"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       7,
+       70
+      ]
+     ],
+     "err": false,
+     "clue": "Alex … you please help me",
+     "why": "طلب بأدب: would.",
+     "mind": "الواجب وأليكس: Would you please help.",
+     "tr": "أليكس، ممكن تساعدني بواجبي؟",
+     "simple": "Would you please + V1. مثال: Would you please call me?",
+     "wrong": {
+      "0": "shall مع I و we.",
+      "2": "should نصيحة.",
+      "3": "must أمر."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mr287",
+     "stem": "I need to write this telephone number………….. you please pass me a pen?",
+     "opts": [
+      "shall",
+      "must",
+      "should",
+      "would"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       8,
+       70
+      ]
+     ],
+     "err": false,
+     "clue": "… you please pass me a pen?",
+     "why": "طلب بأدب: would.",
+     "mind": "القلم قريب منك؟ Would you pass.",
+     "tr": "أبي أكتب الرقم. ممكن تعطيني قلم؟",
+     "simple": "Would you please + V1. مثال: Would you pass the salt?",
+     "wrong": {
+      "0": "shall مع I و we.",
+      "1": "must أمر.",
+      "2": "should نصيحة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mr434",
+     "stem": "………… you please keep the noise down. I am trying to concentrate.",
+     "opts": [
+      "Shall",
+      "Would",
+      "Should",
+      "Must"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       12,
+       88
+      ]
+     ],
+     "err": false,
+     "clue": "… you please keep the noise down",
+     "why": "طلب بأدب: Would.",
+     "mind": "الهدوء عشان التركيز: Would you please.",
+     "tr": "ممكن توطون الصوت؟ أحاول أركز.",
+     "simple": "Would you please + V1. مثال: Would you please be quiet?",
+     "wrong": {
+      "0": "Shall مع I و we.",
+      "2": "Should نصيحة.",
+      "3": "Must أمر."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mr453",
+     "stem": "When you go to the bookstore today, ……….. you buy a notepad for me, please?",
+     "opts": [
+      "shall",
+      "would",
+      "should",
+      "must"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       13,
+       67
+      ]
+     ],
+     "err": false,
+     "clue": "… you buy a notepad for me, please?",
+     "why": "طلب بأدب: would.",
+     "mind": "الدفتر من المكتبة: would you buy.",
+     "tr": "لما تروح المكتبة اليوم، ممكن تشتري لي دفتر؟",
+     "simple": "Would you + V1 … please? مثال: Would you buy bread, please?",
+     "wrong": {
+      "0": "shall مع I و we.",
+      "2": "should نصيحة.",
+      "3": "must أمر."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mr520",
+     "stem": "Hey Dave ...................... you please turn down the TV? I'm trying to study.",
+     "opts": [
+      "shall",
+      "would",
+      "should",
+      "must"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       15,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "Hey Dave … turn down the TV?",
+     "why": "طلب بأدب: would.",
+     "mind": "ديف والتلفزيون العالي: would you turn down.",
+     "tr": "ديف، ممكن توطي التلفزيون؟ أحاول أذاكر.",
+     "simple": "Would you please + V1. مثال: Would you turn it off?",
+     "wrong": {
+      "0": "shall مع I و we.",
+      "2": "should نصيحة.",
+      "3": "must أمر."
+     },
+     "trick": "T1"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: Would you … please",
+   "qs": [
+    {
+     "id": "mr665",
+     "stem": "When you're finished reading the book,……....you lend it to my cousin, please?",
+     "opts": [
+      "shall",
+      "should",
+      "would",
+      "must"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       18,
+       88
+      ]
+     ],
+     "err": false,
+     "clue": "… you lend it to my cousin, please?",
+     "why": "طلب بأدب: would.",
+     "mind": "الكتاب يروح لولد عمي بأدب: would you lend.",
+     "tr": "لما تخلص الكتاب، ممكن تسلفه لولد عمي؟",
+     "simple": "Would you + V1 … please? مثال: Would you send it to me?",
+     "wrong": {
+      "0": "shall مع I و we.",
+      "1": "should نصيحة.",
+      "3": "must أمر."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mr692",
+     "stem": "When you go to the store, ……....…. You pick up a newspaper for me, please?",
+     "opts": [
+      "shall",
+      "would",
+      "should",
+      "must"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       19,
+       76
+      ]
+     ],
+     "err": false,
+     "clue": "… You pick up a newspaper for me, please?",
+     "why": "طلب بأدب: would.",
+     "mind": "الجريدة من المحل: would you pick up.",
+     "tr": "لما تروح المحل، ممكن تجيب لي جريدة؟",
+     "simple": "Would you + V1 … please? مثال: Would you pick me up?",
+     "wrong": {
+      "0": "shall مع I و we.",
+      "2": "should نصيحة.",
+      "3": "must أمر."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mr843",
+     "stem": "Excuse me, …... you please show me the way to the auditorium?",
+     "opts": [
+      "shall",
+      "should",
+      "would",
+      "must"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       23,
+       67
+      ]
+     ],
+     "err": false,
+     "clue": "Excuse me … show me the way",
+     "why": "طلب بأدب: would.",
+     "mind": "الطريق للمسرح سؤال لطيف: would you show.",
+     "tr": "لو سمحت، ممكن توريني طريق المسرح؟",
+     "simple": "Excuse me + Would you please + V1. مثال: Would you show me the room?",
+     "wrong": {
+      "0": "shall مع I و we.",
+      "1": "should نصيحة.",
+      "3": "must أمر."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mr979",
+     "stem": "When you register for your new course, ......... you ask the teacher if there is room for one more student, please?",
+     "opts": [
+      "shall",
+      "would",
+      "should",
+      "must"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       26,
+       83
+      ]
+     ],
+     "err": false,
+     "clue": "… you ask the teacher … please?",
+     "why": "طلب بأدب: would.",
+     "mind": "مكان زيادة بالكلاس طلب لطيف: would you ask.",
+     "tr": "لما تسجل، ممكن تسأل المعلم إذا فيه مكان لطالب زيادة؟",
+     "simple": "Would you + V1 … please? مثال: Would you ask him, please?",
+     "wrong": {
+      "0": "shall مع I و we.",
+      "2": "should نصيحة.",
+      "3": "must أمر."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mr1028",
+     "stem": "When you have answered the questions on page 104, …… you raise your hands, please?",
+     "opts": [
+      "must",
+      "shall",
+      "should",
+      "would"
+     ],
+     "ans": 3,
+     "count": 2,
+     "refs": [
+      [
+       27,
+       92
+      ],
+      [
+       29,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "… you raise your hands, please?",
+     "why": "طلب بأدب: would.",
+     "mind": "الصفحة 104 خلصت؟ ارفعوا يدكم بأدب: would you.",
+     "tr": "لما تجاوبون أسئلة صفحة 104، ممكن ترفعون يدكم؟",
+     "simple": "Would you + V1 … please? مثال: Would you sit down, please?",
+     "wrong": {
+      "0": "must أمر.",
+      "1": "shall مع I و we.",
+      "2": "should نصيحة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mr1246",
+     "stem": "Excuse me, ……….. you pass the butter, please?",
+     "opts": [
+      "would",
+      "should",
+      "shall",
+      "may"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       33,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "Excuse me … pass the butter, please?",
+     "why": "طلب بأدب: would.",
+     "mind": "الزبدة على الطاولة: would you pass.",
+     "tr": "لو سمحت، ممكن تعطيني الزبدة؟",
+     "simple": "Would you + V1 … please? مثال: Would you pass the bread?",
+     "wrong": {
+      "1": "should نصيحة.",
+      "2": "shall مع I و we.",
+      "3": "may مع I: May I؟ مو may you."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mr1516",
+     "stem": "I’m cold. …………..you close the window, please?",
+     "opts": [
+      "Would",
+      "Shall",
+      "Must",
+      "May"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       40,
+       77
+      ]
+     ],
+     "err": false,
+     "clue": "I'm cold … close the window, please?",
+     "why": "طلب بأدب: Would.",
+     "mind": "البرد يطلب: Would you close the window.",
+     "tr": "بردانة. ممكن تسكر الدريشة؟",
+     "simple": "Would you + V1 … please? مثال: Would you close the door?",
+     "wrong": {
+      "1": "Shall مع I و we.",
+      "2": "Must أمر.",
+      "3": "May مع I: May I؟"
+     },
+     "trick": "T1"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "دفعة 3: Would you like و shall",
+   "qs": [
+    {
+     "id": "mr53",
+     "stem": "Since you are home early, ……………… you like to watch a movie?",
+     "opts": [
+      "will",
+      "do",
+      "won't",
+      "would"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       2,
+       73
+      ]
+     ],
+     "err": false,
+     "clue": "… you like to watch a movie?",
+     "why": "عرض: would you like to.",
+     "mind": "رجعت بدري؟ الفيلم عرض: would you like.",
+     "tr": "بما إنك رجعت بدري، تحب نتفرج فيلم؟",
+     "simple": "Would you like to + V1 = عرض. مثال: Would you like to eat?",
+     "wrong": {
+      "0": "will you like غلط.",
+      "1": "do you like = تحب عمومًا، مو عرض.",
+      "2": "won't you like غلط."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "mr650",
+     "stem": "You always complain that biology is too difficult for you. ………you like to study something easier instead?",
+     "opts": [
+      "Wouldn't",
+      "Won't",
+      "Will",
+      "Do"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       18,
+       73
+      ]
+     ],
+     "err": false,
+     "clue": "… you like to study something easier",
+     "why": "عرض بنفي: Wouldn't you like.",
+     "mind": "الأحياء صعبة؟ Wouldn't you like شي أسهل.",
+     "tr": "دايم تشتكي إن الأحياء صعبة عليك. ما تحب تدرس شي أسهل؟",
+     "simple": "Wouldn't you like to = ما تحب؟ عرض لطيف. مثال: Wouldn't you like to rest?",
+     "wrong": {
+      "1": "Won't you like غلط.",
+      "2": "Will you like غلط.",
+      "3": "Do you like = تحب عمومًا."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "mr680",
+     "stem": "Since you don’t have any classes tomorrow,……......you like to have dinner with us tonight?",
+     "opts": [
+      "will",
+      "do",
+      "won’t",
+      "wouldn’t"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       19,
+       64
+      ]
+     ],
+     "err": false,
+     "clue": "… you like to have dinner with us",
+     "why": "عرض بنفي: wouldn't you like.",
+     "mind": "ما عندك كلاسات بكرة؟ العشا معنا: wouldn't you like.",
+     "tr": "بما إنه ما عندك كلاسات بكرة، ما تحب تتعشى معنا الليلة؟",
+     "simple": "wouldn't you like to + V1 = عرض. مثال: Wouldn't you like to stay?",
+     "wrong": {
+      "0": "will you like غلط.",
+      "1": "do you like = تحب عمومًا.",
+      "2": "won't you like غلط."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "mr1247",
+     "stem": "Since it’s raining outside, …….. you like to stay in and watch a movie?",
+     "opts": [
+      "do",
+      "will",
+      "might",
+      "would"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       33,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "Since it's raining … you like to stay in",
+     "why": "عرض: would you like.",
+     "mind": "المطر برا، والفيلم جوا: would you like.",
+     "tr": "بما إنها تمطر برا، تحب نجلس ونتفرج فيلم؟",
+     "simple": "Would you like to + V1. مثال: Would you like to come?",
+     "wrong": {
+      "0": "do you like = تحب عمومًا.",
+      "1": "will you like غلط.",
+      "2": "might you like غلط."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "mr1326",
+     "stem": "Fatima doesn't eat fish, so …………… we have chicken for lunch?",
+     "opts": [
+      "may",
+      "shall",
+      "would",
+      "have"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       35,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "… we have chicken for lunch?",
+     "why": "اقتراح مع we: shall.",
+     "mind": "فاطمة ما تاكل سمك، فالدجاج اقتراح: shall we.",
+     "tr": "فاطمة ما تاكل سمك. وش رايكم نتغدى دجاج؟",
+     "simple": "Shall we + V1? = وش رايكم؟ مثال: Shall we go now?",
+     "wrong": {
+      "0": "may we = نستأذن، مو اقتراح.",
+      "2": "would we غلط هنا.",
+      "3": "have ما تجي كذا."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "mr1684",
+     "stem": "Let’s eat, …………….we?",
+     "opts": [
+      "will",
+      "shall",
+      "would",
+      "should"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       44,
+       25
+      ]
+     ],
+     "err": false,
+     "clue": "Let's eat, ___ we?",
+     "why": "Let's بأول الجملة، وذيلها دايم shall we.",
+     "mind": "Let's وظلها shall we.",
+     "tr": "يلا ناكل، وش رايكم؟",
+     "simple": "Let's …, shall we? مثال: Let's go, shall we?",
+     "wrong": {
+      "0": "will we ما تجي مع Let's.",
+      "2": "would we ما تجي مع Let's.",
+      "3": "should we ما تجي مع Let's."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "mr158",
+     "stem": "Sara: Help! I lost my key and can't get into my house! Mona: Don't worry, I…………. send my son to help you.",
+     "opts": [
+      "have",
+      "will",
+      "should",
+      "would"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       5,
+       61
+      ]
+     ],
+     "err": false,
+     "clue": "Don't worry, I ___ send my son",
+     "why": "عرض مساعدة بلحظتها: will.",
+     "mind": "منى قررت تساعد بلحظتها: will send.",
+     "tr": "سارة: ألحقوني! ضيعت مفتاحي. منى: لا تشيلين هم، برسل ولدي يساعدك.",
+     "simple": "قرار سريع أو عرض بلحظته = will. مثال: I'll help you!",
+     "wrong": {
+      "0": "have ناقصة to.",
+      "2": "should نصيحة.",
+      "3": "would للطلب أو الخيال."
+     },
+     "trick": "N"
+    }
+   ]
+  }
+ ]
+}

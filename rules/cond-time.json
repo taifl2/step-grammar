@@ -190,7 +190,7 @@
      "err": false,
      "clue": "I'm going for a coffee",
      "why": "الجهة الثانية مستقبل. فبعد when: finish.",
-     "mind": "when + V1، وwill بالجهة الثانية.",
+     "mind": "الورقة تخلص أول، والقهوة بعدها: finish.",
      "tr": "لما أخلص كتابة هالورقة، بروح أشرب قهوة.",
      "simple": "when عن المستقبل تاخذ V1. مثال: When I finish, I'm going out.",
      "wrong": {
@@ -224,7 +224,7 @@
      "err": false,
      "clue": "will leave … when",
      "why": "الجهة الأولى will. فبعد when: finish.",
-     "mind": "when + V1، وwill بالجهة الثانية.",
+     "mind": "آخر ورقة تتسلم، والمعلمة تطلع: finish.",
      "tr": "المعلمة بتطلع من الفصل لما طالباتها يخلصون اختباراتهم.",
      "simple": "students جمع، فـ finish بدون s. مثال: We will go when they arrive.",
      "wrong": {
@@ -255,7 +255,7 @@
      "err": false,
      "clue": "they will go home",
      "why": "الجهة الثانية will. فبعد when: finish.",
-     "mind": "when + V1، وwill بالجهة الثانية.",
+     "mind": "آخر سؤال، وبعده البيت: when finish.",
      "tr": "لما الطلاب يخلصون اختبارهم، بيروحون البيت.",
      "simple": "when + V1 ، will. مثال: When I arrive, I will call.",
      "wrong": {
@@ -285,7 +285,7 @@
      "err": false,
      "clue": "the students will go",
      "why": "الجهة الثانية will. فبعد when: finish.",
-     "mind": "when + V1، وwill بالجهة الثانية.",
+     "mind": "الاختبارات تخلص، والصيف يبدأ: finish.",
      "tr": "لما يخلصون اختباراتهم، الطلاب بيروحون إجازة الصيف.",
      "simple": "when + V1 ، will. مثال: When school ends, we will travel.",
      "wrong": {
@@ -315,7 +315,7 @@
      "err": false,
      "clue": "we'll get",
      "why": "we'll = will. فبعد when: finish.",
-     "mind": "when + V1، وwill بالجهة الثانية.",
+     "mind": "التصحيح يخلص، والدرجات تجينا: finish.",
      "tr": "لما المعلمات يخلصون تصحيح الاختبارات، بناخذ درجاتنا.",
      "simple": "when + V1 ، will. مثال: When they finish, we'll leave.",
      "wrong": {
@@ -345,7 +345,7 @@
      "err": false,
      "clue": "the students will get",
      "why": "الجهة الثانية will. فبعد when: finish.",
-     "mind": "when + V1، وwill بالجهة الثانية.",
+     "mind": "المعلمين يخلصون أول، والدرجات بعدين: finish.",
      "tr": "لما المعلمين يخلصون تصحيح الاختبارات، الطلاب بياخذون درجاتهم.",
      "simple": "when + V1 ، will. مثال: When it stops, we will go.",
      "wrong": {
@@ -375,7 +375,7 @@
      "err": false,
      "clue": "I will go on holiday",
      "why": "الجهة الثانية will. فبعد when: ends.",
-     "mind": "when + V1، وwill بالجهة الثانية.",
+     "mind": "الترم يقفل بابه، والإجازة تفتح: ends.",
      "tr": "لما يخلص الترم، بروح إجازة.",
      "simple": "term مفرد، فـ ends بالـ s. مثال: When the class ends, I will rest.",
      "wrong": {
@@ -406,7 +406,7 @@
      "err": false,
      "clue": "we'll all go",
      "why": "we'll = will. فبعد when: arrive.",
-     "mind": "when + V1، وwill بالجهة الثانية.",
+     "mind": "الضيوف يوصلون، والحفلة تبدأ: arrive.",
      "tr": "لما يوصلون، بنروح كلنا سوا لحفلة نهاية السنة.",
      "simple": "when + V1 ، will. مثال: When they come, we'll eat.",
      "wrong": {
@@ -436,7 +436,7 @@
      "err": false,
      "clue": "he'll understand when",
      "why": "الجهة الأولى will. فبعد when: gets.",
-     "mind": "when + V1، وwill بالجهة الثانية.",
+     "mind": "الولد يكبر ويفهم: gets older.",
      "tr": "أدري إنها صعبة عليه الحين، بس بيفهم لما يكبر.",
      "simple": "he مفرد، فـ gets بالـ s. مثال: She'll see when she gets older.",
      "wrong": {
@@ -466,7 +466,7 @@
      "err": false,
      "clue": "I will give you another",
      "why": "الجهة الثانية will. فبعد when: complete.",
-     "mind": "when + V1، وwill بالجهة الثانية.",
+     "mind": "المهمة تخلص، والثانية تجيك: complete.",
      "tr": "علمني لما تخلص المهمة. بعطيك وحدة ثانية.",
      "simple": "when عن المستقبل تاخذ V1. مثال: Tell me when you finish.",
      "wrong": {
@@ -502,7 +502,7 @@
      "err": false,
      "clue": "Let me know when",
      "why": "أمر عن المستقبل. فبعد when: stop.",
-     "mind": "أمر + when + V1.",
+     "mind": "وقفتك عن القراءة هي العلامة: stop.",
      "tr": "علمني لما توقف قراءة. أبي أعرف كم تشتغل.",
      "simple": "الأمر مثل will. وبعد when يجي V1. مثال: Call me when you arrive.",
      "wrong": {
@@ -532,7 +532,7 @@
      "err": false,
      "clue": "Take a break when",
      "why": "أمر عن المستقبل. فبعد when: start.",
-     "mind": "أمر + when + V1.",
+     "mind": "التعب يبدأ؟ الاستراحة على طول: start.",
      "tr": "خذ استراحة لما تبدأ تحس بتعب من القراءة.",
      "simple": "الأمر مثل will، وبعد when يجي V1. مثال: Rest when you feel tired.",
      "wrong": {
@@ -562,7 +562,7 @@
      "err": false,
      "clue": "and I will bring you coffee",
      "why": "أمر وwill بالجهة الثانية. فبعد when: finish.",
-     "mind": "أمر + when + V1.",
+     "mind": "الصحن يفضى، والقهوة توصل: finish.",
      "tr": "علمني لما تخلص أكلك، وبجيب لك قهوة.",
      "simple": "when + V1 مع you بدون s. مثال: Tell me when you finish.",
      "wrong": {
@@ -592,7 +592,7 @@
      "err": false,
      "clue": "Let's go … when ___ writing",
      "why": "ما فيه فاعل بعد when. فالملف اختار finishing.",
-     "mind": "انتبهي: بعد when فيه فاعل؟",
+     "mind": "القهوة بعد الورقة. بس وين الفاعل؟",
      "tr": "خلنا نروح نشرب قهوة لما تخلص كتابة ورقتك.",
      "simple": "لو كانت when you ___ فالجواب finish.",
      "wrong": {
@@ -629,7 +629,7 @@
      "err": false,
      "clue": "I will not go … until",
      "why": "until مثل when. فبعدها V1: finish.",
-     "mind": "until = لين، وبعدها V1.",
+     "mind": "النوم مقفول لين آخر واجب: until finish.",
      "tr": "ما بنام لين أخلص كل واجباتي.",
      "simple": "until + V1 ، will. مثال: I won't leave until you come.",
      "wrong": {
@@ -659,7 +659,7 @@
      "err": false,
      "clue": "I will not go … until",
      "why": "until عن المستقبل. والخيار الصح have completed.",
-     "mind": "until + have + V3 = لين {أكون مخلصة|أكون مخلص}.",
+     "mind": "الإجازة مقفولة لين الشغل كله يخلص: have completed.",
      "tr": "ما بروح إجازة لين أخلص كل شغلي.",
      "simple": "بعد until يجي V1 أو have + V3. مثال: I won't sleep until I have finished.",
      "wrong": {
@@ -689,7 +689,7 @@
      "err": false,
      "clue": "I'll join you … as soon as",
      "why": "as soon as = أول ما. وبعدها V1: finish.",
-     "mind": "as soon as = when، وبعدها V1.",
+     "mind": "المكالمة تسكر، وأنا عندكم: as soon as finish.",
      "tr": "بجيكم للغدا أول ما أخلص المكالمة.",
      "simple": "as soon as + V1 ، will. مثال: I'll call as soon as I land.",
      "wrong": {
@@ -719,7 +719,7 @@
      "err": false,
      "clue": "I will call you before",
      "why": "before عن المستقبل. فبعدها V1: leave.",
-     "mind": "before مثل when، وبعدها V1.",
+     "mind": "المكالمة قبل الباب: before leave.",
      "tr": "بتصل عليك قبل ما أطلع من البيت، عشان تعرف إني جاية.",
      "simple": "before + V1 ، will. مثال: I will eat before I go.",
      "wrong": {

@@ -35,7 +35,7 @@
     ]
    ],
    "ex": "If you <b class=\"v\">heat</b> ice, it <b class=\"v\">melts</b>.",
-   "ar": "إذا سخنتي الثلج، يذوب. كل مرة.",
+   "ar": "إذا {سخنتي|سخنت} الثلج، يذوب. كل مرة.",
    "check": {
     "q": "If water reaches 100°C, it ____.",
     "opts": [
@@ -201,7 +201,7 @@
      "err": false,
      "clue": "If I have … always",
      "why": "always تقول عادة. والعادة V1: share.",
-     "mind": "always = عادة = V1 بدون will.",
+     "mind": "السناكات دايم تتقسم، والدايم ما يحتاج will.",
      "tr": "إذا معي سناكات، دايم أقسمها مع صحباتي.",
      "simple": "if + V1 وبعدها always، فالجهة الثانية V1. مثال: If I have time, I always read.",
      "wrong": {
@@ -231,7 +231,7 @@
      "err": false,
      "clue": "If I have … always",
      "why": "always = عادة. فالجواب lend.",
-     "mind": "always = V1.",
+     "mind": "الأقلام الزايدة دايم تنسلف: عادة = lend.",
      "tr": "إذا عندي أقلام زيادة، دايم أسلفها للطلاب.",
      "simple": "عادة تتكرر، فالجهتين V1. مثال: If it rains, I always stay home.",
      "wrong": {
@@ -261,7 +261,7 @@
      "err": false,
      "clue": "If I take notes … always",
      "why": "always = عادة. فالجواب share.",
-     "mind": "always تقفل الباب على will.",
+     "mind": "ملاحظات الكلاس دايم تنشارك: always = share.",
      "tr": "إذا كتبت ملاحظات في الكلاس، دايم أشاركها مع الطلاب.",
      "simple": "if + V1 مع always = V1. مثال: If I cook, I always share.",
      "wrong": {
@@ -291,7 +291,7 @@
      "err": false,
      "clue": "Everybody knows that",
      "why": "حقيقة يعرفها الكل. فالجواب get.",
-     "mind": "Everybody knows = حقيقة = V1.",
+     "mind": "الأكل السريع يسمن، والكل يدري: حقيقة = get.",
      "tr": "إذا أكلت أكل سريع كثير، تسمن. الكل يعرف هذا.",
      "simple": "الحقيقة العامة: V1 مع V1. مثال: If you heat ice, it melts.",
      "wrong": {
@@ -321,7 +321,7 @@
      "err": false,
      "clue": "If Sarah has free time",
      "why": "عادة عندها: إذا فضت، تتفرج. watches.",
-     "mind": "Sarah مفرد = watches بالـ s.",
+     "mind": "سارة ونتفلكس كل ما فضت: عادة، فـ watches.",
      "tr": "إذا سارة فاضية، تتفرج برامجها المفضلة في نتفلكس.",
      "simple": "عادة، فالجهتين V1. والفاعل مفرد: watches. مثال: If he is hungry, he eats.",
      "wrong": {
@@ -351,7 +351,7 @@
      "err": false,
      "clue": "If Mark has … shares",
      "why": "عادة عند مارك: إذا عنده، يعطي. shares.",
-     "mind": "Mark مفرد = shares.",
+     "mind": "ملابس مارك الزايدة تروح للفقراء كل مرة: shares.",
      "tr": "إذا عند مارك ملابس زيادة، يعطيها الفقراء.",
      "simple": "عادة، فالجهتين V1. والفاعل مفرد. مثال: If she has money, she gives it.",
      "wrong": {
@@ -381,7 +381,7 @@
      "err": false,
      "clue": "If Steve wakes up before 6",
      "why": "عادة عند ستيف. فالجهتين V1: goes.",
-     "mind": "wakes و goes = نفس الزمن.",
+     "mind": "ستيف وركضه قبل ست: روتين = goes.",
      "tr": "إذا ستيف صحي قبل ست الصبح، يطلع يركض.",
      "simple": "عادة، فالجهة الثانية V1. مثال: If he finishes early, he goes home.",
      "wrong": {
@@ -411,7 +411,7 @@
      "err": false,
      "clue": "When … they pass",
      "why": "الجهة الثانية pass، يعني حقيقة. فالفراغ study.",
-     "mind": "V1 مع V1 = شي يصير كل مرة.",
+     "mind": "الطالب يذاكر فينجح. كل ترم نفس القصة: V1.",
      "tr": "لما الطلاب يذاكرون زين، ينجحون في اختباراتهم.",
      "simple": "الجهتين مضارع بسيط لأنها حقيقة. مثال: When I sleep late, I feel tired.",
      "wrong": {

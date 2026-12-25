@@ -41,7 +41,7 @@
     "were + ing مع you و we و they."
    ],
    "ex": "I <b class=\"v\">was reading</b>. They <b class=\"v\">were reading</b>. <b class=\"v\">Were</b> you <b class=\"v\">reading</b>?",
-   "ar": "كنت أقرأ. كانوا يقرون. كنت تقرأ؟",
+   "ar": "كنت أقرأ. كانوا يقرون. {كنتي تقرين|كنت تقرأ}؟",
    "check": {
     "q": "The children ____ in the garden.",
     "opts": [

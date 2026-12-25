@@ -1,0 +1,438 @@
+{
+ "slug": "modal-can",
+ "title": "القدرة",
+ "en": "Ability",
+ "family": "الأفعال الناقصة",
+ "stats": {
+  "total": 8,
+  "unique": 8,
+  "models": 6
+ },
+ "lesson": [
+  {
+   "t": "كيف أفكر",
+   "lines": [
+    "قدرة الحين؟ can. قدرة عامة بالماضي؟ could.",
+    "بعد have / has / will؟ be able to.",
+    "بعد الفعل الناقص الفعل الأصلي: بدون to وبدون ing.",
+    "الاستثناء: ought to و have to و be able to."
+   ],
+   "pairs": [
+    [
+     "can",
+     "أقدر الحين"
+    ],
+    [
+     "could",
+     "كنت أقدر (عمومًا)"
+    ],
+    [
+     "was able to",
+     "قدرت بموقف واحد"
+    ],
+    [
+     "have been able to",
+     "قدرت لين الحين"
+    ]
+   ],
+   "ex": "I <b class=\"v\">can</b> swim.",
+   "ar": "أقدر أسبح.",
+   "check": {
+    "q": "When she was young, she ____ run fast.",
+    "opts": [
+     "can",
+     "could",
+     "is able",
+     "has been able"
+    ],
+    "ans": 1,
+    "why": "قدرة عامة بالماضي: could."
+   }
+  },
+  {
+   "t": "can و could",
+   "lines": [
+    "can + V1 للحين. could + V1 للماضي.",
+    "couldn't = ما قدرت."
+   ],
+   "ex": "{Name} <b class=\"v\">could</b> read at four.",
+   "ar": "{name} {كانت تقدر تقرا|كان يقدر يقرا} وعمر{ها|ه} أربع.",
+   "check": {
+    "q": "I ____ find my keys yesterday.",
+    "opts": [
+     "can't",
+     "couldn't",
+     "won't",
+     "am not able"
+    ],
+    "ans": 1,
+    "why": "ماضي: couldn't."
+   }
+  },
+  {
+   "t": "be able to",
+   "lines": [
+    "بعد have أو has أو will ما يجي can.",
+    "نقول been able to، أو will be able to."
+   ],
+   "chips": [
+    "have never been able to",
+    "hasn't been able to",
+    "will be able to"
+   ],
+   "ex": "I <b class=\"v\">have never been able to</b> sing.",
+   "ar": "عمري ما قدرت أغني.",
+   "check": {
+    "q": "She hasn't ____ sleep well lately.",
+    "opts": [
+     "could",
+     "been able to",
+     "can",
+     "able"
+    ],
+    "ans": 1,
+    "why": "بعد hasn't: been able to."
+   }
+  },
+  {
+   "t": "الفخ",
+   "lines": [
+    "نجاح بموقف واحد بالماضي؟ was able to، مو could.",
+    "بس النفي couldn't يمشي بالحالتين."
+   ],
+   "pairs": [
+    [
+     "I could swim as a child",
+     "قدرة عامة"
+    ],
+    [
+     "I was able to finish on time",
+     "نجاح بموقف واحد"
+    ]
+   ],
+   "ex": "Luckily, I <b class=\"v\">was able to</b> catch the bus.",
+   "ar": "الحمدلله قدرت ألحق الباص.",
+   "check": {
+    "q": "The test was hard, but I ____ pass it.",
+    "opts": [
+     "could",
+     "was able to",
+     "can",
+     "am able to"
+    ],
+    "ans": 1,
+    "why": "نجاح بموقف واحد: was able to."
+   }
+  }
+ ],
+ "review": {
+  "rule": "قدرة: الحين، أو الماضي، أو لين الحين.",
+  "think": "كيف أفكر: الحين ولا ماضي؟ ← قبلها have أو has؟ ← been able to.",
+  "formula": "<b class=\"v\">can / could</b> + V1 · <b class=\"v\">been able to</b> + V1",
+  "see": [
+   [
+    "have never / hasn't ___",
+    "been able to",
+    "3/3"
+   ],
+   [
+    "ماضي + نجح بموقف (fortunately)",
+    "was able to",
+    "2/2"
+   ],
+   [
+    "When I was … / ما قدرت",
+    "could / couldn't",
+    "2/2"
+   ]
+  ],
+  "traps": [
+   [
+    "I have never could",
+    "I have never been able to"
+   ],
+   [
+    "She hasn't been able find",
+    "been able to find"
+   ],
+   [
+    "Fortunately, I could finish (مرة وحدة)",
+    "I was able to finish"
+   ]
+  ],
+  "mind": "can ما تدخل بعد have. been able to هي البديل."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "have never / hasn't ← been able to",
+   "how": "قبل الفراغ have أو has؟ اختاري been able to، مو could.",
+   "test": "جربته على 3 أسئلة. نجح في 3.",
+   "except": []
+  },
+  {
+   "key": "T2",
+   "name": "موقف واحد بالماضي ← was able to",
+   "how": "قدرت أو ما قدرت بموقف محدد؟ was أو wasn't able to.",
+   "test": "جربته على سؤالين. نجح في 2.",
+   "except": []
+  },
+  {
+   "key": "T3",
+   "name": "قدرة بالماضي ← could",
+   "how": "قدرة عامة بالماضي، أو ما قدرت؟ could أو couldn't.",
+   "test": "جربته على سؤالين. نجح في 2.",
+   "except": []
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: can و could و be able to",
+   "qs": [
+    {
+     "id": "ma804",
+     "stem": "When I was 25 years old, I ............... lift 30 kilograms with one hand.",
+     "opts": [
+      "should",
+      "could",
+      "may",
+      "can"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       22,
+       68
+      ]
+     ],
+     "err": false,
+     "clue": "When I was 25 years old",
+     "why": "قدرة بالماضي: could.",
+     "mind": "الـ 30 كيلو أيام الشباب: could lift.",
+     "tr": "لما كان عمري 25، كنت أقدر أرفع 30 كيلو بيد وحدة.",
+     "simple": "قدرة عامة بالماضي = could + V1. مثال: I could swim when I was five.",
+     "wrong": {
+      "0": "should نصيحة.",
+      "2": "may احتمال.",
+      "3": "can للحين، والجملة ماضي."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "ma1641",
+     "stem": "I wanted to bake my dad his favorite cake but ……………. find the recipe.",
+     "opts": [
+      "can’t",
+      "couldn’t",
+      "wasn’t able",
+      "am not able"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       43,
+       82
+      ]
+     ],
+     "err": false,
+     "clue": "I wanted to bake",
+     "why": "ما قدرت ألقى الوصفة: couldn't.",
+     "mind": "الوصفة ضاعت، والكيكة ما انسوت: couldn't find.",
+     "tr": "كنت أبي أسوي لأبوي كيكته المفضلة، بس ما قدرت ألقى الوصفة.",
+     "simple": "couldn't + V1 = ما قدرت. مثال: I couldn't open it.",
+     "wrong": {
+      "0": "can't للحين.",
+      "2": "wasn't able ناقصة to.",
+      "3": "am not able ناقصة to وللحين."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "ma962",
+     "stem": "Hannah ........... to write a good paper until her second year at university.",
+     "opts": [
+      "wasn't able to",
+      "isn't able to",
+      "will not",
+      "can not"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       26,
+       66
+      ]
+     ],
+     "err": false,
+     "clue": "until her second year",
+     "why": "ما قدرت بالماضي: wasn't able to.",
+     "mind": "الورقة الحلوة جت بسنتها الثانية: wasn't able to.",
+     "tr": "هانا ما قدرت تكتب ورقة زينة لين سنتها الثانية بالجامعة.",
+     "simple": "wasn't able to + V1 = ما قدرت. مثال: He wasn't able to come.",
+     "wrong": {
+      "1": "isn't able to للحين.",
+      "2": "will not مستقبل.",
+      "3": "can not للحين، وما تجي قبل to."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ma1592",
+     "stem": "I started writing my paper the night before the submission, but fortunately I………….. finish it on time.",
+     "opts": [
+      "can",
+      "could",
+      "am able to",
+      "was able to"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       42,
+       73
+      ]
+     ],
+     "err": false,
+     "clue": "but fortunately … on time",
+     "why": "نجحت بموقف واحد بالماضي: was able to.",
+     "mind": "الليلة الأخيرة نجحت: was able to finish.",
+     "tr": "بديت أكتب ورقتي الليلة اللي قبل التسليم، بس الحمدلله قدرت أخلصها بوقتها.",
+     "simple": "نجاح بموقف محدد بالماضي = was able to. مثال: I was able to catch the bus.",
+     "wrong": {
+      "0": "can للحين.",
+      "1": "could للقدرة العامة، مو موقف واحد.",
+      "2": "am able to للحين."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "ma1169",
+     "stem": "I have never ..................... run a full marathon.",
+     "opts": [
+      "could",
+      "could to",
+      "been able to",
+      "been able"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       31,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "I have never ___",
+     "why": "have never = تام، ما يجي could: been able to.",
+     "mind": "الماراثون ما خلصته أبد: been able to.",
+     "tr": "عمري ما قدرت أركض ماراثون كامل.",
+     "simple": "have + been able to + V1. مثال: I have never been able to dance.",
+     "wrong": {
+      "0": "could ما تجي بعد have.",
+      "1": "could to غلط.",
+      "3": "been able ناقصة to."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ma1472",
+     "stem": "Diana has never ........... learn a foreign language, but I think it's just because she hasn't really tried.",
+     "opts": [
+      "could",
+      "able to",
+      "been able to",
+      "been"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       39,
+       73
+      ]
+     ],
+     "err": false,
+     "clue": "Diana has never ___",
+     "why": "has never = تام: been able to.",
+     "mind": "اللغة الأجنبية ما مسكتها ديانا: been able to.",
+     "tr": "ديانا عمرها ما قدرت تتعلم لغة أجنبية، بس أظن لأنها ما حاولت صدق.",
+     "simple": "has + been able to + V1. مثال: She has never been able to cook.",
+     "wrong": {
+      "0": "could ما تجي بعد has.",
+      "1": "able to ناقصة been.",
+      "3": "been ناقصة able to."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ma1639",
+     "stem": "Diana lost her job a year ago, and hasn’t ……………….. find a new one.",
+     "opts": [
+      "been able to",
+      "could able to",
+      "been able",
+      "could able"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       43,
+       80
+      ]
+     ],
+     "err": false,
+     "clue": "hasn't ___ find",
+     "why": "hasn't = تام: been able to.",
+     "mind": "سنة بدون شغل: hasn't been able to.",
+     "tr": "ديانا خسرت شغلها من سنة، وما قدرت تلقى غيره.",
+     "simple": "hasn't + been able to + V1. مثال: He hasn't been able to sleep.",
+     "wrong": {
+      "1": "could able to غلط.",
+      "2": "been able ناقصة to.",
+      "3": "could able غلط."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "ma1184",
+     "stem": "There's something wrong with the window. It just ................. open.",
+     "opts": [
+      "can't",
+      "couldn't",
+      "won't",
+      "wouldn't"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       31,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "It just ___ open",
+     "why": "الدريشة ما تنفتح الحين: can't.",
+     "mind": "الدريشة معاندة الحين: can't open.",
+     "tr": "فيه شي خربان بالدريشة. ما تنفتح أبد.",
+     "simple": "can't + V1 = ما تقدر الحين. مثال: The door can't close.",
+     "wrong": {
+      "1": "couldn't للماضي، والجملة الحين.",
+      "2": "won't بعد تمشي: يعني الدريشة رافضة تنفتح.",
+      "3": "wouldn't للماضي."
+     },
+     "trick": "N",
+     "doubt": "إجابة الملف can't. بس won't open أشهر للأشياء اللي ما تشتغل. مثال: The door won't open. الثنتين صح، والفرق بسيط."
+    }
+   ]
+  }
+ ]
+}

@@ -131,7 +131,7 @@
     ]
    ],
    "ex": "If I <b class=\"v\">had saved</b> money, I <b class=\"v\">would be</b> rich <b class=\"k\">now</b>.",
-   "ar": "لو وفرت فلوس قبل، كان أنا غني الحين.",
+   "ar": "لو وفرت فلوس قبل، {كنت غنية|كنت غني} الحين.",
    "check": {
     "q": "If I hadn't eaten so much, I ____ sick now.",
     "opts": [
@@ -243,7 +243,7 @@
      "err": false,
      "clue": "he would have received",
      "why": "would have بالثانية. فبعد if: had performed.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "الترقية فاتت تيم بسبب شغله: had performed.",
      "tr": "لو تيم اشتغل أحسن، كان أخذ ترقية.",
      "simple": "would have ← if + had + V3. مثال: If I had tried, I would have won.",
      "wrong": {
@@ -273,7 +273,7 @@
      "err": false,
      "clue": "I wouldn't have bought",
      "why": "would have بالجهة الأولى. فبعد if: had known.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "السيارة انشرت، والمعلومة جات متأخرة: had known.",
      "tr": "ما كان اشتريت سيارة صينية لو كنت أدري إنها مو موثوقة.",
      "simple": "if بالآخر، نفس القاعدة. مثال: I wouldn't have gone if I had known.",
      "wrong": {
@@ -303,7 +303,7 @@
      "err": false,
      "clue": "she would have asked",
      "why": "would have بالثانية. فبعد if: had known.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "كتب كيت قريبة، بس جيني ما درت: had known.",
      "tr": "لو جيني دارية إن صاحبتها كيت معها في الكورس، كان طلبت تستلف كتبها.",
      "simple": "would have ← had + V3. مثال: If I had known, I would have called.",
      "wrong": {
@@ -333,7 +333,7 @@
      "err": false,
      "clue": "you wouldn't have lost",
      "why": "would have بالثانية. فبعد if: had submitted.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "المقال تأخر، والدرجات راحت: had submitted.",
      "tr": "لو سلمت مقالك بوقته، ما كان نقصت عليك درجات.",
      "simple": "would have ← had + V3. مثال: If you had come, you wouldn't have missed it.",
      "wrong": {
@@ -363,7 +363,7 @@
      "err": false,
      "clue": "he wouldn't have failed",
      "why": "would have بالثانية. فبعد if: had submitted.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "بحث ويل تأخر، والمادة راحت: had submitted.",
      "tr": "لو ويل سلم بحثه بوقته، ما كان رسب بالمادة.",
      "simple": "would have ← had + V3. مثال: If he had studied, he wouldn't have failed.",
      "wrong": {
@@ -393,7 +393,7 @@
      "err": false,
      "clue": "he would have prepared",
      "why": "would have بالثانية. فبعد if: had known.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "صعوبة الاختبار انكشفت متأخر: had known.",
      "tr": "لو جورج كان داري قد إيش الاختبار صعب، كان استعد أحسن.",
      "simple": "would have ← had + V3. مثال: If she had known, she would have come.",
      "wrong": {
@@ -427,7 +427,7 @@
      "err": false,
      "clue": "he would have passed",
      "why": "would have بالثانية. فبعد if: had worked.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "الاجتهاد الناقص خلّى النجاح يفوت: had worked.",
      "tr": "لو اجتهد أكثر، كان نجح في اختباراته.",
      "simple": "would have ← had + V3. مثال: If I had run, I would have caught it.",
      "wrong": {
@@ -457,7 +457,7 @@
      "err": false,
      "clue": "I would have enrolled … years ago",
      "why": "would have وyears ago. فبعد if: had known.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "سنين ضاعت قبل مستر تايلور: had known.",
      "tr": "لو كنت أدري قد إيش مستر تايلور معلم زين، كان سجلت عنده من سنين.",
      "simple": "would have ← had + V3. مثال: If I had known, I would have joined.",
      "wrong": {
@@ -487,7 +487,7 @@
      "err": false,
      "clue": "she would not have missed",
      "why": "would have بالثانية. فبعد if: had arrived.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "المحاضرة الأولى فاتت سارة: had arrived.",
      "tr": "لو سارة وصلت بدري، ما كان فاتتها أول محاضرة.",
      "simple": "would have ← had + V3. مثال: If he had left early, he wouldn't have been late.",
      "wrong": {
@@ -517,7 +517,7 @@
      "err": false,
      "clue": "her lecture would have been",
      "why": "would have بالثانية. فبعد if: had prepared.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "محاضرة نورة كانت بتكون أحلى: had prepared.",
      "tr": "لو مسز نورة حضرت أكثر، كانت محاضرتها أحسن بكثير.",
      "simple": "would have ← had + V3. مثال: If I had practiced, it would have been better.",
      "wrong": {
@@ -553,7 +553,7 @@
      "err": false,
      "clue": "I would have visited",
      "why": "would have بالثانية. فبعد if: had had.",
-     "mind": "had had مو غلطة. هذا had + V3 لفعل have.",
+     "mind": "أكسفورد فاتت لأن الوقت ما كفى: had had.",
      "tr": "لو كان عندي وقت كافي، كان زرت أكسفورد.",
      "simple": "had had صح: had الأولى مساعد، والثانية الفعل. مثال: If I had had money, I would have bought it.",
      "wrong": {
@@ -583,7 +583,7 @@
      "err": false,
      "clue": "we could have treated",
      "why": "could have بالثانية. فبعد if: had had.",
-     "mind": "had had مو غلطة. هذا had + V3 لفعل have.",
+     "mind": "المرضى ما تعالجوا، الدكاترة قليلين: had had.",
      "tr": "لو كان عندنا دكاترة أكثر، كان عالجنا كل المرضى.",
      "simple": "could have = would have + قدرة. مثال: If we had had time, we could have won.",
      "wrong": {
@@ -613,7 +613,7 @@
      "err": false,
      "clue": "we would have learned",
      "why": "would have بالثانية. فبعد if: had had.",
-     "mind": "had had مو غلطة. هذا had + V3 لفعل have.",
+     "mind": "المعلمين الأحسن ما كانوا موجودين: had had.",
      "tr": "لو كان عندنا معلمين أحسن، كان تعلمنا أكثر.",
      "simple": "had + had = ماضي تام من have. مثال: If she had had help, she would have finished.",
      "wrong": {
@@ -643,7 +643,7 @@
      "err": false,
      "clue": "they would have built",
      "why": "would have بالثانية. فبعد if: had had.",
-     "mind": "had had مو غلطة. هذا had + V3 لفعل have.",
+     "mind": "الفلل الحديثة ما انبنت، الفلوس ناقصة: had had.",
      "tr": "لو كان عندهم فلوس كفاية، كان بنوا فلل حديثة.",
      "simple": "had had = had + V3. مثال: If I had had a map, I would have found it.",
      "wrong": {
@@ -673,7 +673,7 @@
      "err": false,
      "clue": "they would have been",
      "why": "would have بالثانية. فبعد if: had had.",
-     "mind": "had had مو غلطة. هذا had + V3 لفعل have.",
+     "mind": "كثرة الطلاب شغلتهم: had had fewer.",
      "tr": "لو كان عندهم طلاب أقل، كان انشغلوا أقل بكثير.",
      "simple": "had had = had + V3. مثال: If he had had time, he would have come.",
      "wrong": {
@@ -703,7 +703,7 @@
      "err": false,
      "clue": "might have accepted … yesterday",
      "why": "might have بالأولى وyesterday. فبعد if: had asked.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "المقال المتأخر وأمس اللي فات: had asked.",
      "tr": "كان ممكن المعلم يقبل مقالي المتأخر لو طلبته أمس.",
      "simple": "might have مثل would have، بس مع احتمال. مثال: He might have come if I had asked.",
      "wrong": {
@@ -733,7 +733,7 @@
      "err": false,
      "clue": "we would have seen … this morning",
      "why": "would have وthis morning خلص. فبعد if: had woken up.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "الشروق راح وعلي نايم: had woken up.",
      "tr": "لو علي صحي بدري، كان شفنا الشروق الحلو الصبح.",
      "simple": "this morning خلص، فهذا ندم. مثال: If I had woken up, I would have seen it.",
      "wrong": {
@@ -763,7 +763,7 @@
      "err": false,
      "clue": "I would have received",
      "why": "would have بالأولى. فبعد if: had reached.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "المكافأة طارت، والهدف ما توصل: had reached.",
      "tr": "كان أخذت مكافأة لو وصلت هدف المبيعات.",
      "simple": "would have ← had + V3. مثال: I would have won if I had tried.",
      "wrong": {
@@ -793,7 +793,7 @@
      "err": false,
      "clue": "they would have been able",
      "why": "would have بالثانية. فبعد if: had ended.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "العاصفة ما وقفت، والسفر وقف: had ended.",
      "tr": "لو العاصفة خلصت، كان قدروا يسافرون.",
      "simple": "would have ← had + V3. مثال: If it had stopped, we would have gone.",
      "wrong": {
@@ -829,7 +829,7 @@
      "err": false,
      "clue": "If … had had more time",
      "why": "had had = had + V3. فالثانية would have planned.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "وقت مسز سميث كان ناقص، والدروس تأثرت: would.",
      "tr": "لو مسز سميث كان عندها وقت أكثر، كان خططت دروسها أحسن.",
      "simple": "had + V3 ← would have. مثال: If he had had time, he would have come.",
      "wrong": {
@@ -859,7 +859,7 @@
      "err": false,
      "clue": "If I had been",
      "why": "had been = had + V3. فالثانية would have graduated.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "الجدية فاتت، والتخرج فات معها: would have graduated.",
      "tr": "لو كنت طالب جاد، كان تخرجت من الجامعة.",
      "simple": "had + V3 ← would have + V3. مثال: If I had studied, I would have passed.",
      "wrong": {
@@ -889,7 +889,7 @@
      "err": false,
      "clue": "If I had known",
      "why": "had known. فالثانية would have prepared.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "الاستعداد فات قبل الاختبار: would have prepared.",
      "tr": "لو كنت أدري قد إيش الاختبار صعب، كان استعديت أحسن بكثير.",
      "simple": "had + V3 ← would have + V3. مثال: If I had known, I would have come.",
      "wrong": {
@@ -923,7 +923,7 @@
      "err": false,
      "clue": "If you had turned up",
      "why": "had turned. فالثانية would have heard.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "الصوت كان واطي، والتلفزيون ما انسمع: would have heard.",
      "tr": "لو علّيت الصوت، كان سمعت التلفزيون أحسن.",
      "simple": "had + V3 ← would have + V3. مثال: If you had called, I would have answered.",
      "wrong": {
@@ -954,7 +954,7 @@
      "err": false,
      "clue": "If Chris had wanted … he would",
      "why": "would موجودة. يكمل have responded.",
-     "mind": "would + فراغ؟ كمّلي have + V3.",
+     "mind": "رد كريس ما وصل: would have responded.",
      "tr": "لو كريس كان يبي يروح الرحلة، كان رد عليك.",
      "simple": "would + have + V3. مثال: She would have called if she had known.",
      "wrong": {
@@ -992,7 +992,7 @@
      "err": false,
      "clue": "If Cathy had not spent",
      "why": "had not spent. فالثانية wouldn't have had.",
-     "mind": "had + V3 بجهة if، وwould have بالثانية.",
+     "mind": "كاثي صرفت كل شي، فاستلفت: wouldn't have had.",
      "tr": "لو كاثي ما صرفت كل فلوسها، ما كان احتاجت تستلف مني 20 دولار.",
      "simple": "had + V3 ← wouldn't have + V3. مثال: If I hadn't lost it, I wouldn't have cried.",
      "wrong": {
@@ -1022,7 +1022,7 @@
      "err": false,
      "clue": "I wouldn't … If I had known",
      "why": "wouldn't موجودة. يكمل have come.",
-     "mind": "would + فراغ؟ كمّلي have + V3.",
+     "mind": "لو دريت إنك هنا، ما جيت: have come.",
      "tr": "لو كنت أدري إنك بتكون هنا، ما كان جيت.",
      "simple": "would + have + V3. مثال: I wouldn't have gone if I had known.",
      "wrong": {
@@ -1052,7 +1052,7 @@
      "err": false,
      "clue": "If I had known … have gone",
      "why": "had known، والفراغ قبل have. could.",
-     "mind": "___ have + V3؟ اختاري would أو could.",
+     "mind": "الغدا اللي فات لأني ما دريت: could have.",
      "tr": "ما دريت إنك بالمدينة. لو دريت، كان طلعنا نتغدى.",
      "simple": "could have = would have + قدرة. مثال: If I had known, we could have met.",
      "wrong": {
@@ -1082,7 +1082,7 @@
      "err": false,
      "clue": "If I'd been offered",
      "why": "I'd been = I had been. والفراغ قبل have: would.",
-     "mind": "I'd + V3 = I had. I'd + V1 = I would.",
+     "mind": "الوظيفة ما انعرضت، فما انقبلت: would.",
      "tr": "لو انعرض علي الشغل، كان قبلته.",
      "simple": "I'd هنا = I had، لأن بعدها been. مثال: If I'd known, I would have come.",
      "wrong": {
@@ -1112,7 +1112,7 @@
      "err": false,
      "clue": "I … said something",
      "why": "said = V3. فالنمط: had been ثم would have.",
-     "mind": "فراغين؟ ركبي النمط كامل.",
+     "mind": "المدير ما سمع مني، لأني ما كنت هناك.",
      "tr": "لو كنت هناك، كان قلت شي للمدير.",
      "simple": "فراغين: had + V3 ثم would have + V3. مثال: If I had been there, I would have helped.",
      "wrong": {
@@ -1142,7 +1142,7 @@
      "err": false,
      "clue": "Eric … half an hour in the shower",
      "why": "ندم على الماضي: wouldn't have missed … hadn't spent.",
-     "mind": "دوري الخيار اللي فيه would have و had مع بعض.",
+     "mind": "نص ساعة شاور = طيارة فاتت.",
      "tr": "إيرك ما كان فاتته الطيارة لو ما قعد نص ساعة في الشاور.",
      "simple": "النتيجة would have، والشرط had + V3. مثال: I wouldn't have been late if I hadn't slept.",
      "wrong": {
@@ -1178,7 +1178,7 @@
      "err": false,
      "clue": "I'd never have met … ___ to California",
      "why": "had we not moved = If we hadn't moved.",
-     "mind": "Had + فاعل بأول الجملة = If بدون if.",
+     "mind": "كاليفورنيا جمعته بزوجته: Had we not moved.",
      "tr": "كنت أقول لأهلي: لو ما انتقلنا لكاليفورنيا، ما كان قابلت زوجتي.",
      "simple": "Had + فاعل + not + V3 = If + فاعل + hadn't + V3. مثال: Had I known, I would have come.",
      "wrong": {
@@ -1208,7 +1208,7 @@
      "err": false,
      "clue": "would be able … now",
      "why": "now، والشراء صار قبل. had purchased.",
-     "mind": "الشراء خلص قبل = had + V3، والنتيجة now = would.",
+     "mind": "الضمان يوم الشراء يصلح الحين: had purchased.",
      "tr": "لو اشتروها بضمان، كان قدروا يصلحونها الحين.",
      "simple": "شرط مختلط: السبب ماضي (الشراء)، والنتيجة الحين. مثال: If I had saved, I would be rich now.",
      "wrong": {
@@ -1239,7 +1239,7 @@
      "err": false,
      "clue": "If I hadn't worked … now",
      "why": "now يقول النتيجة الحين. فالجواب wouldn't have.",
-     "mind": "now؟ النتيجة would + V1، حتى لو السبب ماضي.",
+     "mind": "الشغل القديم جاب السيارة اللي الحين: wouldn't have.",
      "tr": "لو ما اشتغلت بجد، ما كان عندي سيارة جديدة الحين.",
      "simple": "شرط مختلط: السبب ماضي، والنتيجة الحين. مثال: If I had slept, I wouldn't be tired now.",
      "wrong": {
@@ -1270,7 +1270,7 @@
      "err": false,
      "clue": "like I told you ages ago … wouldn't be",
      "why": "ages ago ماضي، والنتيجة الحين. had paid أقوى.",
-     "mind": "ages ago = الدفع كان المفروض قبل = had paid.",
+     "mind": "المخالفات القديمة ومشكلة الحين: had paid.",
      "tr": "لو دفعت مخالفاتك مثل ما قلت لك من زمان، ما كنت بمشكلة الحين.",
      "simple": "شرط مختلط: had + V3 ثم would + V1. مثال: If you had listened, you wouldn't be lost now.",
      "wrong": {

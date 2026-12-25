@@ -2220,12 +2220,13 @@
    "key": "T1",
    "name": "كلمة وقت منتهي ← V2",
    "how": "دوري yesterday / last / ago / when I was. لقيتيها؟ اختاري V2.",
-   "test": "جربته على 36 سؤال في الملف فيها كلمة وقت منتهي (32 أزمنة + 4 فيها قاعدتين). نجح في 30.",
+   "test": "جربته على 37 سؤال في الملف فيها كلمة وقت منتهي (32 أزمنة + 4 فيها قاعدتين + سؤال مجهول). نجح في 30.",
    "except": [
     "since last Monday ← have been trying (سؤال واحد).",
     "while I … last night ← was + ing (سؤالين).",
     "because + حدث أقدم ← had + V3 (سؤالين).",
-    "is believed to ← have visited (سؤال واحد)."
+    "is believed to ← have visited (سؤال واحد).",
+    "two days ago وقبلها was happy ← had been scored. الحدث أقدم من حدث ماضي (سؤال مجهول)."
    ]
   },
   {
@@ -2409,7 +2410,7 @@
    [
     "yesterday / last / ago",
     "V2",
-    "30/36"
+    "30/37"
    ],
    [
     "was … when ___",

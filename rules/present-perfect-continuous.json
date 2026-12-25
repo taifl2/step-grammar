@@ -16,7 +16,7 @@
     "نركز فيه على المدة."
    ],
    "ex": "{Name} <b class=\"v\">has been studying</b> <b class=\"k\">for</b> two hours.",
-   "ar": "{name} لها ساعتين {تذاكر|يذاكر}، وللحين.",
+   "ar": "{name} {لها|له} ساعتين {تذاكر|يذاكر}، وللحين.",
    "check": {
     "q": "I ____ here since 2020.",
     "opts": [
@@ -126,7 +126,7 @@
     ]
    ],
    "ex": "{Name} <b class=\"v\">has been reading</b> for an hour. {He} <b class=\"v\">has read</b> 50 pages.",
-   "ar": "{name} لها ساعة {تقرأ|يقرأ}. {قرت|قرا} 50 صفحة.",
+   "ar": "{name} {لها|له} ساعة {تقرأ|يقرأ}. {قرت|قرا} 50 صفحة.",
    "check": {
     "q": "I ____ three emails this morning.",
     "opts": [

@@ -1,0 +1,1244 @@
+{
+ "slug": "modal-must",
+ "title": "اللازم والنصيحة",
+ "en": "Obligation & Advice",
+ "family": "الأفعال الناقصة",
+ "stats": {
+  "total": 43,
+  "unique": 32,
+  "models": 31
+ },
+ "lesson": [
+  {
+   "t": "كيف أفكر",
+   "lines": [
+    "لازم؟ must أو have to. للماضي had to.",
+    "نصيحة؟ should أو ought to أو had better.",
+    "بعد الفعل الناقص الفعل الأصلي: بدون to وبدون ing.",
+    "الاستثناء: ought to و have to و be able to."
+   ],
+   "pairs": [
+    [
+     "must / have to",
+     "لازم"
+    ],
+    [
+     "had to",
+     "كان لازم (ماضي)"
+    ],
+    [
+     "don't have to",
+     "مو لازم"
+    ],
+    [
+     "should / ought to",
+     "المفروض"
+    ]
+   ],
+   "ex": "You <b class=\"v\">must study</b> hard.",
+   "ar": "لازم تذاكر بجد.",
+   "check": {
+    "q": "You must ____ your seatbelt.",
+    "opts": [
+     "to wear",
+     "wearing",
+     "wear",
+     "wore"
+    ],
+    "ans": 2,
+    "why": "must + V1."
+   }
+  },
+  {
+   "t": "must و have to",
+   "lines": [
+    "must + V1. have to + V1.",
+    "للماضي ما فيه must: نقول had to."
+   ],
+   "pairs": [
+    [
+     "I have to work today",
+     "الحين"
+    ],
+    [
+     "I had to work yesterday",
+     "الماضي"
+    ]
+   ],
+   "ex": "{Name} <b class=\"v\">had to</b> leave early yesterday.",
+   "ar": "{name} كان لازم {تطلع|يطلع} بدري أمس.",
+   "check": {
+    "q": "I missed the bus, so I ____ walk.",
+    "opts": [
+     "must",
+     "had to",
+     "have",
+     "should to"
+    ],
+    "ans": 1,
+    "why": "ماضي: had to."
+   }
+  },
+  {
+   "t": "should و ought to",
+   "lines": [
+    "should + V1. ought to + V1.",
+    "لو بعد الفراغ to، الجواب ought."
+   ],
+   "chips": [
+    "should",
+    "ought to",
+    "shouldn't",
+    "oughtn't to"
+   ],
+   "ex": "You <b class=\"v\">ought not to</b> eat so late.",
+   "ar": "المفروض ما تاكل متأخر كذا.",
+   "check": {
+    "q": "You ____ to rest more.",
+    "opts": [
+     "should",
+     "ought",
+     "must",
+     "had better"
+    ],
+    "ans": 1,
+    "why": "بعد الفراغ to: ought."
+   }
+  },
+  {
+   "t": "had better و الفخاخ",
+   "lines": [
+    "had better + V1. والنفي had better not.",
+    "don't have to = مو لازم. mustn't = ممنوع."
+   ],
+   "pairs": [
+    [
+     "You don't have to come",
+     "مو لازم، براحتك"
+    ],
+    [
+     "You mustn't come",
+     "ممنوع"
+    ]
+   ],
+   "ex": "You <b class=\"v\">had better not</b> be late.",
+   "ar": "الأحسن لك ما تتأخر.",
+   "check": {
+    "q": "We ____ hurry. The film starts soon.",
+    "opts": [
+     "had better",
+     "had better to",
+     "would better",
+     "better to"
+    ],
+    "ans": 0,
+    "why": "had better + V1."
+   }
+  }
+ ],
+ "review": {
+  "rule": "لازم، أو نصيحة.",
+  "think": "كيف أفكر: لازم ولا نصيحة؟ ← الحين ولا ماضي؟ ← فيه to بعد الفراغ؟",
+  "formula": "<b class=\"v\">must / should</b> + V1 · <b class=\"v\">have to / ought to</b> + V1",
+  "see": [
+   [
+    "must / should ___ (خيارات بـ to و ing)",
+    "must / should + V1",
+    "12/12"
+   ],
+   [
+    "ماضي (failed، forgot، yesterday)",
+    "had to",
+    "7/7"
+   ],
+   [
+    "الفراغ وبعده to",
+    "ought (not)",
+    "4/4"
+   ],
+   [
+    "had better ___",
+    "V1 / not + V1",
+    "2/2"
+   ]
+  ],
+  "traps": [
+   [
+    "must to go",
+    "must go"
+   ],
+   [
+    "should to eat",
+    "should eat"
+   ],
+   [
+    "had better to eat",
+    "had better eat"
+   ]
+  ],
+  "mind": "must و should ما يحبون to. ought و have لازم معها to."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "بعد must / should ← V1",
+   "how": "الخيارات كلها must أو should مع to أو ing؟ اختاري V1 بدونها.",
+   "test": "جربته على 12 سؤال. نجح في 12.",
+   "except": []
+  },
+  {
+   "key": "T2",
+   "name": "have to للحين، و had to للماضي",
+   "how": "الجملة ماضي (failed، forgot، yesterday)؟ اختاري had to. الحين؟ have to.",
+   "test": "جربته على 9 أسئلة. نجح في 9.",
+   "except": []
+  },
+  {
+   "key": "T3",
+   "name": "to بعد الفراغ ← ought (not)",
+   "how": "فيه to بعد الفراغ؟ اختاري ought. ما فيه؟ لا تختارين ought.",
+   "test": "جربته على 4 أسئلة فيها ought. نجح في 4.",
+   "except": []
+  },
+  {
+   "key": "T4",
+   "name": "had better + V1 بدون to",
+   "how": "had better؟ بعدها V1 بدون to، والنفي had better not.",
+   "test": "جربته على سؤالين. نجح في 2.",
+   "except": []
+  },
+  {
+   "key": "T5",
+   "name": "نصيحة لا ← shouldn't",
+   "how": "المعنى \"المفروض لا\"؟ اختاري shouldn't، مو don't have to.",
+   "test": "جربته على 3 أسئلة. نجح في 3.",
+   "except": []
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: must + V1",
+   "qs": [
+    {
+     "id": "mo91",
+     "stem": "If you want to be a college professor you …………… hard for many years.",
+     "opts": [
+      "must",
+      "must work",
+      "must working",
+      "must to working"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       3,
+       71
+      ]
+     ],
+     "err": false,
+     "clue": "you … hard for many years",
+     "why": "must وبعدها V1: must work.",
+     "mind": "دكتور الجامعة يشتغل سنين: must work.",
+     "tr": "إذا تبي تصير دكتور جامعة، لازم تشتغل بجد سنين.",
+     "simple": "must + V1 بدون to ولا ing. مثال: You must study.",
+     "wrong": {
+      "0": "must لحالها ناقصة فعل.",
+      "2": "must working غلط.",
+      "3": "must to working غلط مرتين."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mo129",
+     "stem": "If the teacher asks you a question, you ...... immediately.",
+     "opts": [
+      "must answering",
+      "must answer",
+      "must",
+      "must to answer"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       4,
+       69
+      ]
+     ],
+     "err": false,
+     "clue": "If the teacher asks",
+     "why": "must وبعدها V1: must answer.",
+     "mind": "سؤال المعلم ما ينتظر: must answer.",
+     "tr": "إذا المعلم سألك، لازم تجاوب على طول.",
+     "simple": "must + V1. مثال: You must listen.",
+     "wrong": {
+      "0": "must answering غلط.",
+      "2": "must لحالها ناقصة.",
+      "3": "must to غلط."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mo248",
+     "stem": "You have school tomorrow. You …………… watching TV at 9 P.M.",
+     "opts": [
+      "must stopping",
+      "must stop",
+      "must",
+      "must to stop"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       7,
+       71
+      ]
+     ],
+     "err": false,
+     "clue": "You have school tomorrow",
+     "why": "must وبعدها V1: must stop.",
+     "mind": "المدرسة بكرة، والتلفزيون يطفى: must stop.",
+     "tr": "عندك مدرسة بكرة. لازم توقف تتفرج تلفزيون الساعة 9.",
+     "simple": "must + V1. مثال: You must sleep early.",
+     "wrong": {
+      "0": "must stopping غلط.",
+      "2": "must لحالها ناقصة.",
+      "3": "must to غلط."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mo275",
+     "stem": "In the game of Monopoly, if a player gets a \"go to jail card\", he…..directly to jail.",
+     "opts": [
+      "must going",
+      "must to go",
+      "must go",
+      "must"
+     ],
+     "ans": 2,
+     "count": 8,
+     "refs": [
+      [
+       7,
+       98
+      ],
+      [
+       21,
+       88
+      ],
+      [
+       28,
+       98
+      ],
+      [
+       33,
+       null
+      ],
+      [
+       36,
+       null
+      ],
+      [
+       37,
+       null
+      ],
+      [
+       38,
+       null
+      ],
+      [
+       39,
+       98
+      ]
+     ],
+     "err": false,
+     "clue": "if a player gets a \"go to jail card\"",
+     "why": "قانون اللعبة: must go.",
+     "mind": "بطاقة السجن في مونوبولي: must go.",
+     "tr": "في لعبة مونوبولي، إذا اللاعب جته بطاقة \"روح السجن\"، لازم يروح السجن على طول.",
+     "simple": "قانون = must + V1. مثال: Players must wait.",
+     "wrong": {
+      "0": "must going غلط.",
+      "1": "must to غلط.",
+      "3": "must لحالها ناقصة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mo288",
+     "stem": "If you go to London, you ……….. Buckingham Palace.",
+     "opts": [
+      "must visiting",
+      "must visit",
+      "must",
+      "must to visit"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       8,
+       71
+      ]
+     ],
+     "err": false,
+     "clue": "If you go to London",
+     "why": "نصيحة قوية: must visit.",
+     "mind": "لندن بدون قصر باكنغهام ما تكمل: must visit.",
+     "tr": "إذا رحت لندن، لازم تزور قصر باكنغهام.",
+     "simple": "must + V1. مثال: You must try this food.",
+     "wrong": {
+      "0": "must visiting غلط.",
+      "2": "must لحالها ناقصة.",
+      "3": "must to غلط."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mo323",
+     "stem": "If the teacher calls you to her office, you ……… She doesn't like to wait.",
+     "opts": [
+      "must going",
+      "must to go",
+      "must go",
+      "must"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       9,
+       83
+      ]
+     ],
+     "err": false,
+     "clue": "She doesn't like to wait",
+     "why": "المعلمة ما تحب تنتظر: must go.",
+     "mind": "المعلمة تنتظر بالمكتب؟ روح على طول: must go.",
+     "tr": "إذا المعلمة ناداك لمكتبها، لازم تروح. ما تحب تنتظر.",
+     "simple": "must + V1. مثال: You must come now.",
+     "wrong": {
+      "0": "must going غلط.",
+      "1": "must to غلط.",
+      "3": "must لحالها ناقصة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mo844",
+     "stem": "If you want to be a doctor you … hard for many years.",
+     "opts": [
+      "must studying",
+      "must",
+      "must study",
+      "must to study"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       23,
+       68
+      ]
+     ],
+     "err": false,
+     "clue": "If you want to be a doctor",
+     "why": "must وبعدها V1: must study.",
+     "mind": "الطب يبي سنين مذاكرة: must study.",
+     "tr": "إذا تبي تصير دكتور، لازم تذاكر بجد سنين.",
+     "simple": "must + V1. مثال: You must practice.",
+     "wrong": {
+      "0": "must studying غلط.",
+      "1": "must لحالها ناقصة.",
+      "3": "must to غلط."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mo1391",
+     "stem": "Remember that you ................... the instructions, so read them very carefully.",
+     "opts": [
+      "must followed",
+      "must following",
+      "must to follow",
+      "must follow"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       37,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "so read them very carefully",
+     "why": "must وبعدها V1: must follow.",
+     "mind": "التعليمات تنقرا وتنطبق: must follow.",
+     "tr": "تذكر إنك لازم تتبع التعليمات، فاقراها زين.",
+     "simple": "must + V1. مثال: You must follow the rules.",
+     "wrong": {
+      "0": "must followed غلط.",
+      "1": "must following غلط.",
+      "2": "must to غلط."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mo1663",
+     "stem": "If you are too tired, you……………exercising immediately. It isn’t safe.",
+     "opts": [
+      "must stopping",
+      "must stop",
+      "must",
+      "must to stop"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       44,
+       4
+      ]
+     ],
+     "err": false,
+     "clue": "It isn't safe",
+     "why": "التمرين وأنت تعبان خطر: must stop.",
+     "mind": "التعب إشارة حمرا: must stop.",
+     "tr": "إذا كنت تعبان مرة، لازم توقف التمرين على طول. مو آمن.",
+     "simple": "must + V1. مثال: You must stop now.",
+     "wrong": {
+      "0": "must stopping غلط.",
+      "2": "must لحالها ناقصة.",
+      "3": "must to غلط."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mo318",
+     "stem": "We …………. be brave in the face of danger.",
+     "opts": [
+      "must to",
+      "have",
+      "must",
+      "could to"
+     ],
+     "ans": 2,
+     "count": 2,
+     "refs": [
+      [
+       9,
+       78
+      ],
+      [
+       21,
+       91
+      ]
+     ],
+     "err": false,
+     "clue": "We … be brave",
+     "why": "must وبعدها be.",
+     "mind": "الخطر قدامنا، والشجاعة واجب: must be.",
+     "tr": "لازم نكون شجعان قدام الخطر.",
+     "simple": "must + be. مثال: We must be careful.",
+     "wrong": {
+      "0": "must to غلط.",
+      "1": "have ناقصة to.",
+      "3": "could to غلط."
+     },
+     "trick": "T1"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: لازم الحين أو كان لازم",
+   "qs": [
+    {
+     "id": "mo812",
+     "stem": "This old computer is broken! I ………………….. it.",
+     "opts": [
+      "Replace",
+      "Replacing",
+      "Must replace",
+      "Ought replace"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       22,
+       76
+      ]
+     ],
+     "err": false,
+     "clue": "This old computer is broken!",
+     "why": "لازم: Must replace.",
+     "mind": "الكمبيوتر الخربان يتبدل: must replace.",
+     "tr": "هالكمبيوتر القديم خربان! لازم أبدله.",
+     "simple": "must + V1. مثال: I must buy a new one.",
+     "wrong": {
+      "0": "Replace ناقصة فاعل وmust.",
+      "1": "Replacing ناقصة.",
+      "3": "Ought ناقصة to."
+     },
+     "trick": "T1",
+     "note": "في الملف Must مكتوبة بحرف كبير بنص الجملة."
+    },
+    {
+     "id": "mo1090",
+     "stem": "Something happened at work. You ……... go back to the office right now.",
+     "opts": [
+      "might",
+      "must",
+      "could",
+      "has"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       29,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "right now",
+     "why": "شي صار بالدوام، والرجعة لازمة: must.",
+     "mind": "المكتب يناديك الحين: must go back.",
+     "tr": "صار شي بالدوام. لازم ترجع المكتب الحين.",
+     "simple": "لازم الحين = must + V1. مثال: You must leave now.",
+     "wrong": {
+      "0": "might احتمال، مو لازم.",
+      "2": "could قدرة أو احتمال.",
+      "3": "has ناقصة to."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "mo1280",
+     "stem": "Nora’s son is very ill. She …......….. look after him 24/7.",
+     "opts": [
+      "might",
+      "must",
+      "could",
+      "has"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       34,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "Nora's son is very ill … 24/7",
+     "why": "ولدها مريض، والرعاية واجب: must.",
+     "mind": "نورة جنب ولدها ليل ونهار: must look after.",
+     "tr": "ولد نورة مريض مرة. لازم تعتني فيه 24 ساعة.",
+     "simple": "لازم = must + V1. مثال: She must stay with him.",
+     "wrong": {
+      "0": "might احتمال.",
+      "2": "could قدرة.",
+      "3": "has ناقصة to."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "mo28",
+     "stem": "In England, many children ............. wear school uniforms; they can't come to school if they don't.",
+     "opts": [
+      "have to",
+      "must to",
+      "need",
+      "can"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       1,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "they can't come to school if they don't",
+     "why": "قانون المدرسة الحين: have to.",
+     "mind": "الزي بإنجلترا شرط الدخول: have to wear.",
+     "tr": "في إنجلترا، أطفال كثير لازم يلبسون زي مدرسي؛ ما يقدرون يجون بدونه.",
+     "simple": "have to + V1 = لازم الحين. مثال: We have to wear a uniform.",
+     "wrong": {
+      "1": "must to غلط.",
+      "2": "need ناقصة to.",
+      "3": "can قدرة، مو لازم."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "mo140",
+     "stem": "Fatima failed her final exam, so she ...... take the course again.",
+     "opts": [
+      "would to",
+      "should to",
+      "can to",
+      "had to"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       4,
+       80
+      ]
+     ],
+     "err": false,
+     "clue": "failed her final exam",
+     "why": "رسبت، فكان لازم تعيد: had to.",
+     "mind": "الرسوب بالماضي يجيب had to.",
+     "tr": "فاطمة رسبت بالنهائي، فكان لازم تعيد المادة.",
+     "simple": "لازم بالماضي = had to + V1. مثال: I had to wait.",
+     "wrong": {
+      "0": "would to غلط.",
+      "1": "should to غلط.",
+      "2": "can to غلط."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "mo229",
+     "stem": "Jenny wasn’t able to come to yesterday's meeting. She........take her mother to the dentist.",
+     "opts": [
+      "could",
+      "would",
+      "had to",
+      "must to"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       6,
+       92
+      ]
+     ],
+     "err": false,
+     "clue": "wasn't able to come to yesterday's meeting",
+     "why": "yesterday والسبب: had to take.",
+     "mind": "موعد الأسنان سرق اجتماع أمس: had to.",
+     "tr": "جيني ما قدرت تجي اجتماع أمس. كان لازم توصل أمها لدكتور الأسنان.",
+     "simple": "had to = كان لازم. مثال: She had to leave early.",
+     "wrong": {
+      "0": "could قدرة.",
+      "1": "would ما تناسب.",
+      "3": "must to غلط."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "mo377",
+     "stem": "Lisa forgot her bag at the university, so she ……………..go back and get it.",
+     "opts": [
+      "would to",
+      "should to",
+      "can to",
+      "had to"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       11,
+       71
+      ]
+     ],
+     "err": false,
+     "clue": "forgot her bag",
+     "why": "نسيت شنطتها، فكان لازم ترجع: had to.",
+     "mind": "الشنطة المنسية رجعت ليزا: had to go back.",
+     "tr": "ليزا نسيت شنطتها بالجامعة، فكان لازم ترجع تجيبها.",
+     "simple": "had to + V1. مثال: I had to go back.",
+     "wrong": {
+      "0": "would to غلط.",
+      "1": "should to غلط.",
+      "2": "can to غلط."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "mo389",
+     "stem": "Mike couldn't see his friends yesterday because he …………….. go to a seminar.",
+     "opts": [
+      "would",
+      "could",
+      "must to",
+      "had to"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       11,
+       83
+      ]
+     ],
+     "err": false,
+     "clue": "couldn't see his friends yesterday",
+     "why": "yesterday والسبب: had to go.",
+     "mind": "السمينار خطف مايك من ربعه: had to.",
+     "tr": "مايك ما قدر يشوف ربعه أمس لأنه كان لازم يروح سمينار.",
+     "simple": "had to = كان لازم. مثال: He had to work.",
+     "wrong": {
+      "0": "would ما تناسب.",
+      "1": "could قدرة.",
+      "2": "must to غلط."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "mo502",
+     "stem": "I'm sorry I didn't come to the dinner last night. I ……. work late with my project.",
+     "opts": [
+      "would",
+      "could",
+      "must to",
+      "had to"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       14,
+       86
+      ]
+     ],
+     "err": false,
+     "clue": "I didn't come to the dinner last night",
+     "why": "last night والسبب: had to work.",
+     "mind": "العشا فاتني لأن المشروع ما رحم: had to.",
+     "tr": "آسف ما جيت العشا أمس. كان لازم أشتغل متأخر على مشروعي.",
+     "simple": "had to = كان لازم. مثال: I had to study.",
+     "wrong": {
+      "0": "would ما تناسب.",
+      "1": "could قدرة.",
+      "2": "must to غلط."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "mo534",
+     "stem": "Mrs. Nora hadn't taught English for a long time, so she ................ prepare herself a lot before each class.",
+     "opts": [
+      "would to",
+      "should to",
+      "can to",
+      "had to"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       15,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "hadn't taught … for a long time",
+     "why": "كان لازم تحضر كثير: had to.",
+     "mind": "نورة رجعت للتدريس، والتحضير صار واجب: had to.",
+     "tr": "مسز نورة ما درّست إنجليزي من زمان، فكان لازم تحضر كثير قبل كل كلاس.",
+     "simple": "had to + V1. مثال: She had to prepare.",
+     "wrong": {
+      "0": "would to غلط.",
+      "1": "should to غلط.",
+      "2": "can to غلط."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "mo1406",
+     "stem": "I missed my plane, so I .................. to buy a new ticket.",
+     "opts": [
+      "had",
+      "could",
+      "would",
+      "must"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       37,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "I missed my plane … to buy",
+     "why": "الطيارة فاتت، والتذكرة لازم: had (to).",
+     "mind": "to بعد الفراغ، فالجواب had.",
+     "tr": "فاتتني الطيارة، فكان لازم أشتري تذكرة جديدة.",
+     "simple": "had + to = كان لازم. to موجودة بعد الفراغ. مثال: I had to pay.",
+     "wrong": {
+      "1": "could ما تجي قبل to.",
+      "2": "would ما تجي قبل to.",
+      "3": "must ما تجي قبل to."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "mo1640",
+     "stem": "You don’t ……………….. give him any money. He has a good job now.",
+     "opts": [
+      "must",
+      "need",
+      "ought to",
+      "have to"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       43,
+       81
+      ]
+     ],
+     "err": false,
+     "clue": "He has a good job now",
+     "why": "مو لازم: don't have to.",
+     "mind": "عنده شغل زين، فما يحتاج فلوسك: don't have to.",
+     "tr": "مو لازم تعطيه فلوس. عنده شغل زين الحين.",
+     "simple": "don't have to = مو لازم. مثال: You don't have to come.",
+     "wrong": {
+      "0": "don't must غلط.",
+      "1": "don't need تبي to.",
+      "2": "don't ought to غلط."
+     },
+     "trick": "T2"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "دفعة 3: should و ought to و had better",
+   "qs": [
+    {
+     "id": "mo159",
+     "stem": "If you want to become a doctor, you……… go to the college of medicine.",
+     "opts": [
+      "should",
+      "might",
+      "ought",
+      "would"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       5,
+       62
+      ]
+     ],
+     "err": false,
+     "clue": "If you want to become a doctor",
+     "why": "نصيحة: should.",
+     "mind": "كلية الطب هي الطريق: should go.",
+     "tr": "إذا تبي تصير دكتور، المفروض تروح كلية الطب.",
+     "simple": "should + V1 = المفروض. مثال: You should sleep.",
+     "wrong": {
+      "1": "might احتمال.",
+      "2": "ought ناقصة to.",
+      "3": "would ما تناسب."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "mo188",
+     "stem": "My doctor told me that I should………. more vegetables.",
+     "opts": [
+      "eating",
+      "to eat",
+      "eat",
+      "ate"
+     ],
+     "ans": 2,
+     "count": 2,
+     "refs": [
+      [
+       5,
+       91
+      ],
+      [
+       25,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "My doctor told me that I should",
+     "why": "بعد should: V1 بدون to.",
+     "mind": "الخضار نصيحة الدكتور: should eat.",
+     "tr": "الدكتور قال لي المفروض آكل خضار أكثر.",
+     "simple": "should + V1. مثال: You should drink water.",
+     "wrong": {
+      "0": "eating ما تجي بعد should.",
+      "1": "to eat ما تجي بعد should.",
+      "3": "ate ما تجي بعد should."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "mo620",
+     "stem": "I have had a lot of coffee today because I had to study so hard. I.……...drink any more.",
+     "opts": [
+      "don't have to",
+      "must not to",
+      "shouldn't",
+      "couldn't"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       17,
+       83
+      ]
+     ],
+     "err": false,
+     "clue": "I have had a lot of coffee",
+     "why": "نصيحة لنفسي: shouldn't.",
+     "mind": "القهوة فاضت: shouldn't drink more.",
+     "tr": "شربت قهوة كثير اليوم لأني ذاكرت كثير. المفروض ما أشرب أكثر.",
+     "simple": "shouldn't + V1 = المفروض لا. مثال: I shouldn't eat more.",
+     "wrong": {
+      "0": "don't have to = مو لازم، والمعنى نصيحة.",
+      "1": "must not to غلط.",
+      "3": "couldn't قدرة."
+     },
+     "trick": "T5"
+    },
+    {
+     "id": "mo959",
+     "stem": "I need to sleep before tomorrow exam, I ..................... drink any more coffee.",
+     "opts": [
+      "couldn’t",
+      "shouldn’t",
+      "must not to",
+      "don’t have to"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       26,
+       63
+      ]
+     ],
+     "err": false,
+     "clue": "I need to sleep before tomorrow exam",
+     "why": "نصيحة لنفسي: shouldn't.",
+     "mind": "النوم أهم من القهوة: shouldn't drink.",
+     "tr": "لازم أنام قبل اختبار بكرة. المفروض ما أشرب قهوة أكثر.",
+     "simple": "shouldn't + V1. مثال: I shouldn't stay up.",
+     "wrong": {
+      "0": "couldn't قدرة.",
+      "2": "must not to غلط.",
+      "3": "don't have to = مو لازم."
+     },
+     "trick": "T5"
+    },
+    {
+     "id": "mo1048",
+     "stem": "Mike …….. be so rude to his neighbour. I have to tell him.",
+     "opts": [
+      "shouldn’t",
+      "wouldn’t",
+      "doesn’t",
+      "hasn’t"
+     ],
+     "ans": 0,
+     "count": 3,
+     "refs": [
+      [
+       28,
+       72
+      ],
+      [
+       36,
+       null
+      ],
+      [
+       38,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "I have to tell him",
+     "why": "غلطة مايك تبي نصيحة: shouldn't.",
+     "mind": "وقاحة مايك مع جاره: shouldn't be.",
+     "tr": "مايك المفروض ما يكون وقح مع جاره. لازم أقول له.",
+     "simple": "shouldn't + V1 = المفروض لا. مثال: He shouldn't shout.",
+     "wrong": {
+      "1": "wouldn't ما تناسب.",
+      "2": "doesn't ما تجي قبل be.",
+      "3": "hasn't ما تجي قبل be."
+     },
+     "trick": "T5"
+    },
+    {
+     "id": "mo1129",
+     "stem": "My mom says I ................ to eat sweets before meals.",
+     "opts": [
+      "shouldn't",
+      "mustn't",
+      "oughtn't",
+      "hasn't"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       30,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "I ___ to eat sweets",
+     "why": "بعد الفراغ to، فالجواب oughtn't.",
+     "mind": "to بعد الفراغ تنادي ought: oughtn't.",
+     "tr": "أمي تقول المفروض ما آكل حلا قبل الأكل.",
+     "simple": "oughtn't to + V1 = shouldn't + V1. مثال: You oughtn't to shout.",
+     "wrong": {
+      "0": "shouldn't ما تجي قبل to.",
+      "1": "mustn't ما تجي قبل to.",
+      "3": "hasn't ما تناسب."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "mo1317",
+     "stem": "Tom's eyes hurt. He ………..… to watch so much TV.",
+     "opts": [
+      "ought not",
+      "must not",
+      "should not",
+      "has not"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       35,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "Tom's eyes hurt … to watch",
+     "why": "to بعد الفراغ: ought not.",
+     "mind": "عيون توم وto بعد الفراغ: ought not.",
+     "tr": "عيون توم توجعه. المفروض ما يتفرج تلفزيون كثير.",
+     "simple": "ought not to + V1 = shouldn't. مثال: He ought not to eat late.",
+     "wrong": {
+      "1": "must not ما تجي قبل to.",
+      "2": "should not ما تجي قبل to.",
+      "3": "has not ما تناسب."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "mo1683",
+     "stem": "I wasn’t actually hungry last night. You……………..so much food.",
+     "opts": [
+      "shouldn’t order",
+      "shouldn’t to order",
+      "ought not have ordered",
+      "ought not to have ordered"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       44,
+       24
+      ]
+     ],
+     "err": false,
+     "clue": "I wasn't actually hungry last night",
+     "why": "لوم على شي صار: ought not to have ordered.",
+     "mind": "الأكل الزايد أمس لوم: ought not to have.",
+     "tr": "ما كنت جوعان أمس. ما كان المفروض تطلب كل هالأكل.",
+     "simple": "ought not to have + V3 = ما كان المفروض. مثال: You ought not to have said that.",
+     "wrong": {
+      "0": "shouldn't order للحين، والطلب صار أمس.",
+      "1": "shouldn't to غلط.",
+      "2": "ought not have ناقصة to."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "mo1170",
+     "stem": "We're leaving in half an hour, so we ............ eat lunch now.",
+     "opts": [
+      "had better to",
+      "had better",
+      "would better to",
+      "would better"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       31,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "We're leaving in half an hour",
+     "why": "نصيحة قوية: had better.",
+     "mind": "نص ساعة ونطلع، الغدا الحين: had better eat.",
+     "tr": "بنطلع بعد نص ساعة، فالأحسن ناكل الغدا الحين.",
+     "simple": "had better + V1 بدون to. مثال: You had better go.",
+     "wrong": {
+      "0": "had better to غلط.",
+      "2": "would better to غلط.",
+      "3": "would better غلط. الصح had better."
+     },
+     "trick": "T4"
+    },
+    {
+     "id": "mo1590",
+     "stem": "You……………hand your essay in late or you will lose a lot of credit in your course.",
+     "opts": [
+      "hadn't better",
+      "hadn’t better to",
+      "had better not",
+      "had better not to"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       42,
+       71
+      ]
+     ],
+     "err": false,
+     "clue": "or you will lose a lot of credit",
+     "why": "تحذير: had better not.",
+     "mind": "التأخير يكلف درجات: had better not.",
+     "tr": "الأحسن لك ما تسلم مقالك متأخر، وإلا بتخسر درجات كثير.",
+     "simple": "had better not + V1. مثال: You had better not be late.",
+     "wrong": {
+      "0": "hadn't better غلط.",
+      "1": "hadn't better to غلط.",
+      "3": "had better not to غلط."
+     },
+     "trick": "T4"
+    }
+   ]
+  }
+ ]
+}

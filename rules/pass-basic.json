@@ -1,0 +1,1040 @@
+{
+ "slug": "pass-basic",
+ "title": "المبني للمجهول: الأساس",
+ "en": "Passive: Basics",
+ "family": "المبني للمجهول",
+ "stats": {
+  "total": 40,
+  "unique": 26,
+  "models": 30
+ },
+ "lesson": [
+  {
+   "t": "كيف أفكر",
+   "lines": [
+    "الفاعل يسوي الفعل ولا ينسوى فيه؟",
+    "ينسوى فيه = be + V3.",
+    "الزمن من الكلمة الدليل، وبعدها مفرد ولا جمع."
+   ],
+   "pairs": [
+    [
+     "is / are + V3",
+     "الحين أو عادة"
+    ],
+    [
+     "was / were + V3",
+     "ماضي خلص"
+    ],
+    [
+     "has / had been + V3",
+     "تام"
+    ],
+    [
+     "will / must + be + V3",
+     "بعد فعل ناقص"
+    ]
+   ],
+   "ex": "The cake <b class=\"v\">was made</b> by Mom.",
+   "ar": "الكيكة انسوت. أمي هي اللي سوتها.",
+   "check": {
+    "q": "This bridge ____ in 1990.",
+    "opts": [
+     "built",
+     "was built",
+     "was building",
+     "builds"
+    ],
+    "ans": 1,
+    "why": "الجسر ينبني، و1990 خلصت: was built."
+   }
+  },
+  {
+   "t": "متى نستخدمه؟",
+   "lines": [
+    "لما يهمنا الشي اللي صار له الفعل.",
+    "أو ما نعرف مين سواه."
+   ],
+   "ex": "My phone <b class=\"v\">was stolen</b> yesterday.",
+   "ar": "جوالي انسرق أمس. ما ندري مين.",
+   "check": {
+    "q": "English ____ all over the world.",
+    "opts": [
+     "speaks",
+     "is spoken",
+     "is speaking",
+     "spoke"
+    ],
+    "ans": 1,
+    "why": "اللغة تنحكى، حقيقة: is spoken."
+   }
+  },
+  {
+   "t": "الشكل",
+   "lines": [
+    "الحين أو عادة: is / are + V3.",
+    "ماضي: was / were + V3. والنفي: isn't، wasn't."
+   ],
+   "ex": "{Name}'s bag <b class=\"v\">was found</b> in the class.",
+   "ar": "شنطة {name} انلقت بالفصل.",
+   "check": {
+    "q": "The letters ____ yesterday.",
+    "opts": [
+     "was sent",
+     "were sent",
+     "sent",
+     "are sent"
+    ],
+    "ans": 1,
+    "why": "letters جمع، وyesterday ماضي: were sent."
+   }
+  },
+  {
+   "t": "الدليل والفخ",
+   "lines": [
+    "by + فاعل = غالبًا مجهول.",
+    "allowed و expected قبلها be دايم."
+   ],
+   "chips": [
+    "by",
+    "allowed",
+    "expected",
+    "ago / in 2005"
+   ],
+   "ex": "Phones <b class=\"v\">are not allowed</b> in the exam.",
+   "ar": "الجوالات ممنوعة بالاختبار.",
+   "check": {
+    "q": "Students ____ allowed to eat here.",
+    "opts": [
+     "do not",
+     "are not",
+     "not",
+     "will not"
+    ],
+    "ans": 1,
+    "why": "قبل allowed يجي be: are not."
+   }
+  }
+ ],
+ "review": {
+  "rule": "الشي ينسوى فيه الفعل.",
+  "think": "كيف أفكر: يسوي ولا ينسوى فيه؟ ← be + V3 ← الزمن من الدليل ← مفرد ولا جمع.",
+  "formula": "<b class=\"v\">is / are / was / were</b> + <b class=\"v\">V3</b>",
+  "see": [
+   [
+    "by + فاعل",
+    "be + V3",
+    "23/24"
+   ],
+   [
+    "___ allowed",
+    "is / are not",
+    "5/5"
+   ],
+   [
+    "ago / in 2005",
+    "was + V3",
+    "7/8"
+   ]
+  ],
+  "traps": [
+   [
+    "The box made from paper",
+    "The box was made"
+   ],
+   [
+    "Cars are make in Japan",
+    "Cars are made"
+   ],
+   [
+    "Drinks not allowed",
+    "Drinks are not allowed"
+   ]
+  ],
+  "mind": "المجهول مثل الصورة: نشوف الضحية، والفاعل ورا الكاميرا."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "by + فاعل ← be + V3",
+   "how": "شفتي by وبعدها شخص أو شي يسوي الفعل؟ اختاري be + V3.",
+   "test": "جربته على 24 سؤال فيها by وخيار مجهول. نجح في 23.",
+   "except": [
+    "by + وقت (by the end of the month) مع فاعل يسوي الفعل ← معلوم."
+   ]
+  },
+  {
+   "key": "T2",
+   "name": "___ allowed / expected ← is / are not",
+   "how": "بعد الفراغ allowed أو expected؟ اختاري is أو are أو isn't.",
+   "test": "جربته على 5 أسئلة. نجح في 5.",
+   "except": []
+  },
+  {
+   "key": "T3",
+   "name": "ago / last year / in + سنة ← was / were + V3",
+   "how": "الوقت خلص؟ اختاري was أو were + V3.",
+   "test": "جربته على 8 أسئلة مجهول فيها هالكلمات. نجح في 7.",
+   "except": [
+    "ago وقبلها حدث ماضي ثاني (was happy) ← had been + V3."
+   ]
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: by + فاعل",
+   "qs": [
+    {
+     "id": "pb79",
+     "stem": "The strawberries ……………. by the children who picked them.",
+     "opts": [
+      "have all eating",
+      "were all eaten",
+      "were all eating",
+      "had all eaten"
+     ],
+     "ans": 1,
+     "count": 7,
+     "refs": [
+      [
+       2,
+       99
+      ],
+      [
+       8,
+       99
+      ],
+      [
+       10,
+       99
+      ],
+      [
+       12,
+       99
+      ],
+      [
+       21,
+       98
+      ],
+      [
+       40,
+       99
+      ],
+      [
+       41,
+       99
+      ]
+     ],
+     "err": false,
+     "clue": "by the children who picked them",
+     "why": "الفراولة انأكلت، والعيال هم اللي أكلوا: were eaten.",
+     "mind": "الفراولة ما تاكل، تنوكل: were all eaten.",
+     "tr": "الفراولة كلها انأكلت من العيال اللي قطفوها.",
+     "simple": "strawberries جمع، فـ were + V3. مثال: The apples were eaten by the kids.",
+     "wrong": {
+      "0": "have all eating غلط.",
+      "2": "were eating يعني الفراولة هي اللي تاكل.",
+      "3": "had all eaten معلوم، والفراولة ما تاكل."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pb136",
+     "stem": "This book ...... by Mr. Johnston, the Marketing teacher, three years ago.",
+     "opts": [
+      "is written",
+      "has been written",
+      "was written",
+      "had been written"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       4,
+       76
+      ]
+     ],
+     "err": false,
+     "clue": "by Mr. Johnston … three years ago",
+     "why": "الكتاب انكتب، وthree years ago ماضي: was written.",
+     "mind": "ثلاث سنين ورا، والكتاب انكتب: was written.",
+     "tr": "هالكتاب كتبه مستر جونستون، معلم التسويق، قبل ثلاث سنين.",
+     "simple": "ago = ماضي بسيط. والمجهول was + V3. مثال: It was built ten years ago.",
+     "wrong": {
+      "0": "is written حاضر، وago ماضي.",
+      "1": "has been ما يركب مع ago.",
+      "3": "had been ما فيه حدث ماضي ثاني."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pb194",
+     "stem": "His breathing problems………….by smoking.",
+     "opts": [
+      "caused",
+      "were caused",
+      "are causing",
+      "causing"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       5,
+       97
+      ]
+     ],
+     "err": false,
+     "clue": "by smoking",
+     "why": "المشاكل جاتها من التدخين. انسببت: were caused.",
+     "mind": "التدخين هو السبب، والمشاكل ضحيته: were caused.",
+     "tr": "مشاكل تنفسه سببها التدخين.",
+     "simple": "problems جمع، فـ were + V3. مثال: The accidents were caused by rain.",
+     "wrong": {
+      "0": "caused لحالها يعني المشاكل سببت شي.",
+      "2": "are causing معلوم.",
+      "3": "causing ناقصة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pb195",
+     "stem": "Alex………. in the face by his little brother.",
+     "opts": [
+      "kicked",
+      "had kicked",
+      "was kicking",
+      "was kicked"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       5,
+       98
+      ]
+     ],
+     "err": false,
+     "clue": "by his little brother",
+     "why": "أليكس انضرب من أخوه. was kicked.",
+     "mind": "الأخ الصغير ركل، وأليكس انركل: was kicked.",
+     "tr": "أليكس انضرب على وجهه برجل أخوه الصغير.",
+     "simple": "by + الفاعل = مجهول. Alex مفرد: was. مثال: He was hit by a ball.",
+     "wrong": {
+      "0": "kicked يعني أليكس هو اللي ركل.",
+      "1": "had kicked معلوم.",
+      "2": "was kicking معلوم."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pb233",
+     "stem": "Typically, Naïf makes breakfast while lunch ……… by his wife.",
+     "opts": [
+      "made",
+      "makes",
+      "is made",
+      "has made"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       6,
+       96
+      ]
+     ],
+     "err": false,
+     "clue": "Typically … by his wife",
+     "why": "عادة، والغدا ينطبخ: is made.",
+     "mind": "نايف يسوي الفطور، والغدا ينسوى بيد زوجته: is made.",
+     "tr": "عادة نايف يسوي الفطور، والغدا تسويه زوجته.",
+     "simple": "Typically = عادة = is + V3. مثال: Dinner is cooked by my mom.",
+     "wrong": {
+      "0": "made ناقصة be.",
+      "1": "makes يعني الغدا يسوي شي.",
+      "3": "has made معلوم."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pb593",
+     "stem": "Lexus cars ………. by a Japanese company.",
+     "opts": [
+      "are making",
+      "are make",
+      "are made",
+      "made"
+     ],
+     "ans": 2,
+     "count": 3,
+     "refs": [
+      [
+       16,
+       96
+      ],
+      [
+       42,
+       99
+      ],
+      [
+       44,
+       22
+      ]
+     ],
+     "err": false,
+     "clue": "by a Japanese company",
+     "why": "السيارات تنصنع، ودايم كذا: are made.",
+     "mind": "لكزس تطلع من مصنع ياباني: are made.",
+     "tr": "سيارات لكزس تصنعها شركة يابانية.",
+     "simple": "cars جمع، وحقيقة: are + V3. مثال: Phones are made in Korea.",
+     "wrong": {
+      "0": "are making يعني السيارات تصنع.",
+      "1": "are make غلط. بعد are يجي V3.",
+      "3": "made ناقصة be."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pb687",
+     "stem": "That leaflet ……... by my brother in a competition held last year.",
+     "opts": [
+      "is designed",
+      "was designed",
+      "has been designed",
+      "had been designed"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       19,
+       71
+      ]
+     ],
+     "err": false,
+     "clue": "by my brother … last year",
+     "why": "المطوية تصممت السنة اللي فاتت: was designed.",
+     "mind": "أخوي صمم، والمطوية انصممت السنة الماضية: was designed.",
+     "tr": "هالمطوية صممها أخوي في مسابقة السنة اللي فاتت.",
+     "simple": "last year = was + V3. مثال: The logo was designed last year.",
+     "wrong": {
+      "0": "is designed حاضر.",
+      "2": "has been ما يركب مع last year.",
+      "3": "had been ما فيه حدث ماضي ثاني."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pb1053",
+     "stem": "This book ……........ By a famous English written in 1603.",
+     "opts": [
+      "wrote",
+      "is written",
+      "was written",
+      "writes"
+     ],
+     "ans": 2,
+     "count": 3,
+     "refs": [
+      [
+       28,
+       77
+      ],
+      [
+       36,
+       null
+      ],
+      [
+       38,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "written in 1603",
+     "why": "الكتاب انكتب سنة 1603: was written.",
+     "mind": "شكسبير كتب، والكتاب انكتب 1603: was written.",
+     "tr": "هالكتاب كتبه كاتب إنجليزي مشهور سنة 1603.",
+     "simple": "1603 خلصت: was + V3. مثال: The poem was written in 1800.",
+     "wrong": {
+      "0": "wrote يعني الكتاب كتب.",
+      "1": "is written حاضر.",
+      "3": "writes حاضر ومعلوم."
+     },
+     "trick": "T1",
+     "note": "نص السؤال في الملف ملخبط شوي، بس المعنى واضح."
+    },
+    {
+     "id": "pb1058",
+     "stem": "I know you didn’t break the window. It …….. by Emma’s sister.",
+     "opts": [
+      "broke",
+      "broken",
+      "is broken",
+      "was broken"
+     ],
+     "ans": 3,
+     "count": 3,
+     "refs": [
+      [
+       28,
+       82
+      ],
+      [
+       36,
+       null
+      ],
+      [
+       38,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "you didn't break … by Emma's sister",
+     "why": "الدريشة انكسرت، وأخت إيما هي اللي كسرتها: was broken.",
+     "mind": "أنت بريء، والدريشة انكسرت بيد غيرك: was broken.",
+     "tr": "أدري إنك ما كسرت الدريشة. كسرتها أخت إيما.",
+     "simple": "It = الدريشة، وماضي: was + V3. مثال: The glass was broken by Ali.",
+     "wrong": {
+      "0": "broke يعني الدريشة كسرت شي.",
+      "1": "broken ناقصة be.",
+      "2": "is broken حالها الحين، والكسر صار قبل."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pb1254",
+     "stem": "The car …….. by the German engineer carl Benz in 1886.",
+     "opts": [
+      "was invented",
+      "invented",
+      "is invented",
+      "invents"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       33,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "by … Carl Benz in 1886",
+     "why": "السيارة انخترعت 1886: was invented.",
+     "mind": "بنز اخترع، والسيارة انخترعت 1886: was invented.",
+     "tr": "السيارة اخترعها المهندس الألماني كارل بنز سنة 1886.",
+     "simple": "by + سنة خلصت = was + V3. مثال: The phone was invented in 1876.",
+     "wrong": {
+      "1": "invented لحالها يعني السيارة اخترعت.",
+      "2": "is invented حاضر.",
+      "3": "invents حاضر ومعلوم."
+     },
+     "trick": "T1"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: allowed و expected",
+   "qs": [
+    {
+     "id": "pb137",
+     "stem": "Students ...... expected to write very long papers in their first year.",
+     "opts": [
+      "not",
+      "do not",
+      "are not",
+      "will not"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       4,
+       77
+      ]
+     ],
+     "err": false,
+     "clue": "___ expected to write",
+     "why": "expected = V3، فقبلها be: are not.",
+     "mind": "الطلاب ينتظر منهم، ما ينتظرون: are not expected.",
+     "tr": "الطلاب ما ينطلب منهم يكتبون أوراق طويلة بأول سنة.",
+     "simple": "قبل V3 مثل expected لازم is أو are. مثال: We are not allowed to leave.",
+     "wrong": {
+      "0": "not لحالها تبي be قبلها.",
+      "1": "do not مع V1، مو V3.",
+      "3": "will not تبي be: will not be."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "pb612",
+     "stem": "Drinks …… allowed in the library.",
+     "opts": [
+      "will not",
+      "are not",
+      "do not",
+      "not"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       17,
+       75
+      ]
+     ],
+     "err": false,
+     "clue": "___ allowed in the library",
+     "why": "allowed = V3، وقبلها be: are not.",
+     "mind": "المشروبات تنمنع، ما تمنع: are not allowed.",
+     "tr": "المشروبات ممنوعة بالمكتبة.",
+     "simple": "drinks جمع: are not + V3. مثال: Phones are not allowed here.",
+     "wrong": {
+      "0": "will not تبي be بعدها.",
+      "2": "do not مع V1.",
+      "3": "not لحالها ناقصة."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "pb965",
+     "stem": "My friends at university ....... allowed to talk to their professors outside class or office hours.",
+     "opts": [
+      "not",
+      "do not",
+      "are not",
+      "will not"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       26,
+       69
+      ]
+     ],
+     "err": false,
+     "clue": "___ allowed to talk",
+     "why": "allowed = V3، فقبلها be: are not.",
+     "mind": "صحباتي بالجامعة ينمنعون من الكلام: are not allowed.",
+     "tr": "صحباتي بالجامعة ممنوعين يكلمون الدكاترة برا الكلاس.",
+     "simple": "friends جمع: are not + V3. مثال: Students are not allowed to smoke.",
+     "wrong": {
+      "0": "not لحالها ناقصة.",
+      "1": "do not مع V1.",
+      "3": "will not تبي be."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "pb1025",
+     "stem": "Bicycles ……..… allowed inside university buildings.",
+     "opts": [
+      "will not",
+      "are not",
+      "do not",
+      "not"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       27,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "___ allowed inside",
+     "why": "allowed = V3، فقبلها be: are not.",
+     "mind": "الدراجات واقفة برا، ما ينسمح لها: are not allowed.",
+     "tr": "الدراجات ممنوعة داخل مباني الجامعة.",
+     "simple": "bicycles جمع: are not + V3. مثال: Dogs are not allowed inside.",
+     "wrong": {
+      "0": "will not تبي be.",
+      "2": "do not مع V1.",
+      "3": "not لحالها ناقصة."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "pb1397",
+     "stem": "Smoking ..................... allowed inside the building.",
+     "opts": [
+      "not",
+      "isn't",
+      "don't",
+      "won't"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       37,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "___ allowed inside",
+     "why": "allowed = V3، وSmoking مفرد: isn't.",
+     "mind": "التدخين ينمنع، ما يمنع: isn't allowed.",
+     "tr": "التدخين ممنوع داخل المبنى.",
+     "simple": "Smoking مفرد: isn't + V3. مثال: Eating isn't allowed here.",
+     "wrong": {
+      "0": "not لحالها ناقصة.",
+      "2": "don't مع V1.",
+      "3": "won't تبي be."
+     },
+     "trick": "T2"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "دفعة 3: الزمن من الدليل",
+   "qs": [
+    {
+     "id": "pb475",
+     "stem": "The new college campus ……………. five years ago.",
+     "opts": [
+      "had been built",
+      "has been built",
+      "was built",
+      "is built"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       13,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "five years ago",
+     "why": "الحرم الجامعي انبنى قبل خمس سنين: was built.",
+     "mind": "خمس سنين ورا، والمباني انبنت: was built.",
+     "tr": "الحرم الجامعي الجديد انبنى قبل خمس سنين.",
+     "simple": "ago = was + V3. مثال: The bridge was built in 1990.",
+     "wrong": {
+      "0": "had been ما فيه حدث ماضي ثاني.",
+      "1": "has been ما يركب مع ago.",
+      "3": "is built حاضر."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "pb683",
+     "stem": "Taibah university ……….. in 2005.",
+     "opts": [
+      "established",
+      "establish",
+      "will be established",
+      "was established"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       19,
+       67
+      ]
+     ],
+     "err": false,
+     "clue": "in 2005",
+     "why": "الجامعة انتأسست بسنة خلصت: was established.",
+     "mind": "طيبة ما أسست نفسها، انتأسست 2005: was established.",
+     "tr": "جامعة طيبة انتأسست سنة 2005.",
+     "simple": "in + سنة خلصت = was + V3. مثال: The school was opened in 2010.",
+     "wrong": {
+      "0": "established لحالها يعني الجامعة أسست شي.",
+      "1": "establish مضارع ومعلوم.",
+      "2": "will be مستقبل، و2005 خلصت."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "pb1017",
+     "stem": "Geography 101 …………… at our university last year.",
+     "opts": [
+      "had not been offered",
+      "has not been offered",
+      "was not offered",
+      "is not offered"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       27,
+       81
+      ]
+     ],
+     "err": false,
+     "clue": "last year",
+     "why": "المادة ما انطرحت السنة اللي فاتت: was not offered.",
+     "mind": "Geography 101 غابت السنة الماضية: was not offered.",
+     "tr": "مادة الجغرافيا 101 ما انطرحت بجامعتنا السنة اللي فاتت.",
+     "simple": "last year = was (not) + V3. مثال: The course was not offered last term.",
+     "wrong": {
+      "0": "had not been ما فيه حدث ماضي ثاني.",
+      "1": "has not been ما يركب مع last year.",
+      "3": "is not حاضر."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "pb36",
+     "stem": "the box ............................. from recycled paper.",
+     "opts": [
+      "was made",
+      "was making",
+      "made",
+      "make"
+     ],
+     "ans": 0,
+     "count": 3,
+     "refs": [
+      [
+       1,
+       null
+      ],
+      [
+       32,
+       null
+      ],
+      [
+       34,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "the box … from recycled paper",
+     "why": "الصندوق ما يسوي نفسه. انسوى قبل: was made.",
+     "mind": "الكرتون ما يصنع نفسه، أحد صنعه: was made.",
+     "tr": "الصندوق انصنع من ورق معاد تدويره.",
+     "simple": "الشي اللي ينسوى فيه ياخذ be + V3. مثال: The cake was made by Mom.",
+     "wrong": {
+      "1": "was making يعني الصندوق هو اللي يصنع.",
+      "2": "made لحالها يبيلها be.",
+      "3": "make مضارع ومعلوم."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "pb748",
+     "stem": "Ali was …………… to the hospital immediately after the accident.",
+     "opts": [
+      "taken",
+      "took",
+      "takin",
+      "take"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       20,
+       92
+      ]
+     ],
+     "err": false,
+     "clue": "Ali was … to the hospital",
+     "why": "was قبل الفراغ. وعلي انشال: taken.",
+     "mind": "علي ما راح لحاله، انشال للمستشفى: taken.",
+     "tr": "علي انشال للمستشفى على طول بعد الحادث.",
+     "simple": "was + V3. والـ V3 من take هي taken. مثال: She was taken home.",
+     "wrong": {
+      "1": "took ماضي، ما يجي بعد was.",
+      "2": "takin مكتوبة غلط.",
+      "3": "take أصلي، ما يجي بعد was."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "pb793",
+     "stem": "The majority of smartphones ……………..........….in factories in China.",
+     "opts": [
+      "produce",
+      "are producing",
+      "are produce",
+      "are produced"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       21,
+       97
+      ]
+     ],
+     "err": false,
+     "clue": "in factories in China",
+     "why": "الجوالات تنصنع: are produced.",
+     "mind": "مصانع الصين تنتج، والجوالات تنتج فيها: are produced.",
+     "tr": "أغلب الجوالات الذكية تنصنع في مصانع بالصين.",
+     "simple": "smartphones جمع، وحقيقة: are + V3. مثال: Cars are produced in Japan.",
+     "wrong": {
+      "0": "produce يعني الجوالات تنتج شي.",
+      "1": "are producing معلوم.",
+      "2": "are produce غلط. بعد are يجي V3."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "pb905",
+     "stem": "The chocolate cake ………………. before my father came home.",
+     "opts": [
+      "at",
+      "was eating",
+      "eaten",
+      "was eaten"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       24,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "before my father came home",
+     "why": "الكيكة انأكلت قبل ما يجي أبوي: was eaten.",
+     "mind": "أبوي وصل، والكيكة خلصت: was eaten.",
+     "tr": "كيكة الشوكولاتة انأكلت قبل ما يرجع أبوي البيت.",
+     "simple": "cake مفرد وماضي: was + V3. مثال: The pizza was eaten fast.",
+     "wrong": {
+      "0": "at حرف، مو فعل.",
+      "1": "was eating يعني الكيكة تاكل.",
+      "2": "eaten ناقصة be."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "pb1099",
+     "stem": "Excellent cheese ………..only in France.",
+     "opts": [
+      "isn't made",
+      "doesn't make",
+      "isn't maken",
+      "hasn't made"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       29,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "only in France",
+     "why": "الجبن ينصنع، وحقيقة دايمة: isn't made.",
+     "mind": "الجبن الممتاز ما ينصنع غير بفرنسا: isn't made.",
+     "tr": "الجبن الممتاز ما ينصنع إلا بفرنسا.",
+     "simple": "نفي المجهول: isn't + V3. مثال: This tea isn't grown here.",
+     "wrong": {
+      "1": "doesn't make يعني الجبن يصنع شي.",
+      "2": "maken مو كلمة. الصح made.",
+      "3": "hasn't made معلوم."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "pb1287",
+     "stem": "Most fashionable clothing …….....….. in Italy.",
+     "opts": [
+      "is made",
+      "make",
+      "is making",
+      "made"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       34,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "in Italy",
+     "why": "الملابس تنصنع، حقيقة: is made.",
+     "mind": "الموضة تخرج من إيطاليا: is made.",
+     "tr": "أغلب الملابس العصرية تنصنع في إيطاليا.",
+     "simple": "clothing مفرد (ما ينعد): is + V3. مثال: Most coffee is grown in Brazil.",
+     "wrong": {
+      "1": "make يعني الملابس تصنع.",
+      "2": "is making معلوم.",
+      "3": "made ناقصة be."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "pb1322",
+     "stem": "I asked for something to drink, and I ………..… a glass of water.",
+     "opts": [
+      "was given",
+      "has given",
+      "gives",
+      "gave"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       35,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "I asked … and I … a glass of water",
+     "why": "أنا طلبت، وأحد عطاني: was given.",
+     "mind": "طلبت موية، وانعطيت كاسة: was given.",
+     "tr": "طلبت شي أشربه، وعطوني كاسة موية.",
+     "simple": "المجهول مع الشخص: I was given + الشي. مثال: She was given a gift.",
+     "wrong": {
+      "1": "has given يعني أنا اللي عطيت.",
+      "2": "gives حاضر، ومع I غلط.",
+      "3": "gave يعني أنا عطيت أحد."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "pb1615",
+     "stem": "Which of the underlined words or phrases is INCORRECT? The company’s management made sure the plan was research well before going ahead with it.",
+     "opts": [
+      "company’s",
+      "research",
+      "well",
+      "it"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       42,
+       96
+      ]
+     ],
+     "err": true,
+     "clue": "the plan was research",
+     "why": "was قبلها، فلازم V3: researched.",
+     "mind": "الخطة انبحثت زين، ما بحثت: was researched.",
+     "tr": "إدارة الشركة تأكدت إن الخطة انبحثت زين قبل ما يبدون.",
+     "simple": "was + V3 مو V1. research غلط، والصح researched. مثال: The plan was checked.",
+     "wrong": {
+      "0": "company's صح.",
+      "2": "well صح.",
+      "3": "it صح."
+     },
+     "trick": "N"
+    }
+   ]
+  }
+ ]
+}

@@ -69,7 +69,7 @@
     "busy"
    ],
    "ex": "<b class=\"k\">Look!</b> It <b class=\"v\">is raining</b>.",
-   "ar": "شوف! تمطر.",
+   "ar": "{شوفي|شوف}! تمطر.",
    "check": {
     "q": "Listen! Someone ____ at the door.",
     "opts": [

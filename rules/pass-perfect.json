@@ -1,0 +1,880 @@
+{
+ "slug": "pass-perfect",
+ "title": "المجهول: التام والمستمر",
+ "en": "Passive: Perfect & Continuous",
+ "family": "المبني للمجهول",
+ "stats": {
+  "total": 24,
+  "unique": 22,
+  "models": 18
+ },
+ "lesson": [
+  {
+   "t": "كيف أفكر",
+   "lines": [
+    "الفاعل يسوي الفعل ولا ينسوى فيه؟",
+    "ينسوى فيه = be + V3.",
+    "الزمن من الكلمة الدليل، وبعدها مفرد ولا جمع."
+   ],
+   "pairs": [
+    [
+     "is / are + V3",
+     "الحين أو عادة"
+    ],
+    [
+     "was / were + V3",
+     "ماضي خلص"
+    ],
+    [
+     "has / had been + V3",
+     "تام"
+    ],
+    [
+     "will / must + be + V3",
+     "بعد فعل ناقص"
+    ]
+   ],
+   "ex": "The food <b class=\"v\">has been eaten</b>.",
+   "ar": "الأكل انأكل، والصحون فاضية الحين.",
+   "check": {
+    "q": "Many trees ____ since 2010.",
+    "opts": [
+     "were planted",
+     "have been planted",
+     "have planted",
+     "planted"
+    ],
+    "ans": 1,
+    "why": "since = has / have been + V3."
+   }
+  },
+  {
+   "t": "التام",
+   "lines": [
+    "has / have been + V3 = للحين.",
+    "had been + V3 = قبل حدث ماضي."
+   ],
+   "pairs": [
+    [
+     "has been + V3",
+     "since، for، over the last، today"
+    ],
+    [
+     "had been + V3",
+     "By the time، I came and saw"
+    ]
+   ],
+   "ex": "When {Name} arrived, the cake <b class=\"v\">had been eaten</b>.",
+   "ar": "لما {وصلت|وصل} {name}، كانت الكيكة انأكلت.",
+   "check": {
+    "q": "When I got there, the tickets ____.",
+    "opts": [
+     "were selling",
+     "had been sold",
+     "have sold",
+     "sold"
+    ],
+    "ans": 1,
+    "why": "قبل got there: had been sold."
+   }
+  },
+  {
+   "t": "المستمر",
+   "lines": [
+    "is / are being + V3 = ينسوى الحين.",
+    "was / were being + V3 = كان ينسوى بالماضي."
+   ],
+   "chips": [
+    "now",
+    "still",
+    "this semester",
+    "when he …"
+   ],
+   "ex": "My car <b class=\"v\">is being fixed</b> now.",
+   "ar": "سيارتي تنصلح الحين.",
+   "check": {
+    "q": "The road ____ at the moment.",
+    "opts": [
+     "is repaired",
+     "is being repaired",
+     "repairs",
+     "has repaired"
+    ],
+    "ans": 1,
+    "why": "at the moment = is being + V3."
+   }
+  },
+  {
+   "t": "الفخاخ",
+   "lines": [
+    "ago مو دايم was. لو فيه حدث ماضي أقدم، had been.",
+    "been بعد has، وbeing بعد is."
+   ],
+   "ex": "I was happy that my paper <b class=\"v\">had been scored</b> two days ago.",
+   "ar": "التصحيح صار قبل فرحتي.",
+   "check": {
+    "q": "The window ____ broken. Someone threw a ball.",
+    "opts": [
+     "has being",
+     "has been",
+     "is been",
+     "been"
+    ],
+    "ans": 1,
+    "why": "has + been + V3."
+   }
+  }
+ ],
+ "review": {
+  "rule": "المجهول مع التام والمستمر.",
+  "think": "كيف أفكر: يسوي ولا ينسوى فيه؟ ← be + V3 ← الزمن من الدليل ← مفرد ولا جمع.",
+  "formula": "<b class=\"v\">has / had been</b> + V3 · <b class=\"v\">is / was being</b> + V3",
+  "see": [
+   [
+    "By the time / I saw",
+    "had been + V3",
+    "10/10"
+   ],
+   [
+    "since / for / today",
+    "has been + V3",
+    "7/7"
+   ],
+   [
+    "still / when …",
+    "is / was being + V3",
+    "3/3"
+   ]
+  ],
+  "traps": [
+   [
+    "has being sold",
+    "has been sold"
+   ],
+   [
+    "is still repaired",
+    "is still being repaired"
+   ],
+   [
+    "was happy … scored two days ago",
+    "had been scored"
+   ]
+  ],
+  "mind": "been مع has، وbeing مع is. لا تبدلينها."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "حدث ماضي ثاني (came، saw، By the time) ← had been + V3",
+   "how": "الجملة فيها حدث ماضي، والفراغ صار قبله؟ اختاري had been + V3.",
+   "test": "جربته على 10 أسئلة. نجح في 10.",
+   "except": []
+  },
+  {
+   "key": "T2",
+   "name": "since / for / over the last / today ← has been + V3",
+   "how": "مدة لين الحين؟ اختاري has أو have been + V3.",
+   "test": "جربته على 7 أسئلة. نجح في 7.",
+   "except": []
+  },
+  {
+   "key": "T3",
+   "name": "now / still / when … ← is / was being + V3",
+   "how": "الفعل كان ينسوى وقتها؟ اختاري is أو was being + V3.",
+   "test": "جربته على 3 أسئلة. نجح في 3.",
+   "except": []
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: had been + V3",
+   "qs": [
+    {
+     "id": "pp344",
+     "stem": "By the time Maria arrived at the meeting, the main topic ……………….",
+     "opts": [
+      "had been discussed",
+      "being discussed",
+      "is discussed",
+      "discussed"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       10,
+       78
+      ]
+     ],
+     "err": false,
+     "clue": "By the time Maria arrived",
+     "why": "النقاش خلص قبل ما توصل: had been discussed.",
+     "mind": "ماريا وصلت متأخرة، والموضوع انتهى: had been discussed.",
+     "tr": "لما وصلت ماريا للاجتماع، كان الموضوع الأساسي انناقش.",
+     "simple": "By the time + ماضي = had been + V3. مثال: The food had been eaten.",
+     "wrong": {
+      "1": "being discussed ناقصة.",
+      "2": "is discussed حاضر.",
+      "3": "discussed يعني الموضوع ناقش."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pp466",
+     "stem": "When I came to campus this morning, I saw that the old university building …..….. into a sports club.",
+     "opts": [
+      "turned",
+      "is turned",
+      "being turned",
+      "had been turned"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       13,
+       80
+      ]
+     ],
+     "err": false,
+     "clue": "I came … I saw that",
+     "why": "التحويل صار قبل ما أشوف: had been turned.",
+     "mind": "المبنى القديم صار نادي قبل وصولي: had been turned.",
+     "tr": "لما جيت الجامعة الصبح، شفت إن المبنى القديم تحول نادي رياضي.",
+     "simple": "حدث أقدم من came و saw: had been + V3. مثال: I saw the door had been opened.",
+     "wrong": {
+      "0": "turned يعني المبنى حوّل شي.",
+      "1": "is turned حاضر.",
+      "2": "being turned ناقصة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pp522",
+     "stem": "When I came to school this morning. I realized that class ................... to another room.",
+     "opts": [
+      "had been moved",
+      "being moved",
+      "is moved",
+      "moved"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       15,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "I came … I realized",
+     "why": "الكلاس انتقل قبل ما أوصل: had been moved.",
+     "mind": "وصلت، والكلاس مو مكانه: had been moved.",
+     "tr": "لما جيت المدرسة الصبح، انتبهت إن الكلاس انتقل لغرفة ثانية.",
+     "simple": "حدث أقدم من came: had been + V3. مثال: I found the room had been changed.",
+     "wrong": {
+      "1": "being moved ناقصة.",
+      "2": "is moved حاضر.",
+      "3": "moved يعني الكلاس نقل شي."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pp622",
+     "stem": "When I came home and logged onto the course platform, I saw that the grades……",
+     "opts": [
+      "reported",
+      "are reported",
+      "being reported",
+      "had been reported"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       17,
+       85
+      ]
+     ],
+     "err": false,
+     "clue": "I came home … I saw",
+     "why": "الدرجات انرصدت قبل ما أدخل: had been reported.",
+     "mind": "دخلت المنصة، والدرجات جاهزة من قبل: had been reported.",
+     "tr": "لما رجعت البيت ودخلت المنصة، شفت إن الدرجات انرصدت.",
+     "simple": "حدث أقدم من saw: had been + V3. مثال: I saw the results had been posted.",
+     "wrong": {
+      "0": "reported يعني الدرجات رصدت.",
+      "1": "are reported حاضر.",
+      "2": "being reported ناقصة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pp693",
+     "stem": "She went home only to see that the house….........… upside down by her children.",
+     "opts": [
+      "is turned",
+      "being turned",
+      "turned",
+      "had been turned"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       19,
+       77
+      ]
+     ],
+     "err": false,
+     "clue": "She went home only to see",
+     "why": "البيت انقلب قبل ما ترجع: had been turned.",
+     "mind": "رجعت، والعيال قالبين البيت: had been turned.",
+     "tr": "رجعت البيت وتفاجأت إن عيالها قالبين البيت فوق تحت.",
+     "simple": "حدث أقدم من went و see: had been + V3. مثال: She saw the room had been cleaned.",
+     "wrong": {
+      "0": "is turned حاضر.",
+      "1": "being turned ناقصة.",
+      "2": "turned يعني البيت قلب شي."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pp969",
+     "stem": "Before going to university, I didn't know that psychology ........ for more than 150 years.",
+     "opts": [
+      "had been studied",
+      "being studied",
+      "is studied",
+      "studied"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       26,
+       73
+      ]
+     ],
+     "err": false,
+     "clue": "I didn't know that … for more than 150 years",
+     "why": "الدراسة صارت قبل ما أعرف: had been studied.",
+     "mind": "150 سنة قبل ما أدري: had been studied.",
+     "tr": "قبل الجامعة، ما كنت أدري إن علم النفس يندرس من أكثر من 150 سنة.",
+     "simple": "مدة قبل حدث ماضي = had been + V3. مثال: I didn't know it had been closed for years.",
+     "wrong": {
+      "1": "being studied ناقصة.",
+      "2": "is studied حاضر.",
+      "3": "studied يعني علم النفس درس."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pp1557",
+     "stem": "Sam arrived late to the party. By the time he came, the cake ……………..",
+     "opts": [
+      "had been eaten",
+      "being eaten",
+      "is eaten",
+      "ate"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       41,
+       78
+      ]
+     ],
+     "err": false,
+     "clue": "By the time he came",
+     "why": "الكيكة خلصت قبل ما يوصل: had been eaten.",
+     "mind": "سام وصل، والكيكة صارت فتات: had been eaten.",
+     "tr": "سام وصل الحفلة متأخر. لما جا، كانت الكيكة انأكلت.",
+     "simple": "By the time + ماضي = had been + V3. مثال: By the time I came, it had been sold.",
+     "wrong": {
+      "1": "being eaten ناقصة.",
+      "2": "is eaten حاضر.",
+      "3": "ate يعني الكيكة أكلت."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "pp1289",
+     "stem": "When we talked to the owners, we learnt that the car ……………….",
+     "opts": [
+      "is already selling",
+      "was already selling",
+      "has already being sold",
+      "had already being sold"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       34,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "we learnt that",
+     "why": "البيع صار قبل ما نعرف: had already been sold.",
+     "mind": "وصلنا، والسيارة مبيوعة من قبل: had already been sold.",
+     "tr": "لما كلمنا الملاك، عرفنا إن السيارة انباعت خلاص.",
+     "simple": "حدث أقدم من learnt: had been + V3. مثال: We heard the house had been sold.",
+     "wrong": {
+      "0": "is already selling يعني السيارة تبيع.",
+      "1": "was already selling معلوم.",
+      "2": "has ما يركب مع learnt."
+     },
+     "trick": "T1",
+     "note": "الخيار الصح في الملف مكتوب had already being sold، وهذا غلط كتابة. الصح لغويًا had already been sold."
+    },
+    {
+     "id": "pp125",
+     "stem": "When I logged on to the course website, I was happy to find that my paper ...... two days ago.",
+     "opts": [
+      "had been scored",
+      "being scored",
+      "is scored",
+      "scored"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       4,
+       65
+      ]
+     ],
+     "err": false,
+     "clue": "was happy … two days ago",
+     "why": "التصحيح صار قبل ما أدخل الموقع: had been scored.",
+     "mind": "الدرجة انرصدت قبل فرحتي بيومين: had been scored.",
+     "tr": "لما دخلت موقع الكورس، فرحت إن ورقتي انصححت قبل يومين.",
+     "simple": "حدث أقدم من حدث ماضي = had been + V3. ago هنا ما تحسم. مثال: I saw the car had been sold.",
+     "wrong": {
+      "1": "being scored ناقصة.",
+      "2": "is scored حاضر.",
+      "3": "scored يعني الورقة صححت شي."
+     },
+     "trick": "T1",
+     "note": "استثناء لتريك ago في الماضي البسيط: الحدث أقدم من was happy."
+    },
+    {
+     "id": "pp1682",
+     "stem": "Things could have been a lot easier if we ……………..enough money.",
+     "opts": [
+      "are giving",
+      "were given",
+      "have been giving",
+      "had been given"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       44,
+       23
+      ]
+     ],
+     "err": false,
+     "clue": "could have been … if we",
+     "why": "شرطية ثالثة + مجهول: had been given.",
+     "mind": "الفلوس ما جتنا، فالأمور صعبت: had been given.",
+     "tr": "كانت الأمور بتكون أسهل بكثير لو انعطينا فلوس كفاية.",
+     "simple": "if + had + V3، والمجهول had been + V3. مثال: If we had been told, we would have come.",
+     "wrong": {
+      "0": "are giving حاضر ومعلوم.",
+      "1": "were given للشرطية الثانية.",
+      "2": "have been giving معلوم."
+     },
+     "trick": "T1"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: has / have been + V3",
+   "qs": [
+    {
+     "id": "pp224",
+     "stem": "The city has really changed over the last few years; many new buildings ……..............",
+     "opts": [
+      "built",
+      "were built",
+      "have built",
+      "have been built"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       6,
+       87
+      ]
+     ],
+     "err": false,
+     "clue": "over the last few years",
+     "why": "من سنين وللحين: have been built.",
+     "mind": "المدينة تتغير، والمباني تنبني من سنين: have been built.",
+     "tr": "المدينة تغيرت مرة بالسنين الأخيرة؛ انبنت مباني جديدة كثير.",
+     "simple": "over the last few years = have been + V3. مثال: Many roads have been built.",
+     "wrong": {
+      "0": "built ناقصة be.",
+      "1": "were built ما يركب مع over the last years.",
+      "2": "have built يعني المباني بنت."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "pp542",
+     "stem": "The food science course .................... by several different teachers.",
+     "opts": [
+      "was teaching",
+      "has taught",
+      "has been teaching",
+      "has been taught"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       15,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "by several different teachers",
+     "why": "المادة تندرس من معلمين، وللحين: has been taught.",
+     "mind": "معلمين كثير مروا على المادة: has been taught.",
+     "tr": "مادة علوم الأغذية درّسها معلمين مختلفين.",
+     "simple": "course مفرد: has been + V3. مثال: This class has been taught by Ali.",
+     "wrong": {
+      "0": "was teaching يعني المادة تدرّس.",
+      "1": "has taught معلوم.",
+      "2": "has been teaching معلوم."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "pp625",
+     "stem": "Our university .......…… by over 100,000 people.",
+     "opts": [
+      "has been attending",
+      "has been attended",
+      "has attended",
+      "was attended"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       17,
+       88
+      ]
+     ],
+     "err": false,
+     "clue": "by over 100,000 people",
+     "why": "الجامعة ينداوم فيها: has been attended.",
+     "mind": "مية ألف طالب مروا من بوابتها: has been attended.",
+     "tr": "جامعتنا داوم فيها أكثر من مية ألف شخص.",
+     "simple": "by + ناس = مجهول. وللحين: has been + V3. مثال: The museum has been visited by many.",
+     "wrong": {
+      "0": "has been attending يعني الجامعة تداوم.",
+      "2": "has attended معلوم.",
+      "3": "was attended ممكن، بس has been أنسب لعدد للحين."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "pp678",
+     "stem": "The Holy Mosque in Makah …… by billions of pilgrims for hundreds of years.",
+     "opts": [
+      "was visiting",
+      "has visited",
+      "has been visiting",
+      "has been visited"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       19,
+       62
+      ]
+     ],
+     "err": false,
+     "clue": "for hundreds of years",
+     "why": "الحرم يزار من مئات السنين وللحين: has been visited.",
+     "mind": "مئات السنين والحجاج ما وقفوا: has been visited.",
+     "tr": "الحرم في مكة يزوره مليارات الحجاج من مئات السنين.",
+     "simple": "for + مدة وللحين = has been + V3. مثال: The city has been loved for years.",
+     "wrong": {
+      "0": "was visiting يعني الحرم يزور.",
+      "1": "has visited معلوم.",
+      "2": "has been visiting معلوم."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "pp743",
+     "stem": "Since the time of the Prophet Ibrahim, the Holy Mosque in Makkah ………….. by billions of pilgrims.",
+     "opts": [
+      "was visited",
+      "has visited",
+      "has been visiting",
+      "has been visited"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       20,
+       87
+      ]
+     ],
+     "err": false,
+     "clue": "Since the time of … Ibrahim",
+     "why": "Since = من وقت قديم وللحين: has been visited.",
+     "mind": "من زمن إبراهيم عليه السلام والزوار ما انقطعوا: has been visited.",
+     "tr": "من زمن النبي إبراهيم، والحرم في مكة يزوره مليارات الحجاج.",
+     "simple": "Since + بداية = has been + V3. مثال: The house has been empty since 2010.",
+     "wrong": {
+      "0": "was visited ما يركب مع Since.",
+      "1": "has visited معلوم.",
+      "2": "has been visiting معلوم."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "pp1143",
+     "stem": "Too many phone calls ...................... from my phone today. The battery's now dead.",
+     "opts": [
+      "are made",
+      "are making",
+      "have been made",
+      "have been making"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       30,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "today … The battery's now dead",
+     "why": "المكالمات انسوت اليوم، والنتيجة الحين: have been made.",
+     "mind": "البطارية ماتت من كثر الاتصالات: have been made.",
+     "tr": "مكالمات كثير انسوت من جوالي اليوم. البطارية خلصت.",
+     "simple": "today ونتيجة الحين = have been + V3. مثال: Many emails have been sent today.",
+     "wrong": {
+      "0": "are made للعادة.",
+      "1": "are making معلوم.",
+      "3": "have been making معلوم."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "pp1333",
+     "stem": "These profits …….....…… over the past couple of years.",
+     "opts": [
+      "are made",
+      "are making",
+      "have been made",
+      "have been making"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       35,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "over the past couple of years",
+     "why": "الأرباح انجمعت من سنتين وللحين: have been made.",
+     "mind": "سنتين والأرباح تتجمع: have been made.",
+     "tr": "هالأرباح انجمعت خلال السنتين اللي فاتت.",
+     "simple": "over the past = have been + V3. مثال: Changes have been made over the years.",
+     "wrong": {
+      "0": "are made للعادة.",
+      "1": "are making معلوم.",
+      "3": "have been making معلوم."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "pp810",
+     "stem": "This book ..................... for university students.",
+     "opts": [
+      "written",
+      "had written",
+      "being written",
+      "has been written"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       22,
+       74
+      ]
+     ],
+     "err": false,
+     "clue": "for university students",
+     "why": "الكتاب انكتب، ونتيجته الحين: has been written.",
+     "mind": "الكتاب جاهز للطلاب الحين: has been written.",
+     "tr": "هالكتاب انكتب لطلاب الجامعة.",
+     "simple": "نتيجة الحين، بدون وقت: has been + V3. مثال: This app has been made for kids.",
+     "wrong": {
+      "0": "written ناقصة be.",
+      "1": "had written معلوم.",
+      "2": "being written ناقصة."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "pp1059",
+     "stem": "I’m afraid you’re late for dinner. All the food has ……… .",
+     "opts": [
+      "been taken",
+      "been eating",
+      "eaten",
+      "ate"
+     ],
+     "ans": 0,
+     "count": 3,
+     "refs": [
+      [
+       28,
+       83
+      ],
+      [
+       36,
+       null
+      ],
+      [
+       38,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "All the food has ___",
+     "why": "has قبل الفراغ. والأكل انشال: been taken.",
+     "mind": "تأخرت، والصحون فاضية: been taken.",
+     "tr": "آسفة، تأخرت على العشا. الأكل كله انشال.",
+     "simple": "has + been + V3. مثال: The tickets have been sold.",
+     "wrong": {
+      "1": "been eating يعني الأكل ياكل.",
+      "2": "eaten يعني الأكل أكل.",
+      "3": "ate ما تجي بعد has."
+     },
+     "trick": "N",
+     "note": "في نموذج 36، نموذج 38 الخيارات مرتبة أو مكتوبة بشكل ثاني، والجواب نفسه."
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "دفعة 3: being + V3",
+   "qs": [
+    {
+     "id": "pp754",
+     "stem": "The computer graphics course that …………… this semester is taught by the same teacher who teaches IT.",
+     "opts": [
+      "offered",
+      "be offered",
+      "is offering",
+      "is being offered"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       20,
+       98
+      ]
+     ],
+     "err": false,
+     "clue": "this semester",
+     "why": "المادة تنطرح هالترم، الحين: is being offered.",
+     "mind": "هالترم والمادة مطروحة الحين: is being offered.",
+     "tr": "مادة الجرافيكس اللي تنطرح هالترم يدرسها نفس معلم IT.",
+     "simple": "this semester = الحين: is being + V3. مثال: A new course is being taught now.",
+     "wrong": {
+      "0": "offered ناقصة be.",
+      "1": "be offered ناقصة.",
+      "2": "is offering يعني المادة تطرح."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "pp1328",
+     "stem": "Mike: Is that your laptop? Paul: No, it's Tom's. My laptop …...……",
+     "opts": [
+      "is still repaired",
+      "is still repairing",
+      "is still being repaired",
+      "has still been repairing"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       35,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "My laptop … still",
+     "why": "اللابتوب في الصيانة الحين: is still being repaired.",
+     "mind": "لابتوبي عند الفني للحين: is still being repaired.",
+     "tr": "لا، هذا حق توم. لابتوبي للحين ينصلح.",
+     "simple": "still + الحين = is being + V3. مثال: My car is still being fixed.",
+     "wrong": {
+      "0": "is still repaired ناقصة being.",
+      "1": "is still repairing يعني اللابتوب يصلح.",
+      "3": "has still been repairing معلوم."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "pp831",
+     "stem": "The man………….by a dog when he climbed over a wall and reached safely.",
+     "opts": [
+      "is being chased",
+      "has been chased",
+      "was being chased",
+      "have been chased"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       22,
+       95
+      ]
+     ],
+     "err": false,
+     "clue": "when he climbed",
+     "why": "المطاردة كانت شغالة لما تسلق: was being chased.",
+     "mind": "الكلب يطارد، والرجال يركض لين الجدار: was being chased.",
+     "tr": "الرجال كان يطارده كلب لما تسلق الجدار ونجا.",
+     "simple": "حدث كان شغال بالماضي: was being + V3. مثال: He was being followed.",
+     "wrong": {
+      "0": "is being حاضر، والقصة ماضي.",
+      "1": "has been ما يركب مع when climbed.",
+      "3": "have been مع man غلط."
+     },
+     "trick": "T3"
+    }
+   ]
+  }
+ ]
+}

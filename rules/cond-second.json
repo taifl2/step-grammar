@@ -55,7 +55,7 @@
     "الشكل ماضي، بس المعنى الحين."
    ],
    "ex": "If {Name} <b class=\"v\">had</b> time, {he} <b class=\"v\">would travel</b>.",
-   "ar": "لو {name} {عندها|عنده} وقت، {سافرت|سافر}. بس ما عنده.",
+   "ar": "لو {name} {عندها|عنده} وقت، {سافرت|سافر}. بس ما {عندها|عنده}.",
    "check": {
     "q": "If she knew the answer, she ____ us.",
     "opts": [
@@ -102,7 +102,7 @@
     "Would it be ok if"
    ],
    "ex": "I <b class=\"v\">would help</b> if I <b class=\"v\">could</b>, but I'm busy.",
-   "ar": "كان ساعدت لو أقدر، بس مشغولة.",
+   "ar": "كان ساعدت لو أقدر، بس {مشغولة|مشغول}.",
    "check": {
     "q": "Would it be ok if I ____ the window?",
     "opts": [
@@ -119,7 +119,7 @@
    "t": "الفرق عن الأولى",
    "lines": [
     "الأولى: ممكن يصير. الثانية: خيال أو صعب.",
-    "V1 مع will. V2 مع would. لا تخلطينها."
+    "V1 مع will. V2 مع would. لا {تخلطينها|تخلطها}."
    ],
    "pairs": [
     [
@@ -236,7 +236,7 @@
      "err": false,
      "clue": "I would … If I ___ you",
      "why": "لو كنت مكانك = خيال. والجواب were.",
-     "mind": "If I were you = لو كنت مكانك. دايم were.",
+     "mind": "المسلسل السعودي لو كنت مكانك: were.",
      "tr": "لو كنت مكانك، أكيد بتفرج المسلسل السعودي الجديد.",
      "simple": "were مع I في الخيال. مثال: If I were you, I would rest.",
      "wrong": {
@@ -266,7 +266,7 @@
      "err": false,
      "clue": "I wouldn't … if I ___ you",
      "why": "would بالجهة الأولى. لو كنت مكانك: were.",
-     "mind": "If I were you = لو كنت مكانك. دايم were.",
+     "mind": "تاريخ الفن؟ لو كنت مكانك ما درسته: were.",
      "tr": "ما كنت بدرس تاريخ الفن لو كنت مكانك.",
      "simple": "if ممكن تجي بالآخر. مثال: I wouldn't go if I were you.",
      "wrong": {
@@ -296,7 +296,7 @@
      "err": false,
      "clue": "I'd stop",
      "why": "I'd = I would. لو كنت مكانك: were.",
-     "mind": "If I were you = لو كنت مكانك. دايم were.",
+     "mind": "الحلا والسنون: لو كنت مكانك، were.",
      "tr": "لو كنت مكانك، وقفت أكل حلا كثير. بيخرب سنونك.",
      "simple": "I'd stop = I would stop. مثال: If I were you, I'd sleep.",
      "wrong": {
@@ -326,7 +326,7 @@
      "err": false,
      "clue": "I would start",
      "why": "لو كنت مكانك = خيال. were.",
-     "mind": "If I were you = لو كنت مكانك. دايم were.",
+     "mind": "الصحيان بدري نصيحة: If I were you.",
      "tr": "لو كنت مكانك، بديت أصحى بدري أكثر.",
      "simple": "were مع I. مثال: If I were you, I would wake up early.",
      "wrong": {
@@ -356,7 +356,7 @@
      "err": false,
      "clue": "I wouldn't go … if I ___ you",
      "why": "would بالجهة الأولى. were.",
-     "mind": "If I were you = لو كنت مكانك. دايم were.",
+     "mind": "هالجامعة؟ لو كنت مكانك ما رحت: were.",
      "tr": "ما كنت بروح هالجامعة لو كنت مكانك.",
      "simple": "were مع الكل في الخيال. مثال: I wouldn't buy it if I were you.",
      "wrong": {
@@ -386,7 +386,7 @@
      "err": false,
      "clue": "I would take",
      "why": "لو كنت مكانك. were.",
-     "mind": "If I were you = لو كنت مكانك. دايم were.",
+     "mind": "سنة الراحة نصيحة: If I were you.",
      "tr": "لو كنت مكانك، أخذت سنة راحة قبل الجامعة.",
      "simple": "were مع I. مثال: If I were you, I would travel.",
      "wrong": {
@@ -416,7 +416,7 @@
      "err": false,
      "clue": "I would study",
      "why": "لو كنت مكانك. were.",
-     "mind": "If I were you = لو كنت مكانك. دايم were.",
+     "mind": "الاقتصاد بدل القانون: نصيحة بـ were.",
      "tr": "لو كنت مكانك، درست اقتصاد بدل القانون.",
      "simple": "were مع I. مثال: If I were you, I would study math.",
      "wrong": {
@@ -446,7 +446,7 @@
      "err": false,
      "clue": "I would accept",
      "why": "لو كنت مكانك. were.",
-     "mind": "If I were you = لو كنت مكانك. دايم were.",
+     "mind": "العرض قدامك؟ لو كنت مكانك قبلته: were.",
      "tr": "لو كنت مكانك، قبلت العرض.",
      "simple": "were مع I. مثال: If I were you, I would say yes.",
      "wrong": {
@@ -480,7 +480,7 @@
      "err": false,
      "clue": "If I … a bird, I would fly",
      "why": "أنا مو طير، يعني خيال. were.",
-     "mind": "were مع الكل في الخيال.",
+     "mind": "الطير خيال، والخيال were.",
      "tr": "لو كنت طير، طرت بعيد عن هالبرد.",
      "simple": "الخيال ياخذ were مع I. مثال: If I were a fish, I would swim.",
      "wrong": {
@@ -510,7 +510,7 @@
      "err": false,
      "clue": "I would buy",
      "why": "would بالجهة الثانية، فبعد if: were rich.",
-     "mind": "were مع الكل في الخيال.",
+     "mind": "الغنى خيال، فنقول were rich.",
      "tr": "لو كنت غني، اشتريت بيت حلو.",
      "simple": "الخيال: were + صفة. مثال: If I were taller, I would play.",
      "wrong": {
@@ -540,7 +540,7 @@
      "err": false,
      "clue": "I would study",
      "why": "would بالجهة الثانية، فبعد if: were.",
-     "mind": "were مع الكل في الخيال.",
+     "mind": "العمر ما يرجع، فالخيال were younger.",
      "tr": "لو كنت أصغر، درست عشان أصير محامية.",
      "simple": "الخيال: were. مثال: If I were older, I would drive.",
      "wrong": {
@@ -604,7 +604,7 @@
      "err": false,
      "clue": "If she had more talent",
      "why": "had بجهة if = خيال. فالجواب would enroll.",
-     "mind": "V2 بجهة if، وwould بالجهة الثانية.",
+     "mind": "الموهبة ناقصة، ومدرسة الفن خيال: would enroll.",
      "tr": "لو عندها موهبة أكثر، سجلت في مدرسة الفن.",
      "simple": "if + V2 ← would + V1. مثال: If I had money, I would travel.",
      "wrong": {
@@ -634,7 +634,7 @@
      "err": false,
      "clue": "If Susan had more time",
      "why": "had = خيال، فالجواب would work out.",
-     "mind": "every day ما تكفي. شوفي جهة if: had.",
+     "mind": "وقت سوزان ناقص، والتمرين خيال: would.",
      "tr": "لو عند سوزان وقت أكثر، تمرنت كل يوم بعد المدرسة.",
      "simple": "every day هنا ما تعني صفرية. had يحسم. مثال: If he had time, he would read.",
      "wrong": {
@@ -664,7 +664,7 @@
      "err": false,
      "clue": "If I had more money … right now",
      "why": "had = خيال. فالجواب would buy.",
-     "mind": "V2 بجهة if، وwould بالجهة الثانية.",
+     "mind": "الفلوس ناقصة، والكتب بالخيال: would buy.",
      "tr": "لو عندي فلوس أكثر، اشتريت كل كتب الكورس الحين.",
      "simple": "right now = خيال الحين. would + V1. مثال: If I had a car, I would drive now.",
      "wrong": {
@@ -694,7 +694,7 @@
      "err": false,
      "clue": "If the teacher thought",
      "why": "thought = V2، يعني خيال. would teach.",
-     "mind": "V2 بجهة if، وwould بالجهة الثانية.",
+     "mind": "المعلم ما يشوفه مهم، فالشرح خيال: would.",
      "tr": "لو المعلم يشوف هالجزء مهم، كان شرحه لنا.",
      "simple": "if + V2 ← would + V1. مثال: If he knew, he would tell us.",
      "wrong": {
@@ -724,7 +724,7 @@
      "err": false,
      "clue": "If I were you",
      "why": "were you = لو كنت مكانك. الثانية would.",
-     "mind": "V2 بجهة if، وwould بالجهة الثانية.",
+     "mind": "السيارة اليابانية نصيحة خيال: would buy.",
      "tr": "لو كنت مكانك، اشتريت سيارة يابانية صغيرة.",
      "simple": "If I were you ← I would. مثال: If I were you, I would wait.",
      "wrong": {
@@ -754,7 +754,7 @@
      "err": false,
      "clue": "if I could, but I don't",
      "why": "could بجهة if، والواقع غير. فالجواب would.",
-     "mind": "but I don't = خيال = would.",
+     "mind": "الهندسة حلم، والدرجات واقفة: would.",
      "tr": "كان صرت مهندس لو أقدر، بس درجاتي مو زينة.",
      "simple": "could = V2 من can. والثانية would. مثال: I would help if I could.",
      "wrong": {
@@ -784,7 +784,7 @@
      "err": false,
      "clue": "if I could, but I am busy",
      "why": "could بجهة if، والواقع غير. would.",
-     "mind": "but + الواقع = خيال = would.",
+     "mind": "المشغول يحلم يساعد: would.",
      "tr": "كان سويتها لو أقدر، بس أنا مشغولة بشي ثاني.",
      "simple": "could + but = خيال. مثال: I would come if I could.",
      "wrong": {
@@ -822,7 +822,7 @@
      "err": false,
      "clue": "If I spoke French … but",
      "why": "spoke V2 = خيال. والمعنى قدرة: could.",
-     "mind": "خيال + قدرة = could.",
+     "mind": "الفرنسي حلم، ومساعدة الناس قدرة: could.",
      "tr": "لو أتكلم فرنسي، قدرت أساعد الناس، بس أتكلم إنجليزي بس.",
      "simple": "could = would + قدرة. مثال: If I had a car, I could drive you.",
      "wrong": {
@@ -852,7 +852,7 @@
      "err": false,
      "clue": "If I were less busy",
      "why": "were = خيال. فالجواب would.",
-     "mind": "V2 بجهة if، وwould بالجهة الثانية.",
+     "mind": "الانشغال مانعني، فالمساعدة would.",
      "tr": "لو كنت أقل انشغال، ساعدتك في واجبك.",
      "simple": "were ← would + V1. مثال: If I were free, I would come.",
      "wrong": {
@@ -882,7 +882,7 @@
      "err": false,
      "clue": "If Dave decided",
      "why": "decided V2 = خيال. فالجواب would buy.",
-     "mind": "V2 بجهة if، وwould بالجهة الثانية.",
+     "mind": "سيارة ديف لو انعرضت، would buy.",
      "tr": "لو ديف قرر يبيع سيارته، أظن بشتريها.",
      "simple": "if + V2 ← would + V1. مثال: If she sold it, I would buy it.",
      "wrong": {
@@ -918,7 +918,7 @@
      "err": false,
      "clue": "he would become",
      "why": "would بالجهة الثانية. فبعد if: studied.",
-     "mind": "V2 بجهة if، وwould بالجهة الثانية.",
+     "mind": "اجتهاد محمد خيال: studied.",
      "tr": "لو محمد اجتهد، صار مهندس عظيم.",
      "simple": "would + V1 ← if + V2. مثال: If he tried, he would win.",
      "wrong": {
@@ -948,7 +948,7 @@
      "err": false,
      "clue": "Would it be ok",
      "why": "Would بالسؤال، فبعد if: took.",
-     "mind": "Would + if + V2 = طلب مؤدب.",
+     "mind": "الاستراحة بأدب: Would it be ok if I took.",
      "tr": "عادي آخذ استراحة الحين؟",
      "simple": "Would it be ok if + V2 = طلب بأدب. مثال: Would you mind if I sat here?",
      "wrong": {
@@ -978,7 +978,7 @@
      "err": false,
      "clue": "what would you do",
      "why": "would بالسؤال. فبعد if: didn't.",
-     "mind": "V2 بجهة if، وwould بالجهة الثانية.",
+     "mind": "رفض الجامعة خيال: didn't.",
      "tr": "لو الجامعة ما قبلتك، وش بتسوي؟",
      "simple": "would ← if + V2. والنفي didn't. مثال: If it didn't rain, what would you do?",
      "wrong": {
@@ -1008,7 +1008,7 @@
      "err": false,
      "clue": "Would you work",
      "why": "Would بالسؤال. فبعد if: didn't have to.",
-     "mind": "V2 بجهة if، وwould بالجهة الثانية.",
+     "mind": "دوام بكرة بدون إجبار؟ خيال: didn't have to.",
      "tr": "بتشتغل بكرة لو ما كان لازم عليك؟",
      "simple": "would ← if + V2: didn't have to. مثال: Would you go if you didn't have to?",
      "wrong": {
@@ -1038,7 +1038,7 @@
      "err": false,
      "clue": "I'd be very frightened",
      "why": "I'd = I would. فبعد if: attacked.",
-     "mind": "I'd = would. فجهة if تاخذ V2.",
+     "mind": "الأسد ما هجم، فهو خيال: attacked.",
      "tr": "بخاف مرة لو أسد هجم علي.",
      "simple": "would ← if + V2. الأسد ما هجم، هذا خيال. مثال: I'd scream if I saw a snake.",
      "wrong": {
@@ -1090,7 +1090,7 @@
      "err": false,
      "clue": "If I … more time, I … more languages",
      "why": "خيال: الفراغ الأول had، والثاني would learn.",
-     "mind": "فراغين؟ ركبي النمط كامل: V2 ثم would.",
+     "mind": "وقت أكثر ولغات أكثر: had ثم would learn.",
      "tr": "لو عندي وقت أكثر، تعلمت لغات أكثر.",
      "simple": "if + V2 ، would + V1. مثال: If I had money, I would travel.",
      "wrong": {
@@ -1128,7 +1128,7 @@
      "err": false,
      "clue": "If I … more time, I … more",
      "why": "خيال: had ثم would learn.",
-     "mind": "فراغين؟ ركبي النمط كامل: V2 ثم would.",
+     "mind": "الوقت الزايد يجيب تعلم زايد: had / would learn.",
      "tr": "لو عندي وقت أكثر، تعلمت أكثر.",
      "simple": "if + V2 ، would + V1. مثال: If I had time, I would read more.",
      "wrong": {
@@ -1159,7 +1159,7 @@
      "err": true,
      "clue": "If I was you",
      "why": "لو كنت مكانك: were مو was. فالغلط was.",
-     "mind": "If I were you = لو كنت مكانك. دايم were.",
+     "mind": "مايك والنصيحة: If I were you، مو was.",
      "tr": "لو كنت مكانك، كان قلت لمايك نفس الكلام بالضبط.",
      "simple": "If I were you ثابتة دايم. مثال: If I were you, I would wait.",
      "wrong": {

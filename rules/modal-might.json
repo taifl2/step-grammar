@@ -1,0 +1,854 @@
+{
+ "slug": "modal-might",
+ "title": "الاحتمال والاستنتاج",
+ "en": "Possibility & Deduction",
+ "family": "الأفعال الناقصة",
+ "stats": {
+  "total": 23,
+  "unique": 21,
+  "models": 22
+ },
+ "lesson": [
+  {
+   "t": "كيف أفكر",
+   "lines": [
+    "تخمين؟ might أو may.",
+    "متأكد؟ must. مستحيل؟ can't أو couldn't.",
+    "بعد الفعل الناقص الفعل الأصلي: بدون to وبدون ing.",
+    "الاستثناء: ought to و have to و be able to."
+   ],
+   "pairs": [
+    [
+     "might / may",
+     "يمكن"
+    ],
+    [
+     "must",
+     "أكيد"
+    ],
+    [
+     "can't / couldn't",
+     "مستحيل"
+    ],
+    [
+     "must have + V3",
+     "أكيد صار قبل"
+    ]
+   ],
+   "ex": "He <b class=\"v\">might be</b> late.",
+   "ar": "يمكن يتأخر.",
+   "check": {
+    "q": "She isn't answering. She ____ be asleep.",
+    "opts": [
+     "might",
+     "should",
+     "shall",
+     "would"
+    ],
+    "ans": 0,
+    "why": "تخمين: might."
+   }
+  },
+  {
+   "t": "might و may",
+   "lines": [
+    "might + V1 = يمكن.",
+    "وللحين: might / may be + ing."
+   ],
+   "ex": "{Name} <b class=\"v\">might want</b> to rest.",
+   "ar": "{name} يمكن {تبي ترتاح|يبي يرتاح}.",
+   "check": {
+    "q": "Don't call now. He ____ be sleeping.",
+    "opts": [
+     "may",
+     "must to",
+     "can",
+     "shall"
+    ],
+    "ans": 0,
+    "why": "يمكن الحين: may be + ing."
+   }
+  },
+  {
+   "t": "الاستنتاج",
+   "lines": [
+    "must = أكيد. can't = مستحيل.",
+    "للماضي: must have + V3."
+   ],
+   "chips": [
+    "must have",
+    "can't be",
+    "couldn't possibly",
+    "you never know"
+   ],
+   "ex": "The street is wet. It <b class=\"v\">must have rained</b>.",
+   "ar": "الشارع مبلول. أكيد مطرت.",
+   "check": {
+    "q": "Her car is gone. She ____ left.",
+    "opts": [
+     "must have",
+     "might",
+     "can",
+     "should"
+    ],
+    "ans": 0,
+    "why": "أكيد صار: must have + V3."
+   }
+  },
+  {
+   "t": "الفخاخ",
+   "lines": [
+    "بعد might الفعل أصلي: might be، مو might been.",
+    "you never know = احتمال، مو أكيد."
+   ],
+   "ex": "It <b class=\"v\">might be</b> true.",
+   "ar": "يمكن يكون صحيح.",
+   "check": {
+    "q": "He might ____ the job.",
+    "opts": [
+     "gets",
+     "got",
+     "get",
+     "getting"
+    ],
+    "ans": 2,
+    "why": "بعد might: V1."
+   }
+  }
+ ],
+ "review": {
+  "rule": "يمكن، أكيد، أو مستحيل.",
+  "think": "كيف أفكر: يمكن ولا أكيد ولا مستحيل؟ ← الحين ولا ماضي؟",
+  "formula": "<b class=\"v\">might / must / can't</b> + V1 · <b class=\"v\">must have</b> + V3",
+  "see": [
+   [
+    "جملة خبرية + like / want / prefer",
+    "might",
+    "9/9"
+   ],
+   [
+    "أكيد صار قبل",
+    "must have + V3",
+    "2/2"
+   ],
+   [
+    "مستحيل (توه بادي، next month)",
+    "couldn't / can't",
+    "2/2"
+   ],
+   [
+    "بعد might / may",
+    "V1 أو be + ing",
+    "4/4"
+   ]
+  ],
+  "traps": [
+   [
+    "might been",
+    "might be"
+   ],
+   [
+    "might reduces",
+    "might reduce"
+   ],
+   [
+    "The train will be late (you never know)",
+    "might be late"
+   ]
+  ],
+  "mind": "might علامة استفهام، must علامة تعجب."
+ },
+ "tricks": [
+  {
+   "key": "T1",
+   "name": "جملة خبرية + like / want / prefer ← might",
+   "how": "تخمين عن شخص يبي أو يحب؟ اختاري might.",
+   "test": "جربته على 9 أسئلة. نجح في 9.",
+   "except": []
+  },
+  {
+   "key": "T2",
+   "name": "استنتاج عن الماضي ← must have + V3",
+   "how": "الدليل يقول أكيد صار؟ must have + V3.",
+   "test": "جربته على سؤالين. نجح في 2.",
+   "except": []
+  },
+  {
+   "key": "T3",
+   "name": "مستحيل ← couldn't / can't",
+   "how": "الدليل ينفي تمامًا؟ couldn't أو can't.",
+   "test": "جربته على سؤالين. نجح في 2.",
+   "except": [
+    "سؤال مشكوك فيه: can't تمشي بعد."
+   ]
+  },
+  {
+   "key": "T4",
+   "name": "بعد might / may ← V1",
+   "how": "بعد might أو may؟ V1 أو be + ing.",
+   "test": "جربته على 4 أسئلة. نجح في 4.",
+   "except": []
+  }
+ ],
+ "irregular": [],
+ "groups": [
+  {
+   "key": "g1",
+   "title": "دفعة 1: might = يمكن",
+   "qs": [
+    {
+     "id": "md69",
+     "stem": "Adam doesn't like football. He ……………. prefer to watch tennis.",
+     "opts": [
+      "must",
+      "could",
+      "might",
+      "should"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       2,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "doesn't like football … prefer",
+     "why": "احتمال: might.",
+     "mind": "آدم وكرة القدم ما يتفقون، يمكن التنس: might.",
+     "tr": "آدم ما يحب كورة القدم. يمكن يفضل يتفرج تنس.",
+     "simple": "might + V1 = يمكن. مثال: He might prefer tea.",
+     "wrong": {
+      "0": "must = أكيد.",
+      "1": "could ممكن، بس might أنسب للتخمين هنا.",
+      "3": "should نصيحة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "md107",
+     "stem": "Jenny needs this book for her course; she ………………. want us to buy it for her.",
+     "opts": [
+      "must to",
+      "might",
+      "can",
+      "must"
+     ],
+     "ans": 1,
+     "count": 1,
+     "refs": [
+      [
+       3,
+       87
+      ]
+     ],
+     "err": false,
+     "clue": "Jenny needs this book … want us to buy",
+     "why": "احتمال: might.",
+     "mind": "الكتاب ينقصها، يمكن تبينا نشتريه: might.",
+     "tr": "جيني تحتاج هالكتاب لكورسها؛ يمكن تبينا نشتريه لها.",
+     "simple": "might + V1. مثال: She might want help.",
+     "wrong": {
+      "0": "must to غلط.",
+      "2": "can قدرة.",
+      "3": "must = أكيد، والكلام تخمين."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "md264",
+     "stem": "You normally visit Canada. You …………. like to try Mexico this year.",
+     "opts": [
+      "must",
+      "could",
+      "might",
+      "should"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       7,
+       87
+      ]
+     ],
+     "err": false,
+     "clue": "You normally visit Canada",
+     "why": "احتمال: might like.",
+     "mind": "كندا كل سنة، يمكن المكسيك هالمرة: might.",
+     "tr": "عادة تزور كندا. يمكن تحب تجرب المكسيك هالسنة.",
+     "simple": "might + V1. مثال: You might like it.",
+     "wrong": {
+      "0": "must = أكيد.",
+      "1": "could ممكن، بس might أنسب.",
+      "3": "should نصيحة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "md435",
+     "stem": "The family visits London every year. This year they …….... like to try somewhere new.",
+     "opts": [
+      "must",
+      "could",
+      "might",
+      "should"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       12,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "The family visits London every year",
+     "why": "احتمال: might like.",
+     "mind": "لندن كل سنة، يمكن مكان جديد: might.",
+     "tr": "العيلة تزور لندن كل سنة. هالسنة يمكن يحبون يجربون مكان جديد.",
+     "simple": "might + V1. مثال: They might try Paris.",
+     "wrong": {
+      "0": "must = أكيد.",
+      "1": "could ممكن، بس might أنسب.",
+      "3": "should نصيحة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "md499",
+     "stem": "Ted lives far from the university; he …….. want to buy a car to get there in the morning.",
+     "opts": [
+      "can",
+      "could",
+      "might",
+      "should"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       14,
+       83
+      ]
+     ],
+     "err": false,
+     "clue": "Ted lives far from the university",
+     "why": "احتمال: might want.",
+     "mind": "تيد بعيد، والسيارة احتمال: might want.",
+     "tr": "تيد ساكن بعيد عن الجامعة؛ يمكن يبي يشتري سيارة.",
+     "simple": "might + V1. مثال: He might buy a car.",
+     "wrong": {
+      "0": "can قدرة.",
+      "1": "could ممكن، بس might أنسب.",
+      "3": "should نصيحة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "md856",
+     "stem": "Ted is in the university cafeteria; he …… want us to pick him up from there.",
+     "opts": [
+      "must to",
+      "must",
+      "could",
+      "might"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       23,
+       80
+      ]
+     ],
+     "err": false,
+     "clue": "Ted is in the university cafeteria",
+     "why": "احتمال: might want.",
+     "mind": "تيد بالكافتيريا، يمكن يبينا نوصله: might.",
+     "tr": "تيد بكافتيريا الجامعة؛ يمكن يبينا نمر عليه.",
+     "simple": "might + V1. مثال: He might need a ride.",
+     "wrong": {
+      "0": "must to غلط.",
+      "1": "must = أكيد.",
+      "2": "could ممكن، بس might أنسب."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "md980",
+     "stem": "Will just finished writing his final exam; he ............. want to go home and rest.",
+     "opts": [
+      "must",
+      "could",
+      "might",
+      "should"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       26,
+       84
+      ]
+     ],
+     "err": false,
+     "clue": "Will just finished writing his final exam",
+     "why": "احتمال: might want.",
+     "mind": "ويل خلص النهائي، يمكن يبي يرتاح: might.",
+     "tr": "ويل توه مخلص اختباره النهائي؛ يمكن يبي يروح البيت يرتاح.",
+     "simple": "might + V1. مثال: She might want to sleep.",
+     "wrong": {
+      "0": "must = أكيد.",
+      "1": "could ممكن، بس might أنسب.",
+      "3": "should نصيحة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "md1568",
+     "stem": "You have traveled a long way so you …………. like to rest a little.",
+     "opts": [
+      "must",
+      "could",
+      "might",
+      "should"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       41,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "You have traveled a long way",
+     "why": "احتمال: might like.",
+     "mind": "الطريق الطويل يجيب الراحة: might like.",
+     "tr": "سافرت مسافة طويلة، فيمكن تحب ترتاح شوي.",
+     "simple": "might + V1. مثال: You might want a drink.",
+     "wrong": {
+      "0": "must = أكيد.",
+      "1": "could ممكن، بس might أنسب.",
+      "3": "should نصيحة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "md1672",
+     "stem": "Steven had Indian food with me last week. He……………like to eat Chinese instead today.",
+     "opts": [
+      "must",
+      "could",
+      "might",
+      "should"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       44,
+       13
+      ]
+     ],
+     "err": false,
+     "clue": "Steven had Indian food … last week",
+     "why": "احتمال: might like.",
+     "mind": "الهندي الأسبوع الماضي، والصيني احتمال اليوم: might.",
+     "tr": "ستيفن أكل معي هندي الأسبوع اللي فات. اليوم يمكن يحب ياكل صيني.",
+     "simple": "might + V1. مثال: He might choose pizza.",
+     "wrong": {
+      "0": "must = أكيد.",
+      "1": "could ممكن، بس might أنسب.",
+      "3": "should نصيحة."
+     },
+     "trick": "T1"
+    },
+    {
+     "id": "md355",
+     "stem": "You are so late for the class that you …………. not understand the lesson.",
+     "opts": [
+      "must",
+      "could",
+      "might",
+      "should"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       10,
+       89
+      ]
+     ],
+     "err": false,
+     "clue": "You are so late … not understand",
+     "why": "احتمال: might not.",
+     "mind": "التأخير الكبير يمكن يضيع الدرس: might not.",
+     "tr": "تأخرت مرة على الكلاس، فيمكن ما تفهم الدرس.",
+     "simple": "might not + V1 = يمكن لا. مثال: You might not get a seat.",
+     "wrong": {
+      "0": "must not = ممنوع.",
+      "1": "could not = ما تقدر.",
+      "3": "should not نصيحة."
+     },
+     "trick": "N"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "title": "دفعة 2: might و may و will",
+   "qs": [
+    {
+     "id": "md1485",
+     "stem": "I suggested taking an earlier train to the airport tomorrow. The train............... be late, you never know.",
+     "opts": [
+      "will",
+      "must",
+      "should",
+      "might"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       39,
+       86
+      ]
+     ],
+     "err": false,
+     "clue": "The train … be late, you never know",
+     "why": "you never know = احتمال: might.",
+     "mind": "القطار احتمال يتأخر: might.",
+     "tr": "اقترحت ناخذ قطار أبكر للمطار بكرة. يمكن يتأخر القطار، ما تدري.",
+     "simple": "might + be. مثال: It might rain.",
+     "wrong": {
+      "0": "will = أكيد، وyou never know تنفي الأكيد.",
+      "1": "must = أكيد.",
+      "2": "should = المفروض."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "md1517",
+     "stem": "Eric failed his exam again. He…………..be as smart as we thought.",
+     "opts": [
+      "would not",
+      "will not",
+      "might not",
+      "shall not"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       40,
+       78
+      ]
+     ],
+     "err": false,
+     "clue": "failed his exam again",
+     "why": "احتمال: might not.",
+     "mind": "الرسوب الثاني يشكك بالذكاء: might not.",
+     "tr": "إيرك رسب مرة ثانية. يمكن مو ذكي قد ما توقعنا.",
+     "simple": "might not + be. مثال: He might not be ready.",
+     "wrong": {
+      "0": "would not ما تناسب.",
+      "1": "will not = أكيد.",
+      "3": "shall not ما تناسب."
+     },
+     "trick": "N"
+    },
+    {
+     "id": "md1642",
+     "stem": "If Mrs. Harris is not in her office, she ………………be having her coffee break.",
+     "opts": [
+      "ought",
+      "shall",
+      "may",
+      "can"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       43,
+       83
+      ]
+     ],
+     "err": false,
+     "clue": "If Mrs. Harris is not in her office",
+     "why": "احتمال: may be having.",
+     "mind": "المكتب فاضي، يمكن تشرب قهوة: may.",
+     "tr": "إذا مسز هاريس مو بمكتبها، يمكن تكون بوقت القهوة.",
+     "simple": "may + be + ing = يمكن الحين. مثال: She may be sleeping.",
+     "wrong": {
+      "0": "ought ناقصة to.",
+      "1": "shall ما تناسب.",
+      "3": "can قدرة."
+     },
+     "trick": "T4"
+    },
+    {
+     "id": "md1185",
+     "stem": "Don't call him now. He ................ lunch.",
+     "opts": [
+      "may be having",
+      "may have",
+      "can be having",
+      "can have"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       31,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "Don't call him now",
+     "why": "الحين وتخمين: may be having.",
+     "mind": "الغدا شغال الحين: may be having.",
+     "tr": "لا تتصل عليه الحين. يمكن يتغدى.",
+     "simple": "may + be + ing = يمكن يسوي الحين. مثال: He may be studying.",
+     "wrong": {
+      "1": "may have للماضي أو للتملك.",
+      "2": "can be having غلط.",
+      "3": "can have قدرة."
+     },
+     "trick": "T4"
+    },
+    {
+     "id": "md912",
+     "stem": "Since the property is very old and needs many repairs, landlord…………. the rent at the beginning of the coming year.",
+     "opts": [
+      "might reduce",
+      "might reduces",
+      "might reduced",
+      "might reducing"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       24,
+       96
+      ]
+     ],
+     "err": false,
+     "clue": "the property is very old",
+     "why": "بعد might: V1.",
+     "mind": "البيت القديم يمكن يرخص: might reduce.",
+     "tr": "بما إن العقار قديم ويحتاج إصلاحات، يمكن المالك ينزل الإيجار.",
+     "simple": "might + V1 بدون s أو ed أو ing. مثال: He might sell it.",
+     "wrong": {
+      "1": "reduces غلط بعد might.",
+      "2": "reduced غلط بعد might.",
+      "3": "reducing غلط بعد might."
+     },
+     "trick": "T4"
+    },
+    {
+     "id": "md19",
+     "stem": "Which one of the underlined words or phrases in the following is INCORRECT? Did you know that the tree over there might actually been hundreds of years old?",
+     "opts": [
+      "Did",
+      "know",
+      "there",
+      "been"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       1,
+       null
+      ]
+     ],
+     "err": true,
+     "clue": "might actually been",
+     "why": "بعد might يجي be، مو been: الغلط been.",
+     "mind": "الشجرة يمكن عمرها مئات السنين: might be.",
+     "tr": "تدري إن الشجرة هناك يمكن عمرها مئات السنين؟",
+     "simple": "might + V1: might be. مثال: It might be true.",
+     "wrong": {
+      "0": "Did صح.",
+      "1": "know صح.",
+      "2": "there صح."
+     },
+     "trick": "T4"
+    },
+    {
+     "id": "md303",
+     "stem": "Guided tours………… be given by the Ministry of Information in the coming Janadriyah Festival next month.",
+     "opts": [
+      "will",
+      "ought",
+      "must to",
+      "could to"
+     ],
+     "ans": 0,
+     "count": 2,
+     "refs": [
+      [
+       9,
+       63
+      ],
+      [
+       21,
+       63
+      ]
+     ],
+     "err": false,
+     "clue": "in the coming … festival next month",
+     "why": "next month وخبر أكيد: will.",
+     "mind": "الجنادرية الشهر الجاي: will be given.",
+     "tr": "الجولات بتقدمها وزارة الإعلام في مهرجان الجنادرية الشهر الجاي.",
+     "simple": "will + be. والخيارات الباقية غلط بالشكل. مثال: Tickets will be sold.",
+     "wrong": {
+      "1": "ought ناقصة to.",
+      "2": "must to غلط.",
+      "3": "could to غلط."
+     },
+     "trick": "N"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "title": "دفعة 3: الاستنتاج",
+   "qs": [
+    {
+     "id": "md949",
+     "stem": "Student: Sir, I have finished the quiz. Teacher: What? We only started ten minutes ago. You............ possibly have finished",
+     "opts": [
+      "shouldn't",
+      "wouldn’t",
+      "couldn’t",
+      "won't"
+     ],
+     "ans": 2,
+     "count": 1,
+     "refs": [
+      [
+       25,
+       93
+      ]
+     ],
+     "err": false,
+     "clue": "We only started ten minutes ago",
+     "why": "مستحيل: couldn't possibly.",
+     "mind": "عشر دقايق؟ مستحيل: couldn't have finished.",
+     "tr": "الطالب: خلصت الاختبار. المعلم: وش؟ تونا بادين قبل عشر دقايق. مستحيل تكون خلصت.",
+     "simple": "couldn't possibly + have + V3 = مستحيل. مثال: You couldn't possibly know.",
+     "wrong": {
+      "0": "shouldn't نصيحة.",
+      "1": "wouldn't ما تناسب.",
+      "3": "won't مستقبل."
+     },
+     "trick": "T3"
+    },
+    {
+     "id": "md1606",
+     "stem": "Mother: There is a letter here for you. Son: Well, it…….......be from the university. They are sending out admission letters next month.",
+     "opts": [
+      "might not",
+      "mustn’t",
+      "can’t",
+      "couldn’t"
+     ],
+     "ans": 3,
+     "count": 1,
+     "refs": [
+      [
+       42,
+       87
+      ]
+     ],
+     "err": false,
+     "clue": "next month",
+     "why": "الرسالة مستحيل منهم الحين: couldn't.",
+     "mind": "الجامعة ترسل الشهر الجاي، فالرسالة مو منهم.",
+     "tr": "الأم: فيه رسالة لك. الولد: مستحيل تكون من الجامعة. يرسلون رسايل القبول الشهر الجاي.",
+     "simple": "استنتاج مستحيل = can't أو couldn't + be. مثال: It can't be him.",
+     "wrong": {
+      "0": "might not = يمكن لا، والمعنى أكيد لا.",
+      "1": "mustn't = ممنوع.",
+      "2": "can't تمشي بعد. شوفي الملاحظة."
+     },
+     "trick": "T3",
+     "doubt": "إجابة الملف couldn't. بس can't تمشي بعد، وهي الأشهر لاستنتاج الحين: it can't be from the university. الثنتين صح."
+    },
+    {
+     "id": "md1196",
+     "stem": "When our neighbours sold their huge house, they ….........… lots of money",
+     "opts": [
+      "must have made",
+      "have been making",
+      "would have made",
+      "used to make"
+     ],
+     "ans": 0,
+     "count": 1,
+     "refs": [
+      [
+       32,
+       null
+      ]
+     ],
+     "err": false,
+     "clue": "When our neighbours sold their huge house",
+     "why": "استنتاج عن الماضي: must have made.",
+     "mind": "البيت الكبير انباع، أكيد ربحوا: must have made.",
+     "tr": "لما باعوا جيراننا بيتهم الكبير، أكيد ربحوا فلوس كثير.",
+     "simple": "must have + V3 = أكيد صار. مثال: He must have left.",
+     "wrong": {
+      "1": "have been making ما تناسب.",
+      "2": "would have made للشرط.",
+      "3": "used to make عادة قديمة."
+     },
+     "trick": "T2"
+    },
+    {
+     "id": "md1292",
+     "stem": "This washing machine appears new. It ……...……..",
+     "opts": [
+      "would have been replacing",
+      "must have been replaced",
+      "will have replaced",
+      "has been replacing"
+     ],
+     "ans": 1,
+     "count": 2,
+     "refs": [
+      [
+       34,
+       null
+      ],
+      [
+       44,
+       31
+      ]
+     ],
+     "err": false,
+     "clue": "appears new",
+     "why": "أكيد انبدلت، والغسالة ما تبدل نفسها: must have been replaced.",
+     "mind": "الغسالة تلمع: must have been replaced.",
+     "tr": "الغسالة شكلها جديد. أكيد انبدلت.",
+     "simple": "استنتاج + مجهول = must have been + V3. مثال: The door must have been painted.",
+     "wrong": {
+      "0": "would have been replacing غلط.",
+      "2": "will have replaced معلوم ومستقبل.",
+      "3": "has been replacing يعني الغسالة تبدل."
+     },
+     "trick": "T2",
+     "note": "في نموذج 44 الخيارات مرتبة أو مكتوبة بشكل ثاني، والجواب نفسه. يختبر قاعدتين: الاستنتاج والمبني للمجهول."
+    }
+   ]
+  }
+ ]
+}
