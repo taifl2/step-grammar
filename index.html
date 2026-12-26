@@ -18,7 +18,21 @@ bdi.nw{white-space:nowrap}
 .wrap{max-width:720px;margin:0 auto;padding:0 16px}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--k);outline-offset:2px}
-b.s{color:var(--s)}b.v{color:var(--v)}b.k{color:var(--k)}
+b.s{color:var(--s)}b.v{color:var(--v)}b.k{color:var(--k)}b.h{color:var(--ok)}
+.term{display:inline;border:0;background:color-mix(in srgb,var(--main) 15%,transparent);color:var(--main);font:inherit;font-weight:800;padding:0 5px;margin:0 1px;border-radius:7px;cursor:pointer;direction:ltr;unicode-bidi:isolate;text-decoration:underline dotted}
+#termpop{position:fixed;inset-inline:12px;bottom:16px;z-index:60;background:var(--ink);color:var(--bg);border-radius:18px;padding:14px 16px;box-shadow:0 10px 30px rgba(0,0,0,.3);font-size:16px;line-height:1.6;max-width:560px;margin-inline:auto}
+#termpop .en{display:block;text-align:left;font-weight:700;margin-top:4px}#termpop small{opacity:.7}
+.sit{background:var(--soft);border-radius:16px;padding:14px;font-size:18px;line-height:1.7;font-weight:600;margin:6px 0 10px}
+.prs.wide>div{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}.prs.wide .ex{grid-column:1/-1;direction:ltr;text-align:left;font-size:14px;color:var(--mute)}
+.use,.nouse{border-radius:12px;padding:8px 12px;margin:6px 0;font-size:15px}.use{background:var(--okbg)}.nouse{background:var(--badbg)}
+.bld{display:grid;gap:6px;margin:8px 0}.bld>div{background:var(--bg);border-radius:12px;padding:8px 12px}.bld b.lb{display:block;font-size:13px;color:var(--mute)}.bld .en{display:block;text-align:left;font-size:18px;font-weight:700}
+.clu{width:100%;border-collapse:collapse;font-size:15px}.clu td{border-bottom:1px solid var(--line);padding:6px 4px;vertical-align:top}.clu td:first-child{direction:ltr;text-align:left;font-weight:800;color:var(--k);white-space:nowrap}
+.vs{display:grid;gap:8px;margin:8px 0}.vs>div{background:var(--bg);border-radius:12px;padding:10px 12px;border-inline-start:4px solid var(--main)}.vs>div+div{border-color:var(--k)}.vs .en{display:block;text-align:left;font-weight:700;font-size:18px}
+.trap .bad{text-decoration:line-through;color:var(--bad)}.trap .good{color:var(--ok);font-weight:700}.trap>div{direction:ltr;text-align:left;font-size:18px;margin:4px 0}
+.solve ol{margin:8px 0;padding-inline-start:22px;display:grid;gap:6px}.solve .stemq{display:block;text-align:left;direction:ltr;font-size:18px;font-weight:600;background:var(--bg);border-radius:12px;padding:10px 12px}
+.rv{background:var(--soft);border-radius:12px;padding:10px 12px;margin:6px 0}.rv summary{cursor:pointer;font-weight:700}.rv[open] summary{color:var(--main)}.rv div{margin-top:6px}
+.t8{position:relative;margin:10px 0;padding-inline-start:22px;border-inline-start:3px solid var(--line)}.t8 h4{margin:12px 0 4px;font-size:14px;color:var(--mute)}.t8 a{display:block;position:relative;background:var(--bg);border-radius:12px;padding:8px 12px;margin:6px 0;color:var(--ink);text-decoration:none}.t8 a::before{content:'';position:absolute;inset-inline-start:-31px;top:14px;width:13px;height:13px;border-radius:50%;background:var(--main);border:3px solid var(--soft)}.t8 .en{display:block;text-align:left;font-weight:800;font-size:18px}.t8 small{color:var(--mute)}
+.ftag{display:inline-block;background:var(--main);color:#fff;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700}
 .btn{border:0;border-radius:14px;padding:12px 18px;min-height:50px;font-weight:700;background:var(--main);color:#fff;box-shadow:0 4px 0 light-dark(#2a3fc2,#3b4fc4);transition:transform .1s}
 .btn:active{transform:translateY(3px);box-shadow:none}
 .btn.ghost{background:var(--soft);color:var(--ink);box-shadow:none}
@@ -348,7 +362,15 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const L = s => `<span class="en" dir="ltr">${s}</span>`;
 /* keeps English inside Arabic text in its own direction */
 const RUN = /\([^()\u0600-\u06FF]*[A-Za-z][^()\u0600-\u06FF]*\)|[A-Za-z_][A-Za-z0-9'’ +\-=\/.,!?…_]*[A-Za-z0-9'’?!_]|[A-Za-z]/g;
-const A = s => { const t = T(String(s)).replace(/([A-Za-z0-9'’)])\.\s*$/, '$1'); let o = '', last = 0; for (const m of t.matchAll(RUN)) { o += esc(t.slice(last, m.index)) + '<bdi dir="ltr"' + (m[0].length <= 24 ? ' class="nw"' : '') + '>' + esc(m[0]) + '</bdi>'; last = m.index + m[0].length; } return o + esc(t.slice(last)); };
+const A = s => { const t = T(String(s)).replace(/([A-Za-z0-9'’)])\.\s*$/, '$1'); let o = '', last = 0; for (const m of t.matchAll(RUN)) { o += esc(t.slice(last, m.index)) + '<bdi dir="ltr"' + (m[0].length <= 24 ? ' class="nw"' : '') + '>' + esc(m[0]) + '</bdi>'; last = m.index + m[0].length; } return termify(o + esc(t.slice(last))); };
+const termify = h => h.replace(/\b(V[123])\b|(?<![A-Za-z-])(ing)\b(?![A-Za-z])/g, (m,v,g) => `<button type="button" class="term" data-term="${v||'ing'}">${v||'ing'}</button>`);
+const TERMS = {
+  V1:['V1 = الفعل بشكله الأصلي.','مثل go و eat و play.','I go to school.'],
+  V2:['V2 = الفعل بالماضي البسيط.','مثل went و ate و played.','I went home yesterday.'],
+  V3:['V3 = التصريف الثالث. ما يجي لحاله.','قبله have أو has أو had أو be.','I have eaten.'],
+  ing:['ing = الفعل + ing.','قبله am أو is أو are أو was أو were.','I am eating.']
+};
+const lkey = (slug, d, i) => slug + (d.lessonV===2 ? ':v2:' : ':') + i;
 const AH = s => T(String(s)).split(/(<[^>]+>)/).map(p => p.startsWith('<') ? p : p.replace(/[A-Za-z][A-Za-z0-9' ]*[A-Za-z]|[A-Za-z]/g, m => `<bdi dir="ltr">${m}</bdi>`)).join('');
 const letters = ['A','B','C','D'];
 const refText = refs => refs.map(([m,n]) => 'نموذج ' + m + (n ? ' س ' + n : '')).join('، ');
@@ -433,7 +455,7 @@ function home(){
     const d = cache[r.slug]; let txt = r.ready ? 'ابدئي' : 'قريبًا', bar = '';
     if (r.ready && d){
       const ids = d.groups.flatMap(g=>g.qs.map(q=>q.id)); const done = ids.filter(i=>S.answers[i]).length;
-      const ls = d.lesson.filter((_,i)=>S.lesson[r.slug+':'+i]).length;
+      const ls = d.lesson.filter((_,i)=>S.lesson[lkey(r.slug,d,i)]).length;
       txt = ls < d.lesson.length ? 'الدرس ' + ls + ' / ' + d.lesson.length : 'الأسئلة ' + done + ' / ' + ids.length;
       bar = `<span class="bar"><i style="width:${Math.round((ls + done)/(d.lesson.length + ids.length)*100)}%"></i></span>`;
     }
@@ -441,7 +463,9 @@ function home(){
   };
   const mixCard = (key, sub) => { const L = (S.tests?.[key]||[]).slice(-1)[0]; return `<a class="rule" href="#${key}"><span><b>${MIX[key].title}</b><br><small>${sub}</small></span><span class="st">${L?L.ok+' / '+L.n:'ابدئي'}</span></a>`; };
   const FAMTEST = {'الشرط':['cond-test','15 سؤال مخلوط من الأنواع الست'], 'الأفعال الناقصة':['pm-test','15 سؤال مخلوط من المجهول والناقصة']};
-  const fams = `<div class="rules" style="margin-top:14px">${mixCard('all-test','20 سؤال من كل القواعد الجاهزة')}</div>` + FAMILIES.filter(f=>RULES.some(r=>r.family===f)).map(f => `<h2 style="font-size:22px;margin-top:22px">${f}</h2><div class="rules">${RULES.filter(r=>r.family===f).map(row).join('')}${FAMTEST[f]?mixCard(...FAMTEST[f]):''}</div>`).join('');
+  const z = cache['lesson-zero'], zls = z ? z.lesson.filter((_,i)=>S.lesson[lkey('lesson-zero',z,i)]).length : 0;
+  const zero = `<a class="rule" href="#lesson-zero"><span><b>الدرس صفر: ابدئي من هنا</b><br><small>الفاعل، أشكال الفعل، والأزمنة الثمانية</small></span><span class="st">${z?(zls<z.lesson.length?'الدرس '+zls+' / '+z.lesson.length:'خلصتيه'):'ابدئي'}</span></a>`;
+  const fams = `<div class="rules" style="margin-top:14px">${zero}${mixCard('all-test','20 سؤال من كل القواعد الجاهزة')}</div>` + FAMILIES.filter(f=>RULES.some(r=>r.family===f)).map(f => `<h2 style="font-size:22px;margin-top:22px">${f}</h2><div class="rules">${RULES.filter(r=>r.family===f).map(row).join('')}${FAMTEST[f]?mixCard(...FAMTEST[f]):''}</div>`).join('');
   app.innerHTML = `<div class="home"><div class="top"><div class="wrap"><h1>${P().skip?'يلا نقفل القرامر':'يلا يا {name}، نقفل القرامر'}</h1>
       <div class="say" style="margin-top:12px">${buddy('cheer',88)}<div class="bubble" id="motive">${A(TODAY_MOTIVE)}</div></div>
       ${S.noExam?'':`<div class="cd"><b>${Math.max(daysLeft(),0)}</b><span>يوم على اختبارك. خطوة خطوة وبتوصلين.</span></div>`}
@@ -482,11 +506,12 @@ function setPos(p){ S.pos[current] = Object.assign({}, S.pos[current], p); save(
 const allQs = d => d.groups.flatMap(g=>g.qs);
 function rulePage(){
   const d = cache[current];
-  const ls = d.lesson.filter((_,i)=>S.lesson[current+':'+i]).length;
+  const ls = d.lesson.filter((_,i)=>S.lesson[lkey(current,d,i)]).length;
   const all = allQs(d); const done = all.filter(q=>S.answers[q.id]).length;
   const last = (S.tests?.[current]||[]).slice(-1)[0];
   const v = view();
   const tabs = [['learn','افهمي', ls+' / '+d.lesson.length],['quiz','طبقي', done+' / '+all.length],['review','راجعي','شاشة وحدة'],['test','اختبري نفسك', last? last.ok+' / '+last.n : '10 أسئلة']];
+  if (d.intro){ app.innerHTML = `<div class="hero"><div class="wrap"><h1>${d.title}</h1><span class="en" dir="ltr">${d.en}</span><div style="height:14px"></div></div></div><div class="wrap stage" id="stage"></div>`; learn(d); return; }
   app.innerHTML = `<div class="hero"><div class="wrap">
       <h1>${d.title}</h1><span class="en" dir="ltr">${d.en}</span>
       <div class="steps four" role="tablist">${tabs.map(([k,n,sm],i)=>`<button type="button" role="tab" data-view="${k}" aria-current="${v===k}">${i+1}. ${n}<small>${sm}</small></button>`).join('')}</div>
@@ -527,6 +552,7 @@ function miniTL(t){
 
 /* ----- 1. learn: max 5 steps ----- */
 function learn(d){
+  if (d.lessonV===2) return learn2(d);
   const st = $('stage'); const n = d.lesson.length;
   const i = Math.min(S.pos[current]?.l ?? 0, n);
   const dots = d.lesson.map((_,k)=>{ const r = S.lesson[current+':'+k]; return `<i class="${r? (r.ok?'done':'miss') : ''} ${k===i?'now':''}"></i>`; }).join('');
@@ -556,6 +582,61 @@ function learn(d){
       </div>
       <div class="nav">${i>0?'<button class="btn ghost" type="button" data-lstep="'+(i-1)+'">السابق</button>':''}
         <button class="btn" type="button" data-lstep="${i+1}" ${r?'':'disabled style="opacity:.45"'}>${i+1===n?'خلصت':'التالي'}</button></div>
+    </div>`;
+}
+
+
+/* ----- 1b. learn, new format: one small screen per step ----- */
+function t8(){
+  const G = [['قبل الماضي',[['I had eaten.','كنت {ماكلة|ماكل} قبل ما يجون.','past-perfect','الماضي التام']]],
+    ['الماضي',[['I ate.','أكلت أمس، وخلصت.','past-simple','الماضي البسيط'],['I was eating.','كنت آكل وقتها بالضبط.','past-continuous','الماضي المستمر']]],
+    ['من الماضي للحين',[['I have eaten.','أكلت، والنتيجة الحين: {شبعانة|شبعان}.','present-perfect','المضارع التام'],['I have been eating.','لي ساعة آكل، وللحين.','present-perfect-continuous','المضارع التام المستمر']]],
+    ['الحين',[['I eat.','آكل كل يوم. عادة.','present-simple','المضارع البسيط'],['I am eating.','آكل الحين، هاللحظة.','present-continuous','المضارع المستمر']]],
+    ['بعدين',[['I will eat.','باكل بكرة.','future','المستقبل']]]];
+  return `<div class="t8">${G.map(([h,rows])=>`<h4>${h}</h4>${rows.map(([e,a,slug,nm])=>`<a href="#${slug}"><span class="en" dir="ltr">${e}</span>${A(a)}<br><small>${nm} ←</small></a>`).join('')}`).join('')}</div>`;
+}
+function learn2(d){
+  const st = $('stage'); const n = d.lesson.length;
+  const i = Math.min(S.pos[current]?.l ?? 0, n);
+  const K = k => lkey(current, d, k);
+  const dots = d.lesson.map((_,k)=>{ const r = S.lesson[K(k)]; return `<i class="${r? (r.ok?'done':'miss') : ''} ${k===i?'now':''}"></i>`; }).join('');
+  if (i >= n){
+    st.innerHTML = `<div class="dots">${dots}</div><div class="card win"><div style="display:grid;justify-items:center">${buddy('cheer',110)}</div>
+      <h2>خلصتي الدرس</h2>
+      ${d.intro?`<div class="nav"><a class="btn" href="#${d.next||'home'}">${d.nextName||'الصفحة الرئيسية'}</a></div>`:`<div class="nav"><button class="btn" type="button" data-view="quiz">طبقي على أسئلة الملف</button></div>`}
+      <div class="nav"><button class="btn ghost" type="button" data-lstep="0">أعيدي الدرس</button></div></div>`;
+    if (!S.pos[current]?.lwin){ setPos({lwin:1}); confetti(); }
+    return;
+  }
+  const c = d.lesson[i], r = S.lesson[K(i)];
+  let body = '';
+  if (c.say) body += `<div class="sit">${A(c.say)}</div>`;
+  if (c.lines) body += `<ul class="lines">${c.lines.map(l=>'<li>'+A(l)+'</li>').join('')}</ul>`;
+  if (c.en) body += `<span class="big en" dir="ltr">${T(c.en)}</span>`;
+  if (c.ar) body += `<div class="ar">${A(c.ar)}</div>`;
+  if (c.use) body += `<div class="use"><b>✓ استخدميه:</b> ${A(c.use)}</div>`;
+  if (c.nouse) body += `<div class="nouse"><b>✗ لا تستخدمينه:</b> ${A(c.nouse)}</div>`;
+  if (c.build) body += `<div class="bld">${c.build.map(([l,e,a])=>`<div><b class="lb">${A(l)}</b><span class="en" dir="ltr">${T(e)}</span>${a?`<small>${A(a)}</small>`:''}</div>`).join('')}</div>`;
+  if (c.clues) body += `<table class="clu"><tbody>${c.clues.map(([w,m,why])=>`<tr><td>${esc(w)}</td><td><b>${A(m)}</b><br><small>${A(why)}</small></td></tr>`).join('')}</tbody></table>`;
+  if (c.pairs) body += `<div class="prs wide">${c.pairs.map(([e,a,x])=>`<div><span class="en" dir="ltr">${esc(e)}</span><span>${A(a)}</span>${x?`<span class="ex">${esc(x)}</span>`:''}</div>`).join('')}</div>`;
+  if (c.vs) body += `<div class="vs">${c.vs.map(([e,a])=>`<div><span class="en" dir="ltr">${T(e)}</span>${A(a)}</div>`).join('')}</div>`;
+  if (c.trap) body += `<div class="trap"><div><span class="bad">${esc(c.trap[0])}</span></div><div><span class="good">${esc(c.trap[1])}</span></div><div class="use" style="direction:rtl;text-align:right;font-size:15px"><b>كيف تنتبهين:</b> ${A(c.trap[2])}</div></div>`;
+  if (c.widget==='t8') body += t8();
+  if (c.solve){ const q = findQ(c.solve.rule, c.solve.id); if (q) body += `<div class="solve"><span class="ftag">سؤال من الملف، محلول</span><span class="stemq" data-raw>${esc(q.stem)}</span><div class="opts" dir="ltr">${optsHTML(q, {c:q.ans}, 'data-x')}</div><ol>${c.solve.steps.map(([l,x])=>`<li><b>${A(l)}:</b> ${A(x)}</li>`).join('')}</ol></div>`; }
+  if (c.reveal) body += c.reveal.map(([q,a])=>`<details class="rv"><summary>${A(q)}</summary><div>${A(a)}</div></details>`).join('');
+  let qq = null, tag = '';
+  if (c.ask){ qq = findQ(c.ask.rule, c.ask.id); tag = 'سؤال من الملف: دورك'; }
+  else if (c.check){ qq = {id:'L'+current+i, stem:T(c.check.q), opts:c.check.opts, ans:c.check.ans, why:c.check.why}; tag = 'تدريب إضافي'; }
+  let chk = '';
+  if (qq){
+    chk = `<div class="check"><span class="tag">${tag}</span><span class="stem en" dir="ltr" ${c.ask?'data-raw':''}>${esc(qq.stem)}</span><div class="opts" dir="ltr">${optsHTML(qq, r && r.c!=null ? r : null, 'data-l2k')}</div>
+      ${r && r.c!=null?`<div class="fb"><div class="verdict ${r.ok?'ok':'no'}">${r.ok?pick(PRAISE):'الصح: '+L(esc(qq.opts[qq.ans]))}</div>${c.ask?`<div><b>الدليل:</b> ${L('<b class="k">'+esc(qq.clue)+'</b>')}</div>`:''}<div>${A(qq.why)}</div></div>`:''}</div>`;
+  }
+  const can = !qq || (r && r.c!=null);
+  st.innerHTML = `<div class="count">خطوة ${i+1} من ${n}</div><div class="dots">${dots}</div>
+    <div class="card"><h2>${A(c.t)}</h2>${body}${chk}
+      <div class="nav">${i>0?'<button class="btn ghost" type="button" data-lstep="'+(i-1)+'">السابق</button>':''}
+        <button class="btn" type="button" data-lstep="${i+1}" ${qq?'':'data-mark="'+i+'"'} ${can?'':'disabled style="opacity:.45"'}>${i+1===n?'خلصت':'التالي'}</button></div>
     </div>`;
 }
 
@@ -627,7 +708,7 @@ function review(d){
   const r = d.review;
   $('stage').innerHTML = `<div class="card rev">
     <p class="one">${A(r.rule)}</p>${r.think?`<p class="think">${A(r.think)}</p>`:''}
-    <span class="fx en" dir="ltr">${r.formula}</span>
+    <span class="fx en" dir="ltr">${termify(r.formula)}</span>
     <h3>إذا شفتي ← اختاري</h3>
     <table class="see"><tbody>${r.see.map(([s,c,n,w])=>`<tr${w?' class="wk"':''}><td>${seeCell(s)}</td><td><b>${A(c)}</b></td><td><small dir="ltr">${n}</small></td></tr>${w?`<tr class="wkn"><td colspan="3"><small>⚠ ${A(w)}</small></td></tr>`:''}`).join('')}</tbody></table>
     <h3>أهم 3 فخاخ</h3>
@@ -686,7 +767,11 @@ app.addEventListener('click', e => {
   if (ds.guess){ const a = S.answers[ds.guess] || S.pos[current]?.t?.ans?.[S.pos[current].t.i]; addMistake(ds.guess, current); S.mistakes[ds.guess].guess = S.answers[ds.guess]?.t; save(); rulePage(); return; }
   openPanel = '';
   if (ds.view){ setPos({view:ds.view}); rulePage(); scrollTo(0,0); return; }
-  if (ds.lstep != null){ setPos({l:+ds.lstep}); rulePage(); scrollTo(0,0); return; }
+  if (ds.lstep != null){ if (ds.mark != null && !S.lesson[lkey(current,d,+ds.mark)]) S.lesson[lkey(current,d,+ds.mark)] = {ok:true, seen:1, t:Date.now()}; setPos({l:+ds.lstep}); rulePage(); scrollTo(0,0); return; }
+  if (ds.l2k != null){
+    const i = S.pos[current]?.l ?? 0, c = d.lesson[i], q = c.ask ? findQ(c.ask.rule, c.ask.id) : c.check, k = +ds.l2k, ok = k===q.ans;
+    S.lesson[lkey(current,d,i)] = {c:k, ok, t:Date.now()}; if (ok) S.xp += 10; save(); rulePage(); return;
+  }
   if (ds.tl != null){ setW({tl:+ds.tl}); rulePage(); return; }
   if (ds.lk != null){
     const i = S.pos[current]?.l ?? 0, q = d.lesson[i].check, k = +ds.lk, ok = k===q.ans;
@@ -736,7 +821,7 @@ const userG = () => P().g === 'm' ? 'm' : 'f';  // how the site talks to the use
 const charG = () => P().g === 'f' ? 'f' : 'm';  // the character's gender (Nomi is a he)
 function names(){ const p = P(); return {en: (p.en||'').trim() || 'Nomi', ar: (p.ar||'').trim() || 'نومي'}; }
 /* user-facing Arabic in feminine form → masculine form */
-const MASC = {'أرسلتيها':'أرسلتها','أعيدي':'أعد','ابدئي':'ابدأ','احفظيه':'احفظه','واحفظيه':'واحفظه','اختاري':'اختر','اختبري':'اختبر','ارتاحي':'ارتاح','افتحي':'افتح','افهمي':'افهم','اقرئي':'اقرأ','انسخيه':'انسخه','الصقيه':'الصقه','تختارين':'تختار','تخيلي':'تخيل','تسوين':'تسوي','تشوفين':'تشوف','تقارنين':'تقارن','تكملين':'تكمل','توقفين':'توقف','حددي':'حدد','حدّثي':'حدّث','خلصتي':'خلصت','خلّي':'خلّ','دوري':'دور','ذاكرتيه':'ذاكرته','راجعي':'راجع','رجعي':'رجع','رجّعي':'رجّع','شفتي':'شفت','شوفي':'شوف','طبقي':'طبق','غيري':'غير','فهمتيها':'فهمتها','قارني':'قارن','كملي':'كمل','واضغطي':'واضغط','اضغطي':'اضغط','وبتوصلين':'وبتوصل','وتقدرين':'وتقدر','أنتِ':'أنت','تعبتي':'تعبت','جاهزة':'جاهز','لقيتيها':'لقيتها','غلطتي':'غلطت','قولي':'قل','جربي':'جرب','اختبري نفسك':'اختبر نفسك','تبين':'تبي','تحلين':'تحل','تحلينه':'تحله','تخلصينها':'تخلصها','تقدرين':'تقدر','تكتبين':'تكتب','موجودة':'موجود','متأكدة':'متأكد','بتوصلين':'بتوصل','تتدربين':'تتدرب','تذاكرين':'تذاكر','تفتحين':'تفتح','تقارني':'تقارن','نايمة':'نايم','حطي':'حط','رجعيه':'رجعه','بادية':'بادي','طالعة':'طالع','مبسوطة':'مبسوط','قريبة':'قريب','متأكدة':'متأكد','اكتبي':'اكتب','ادخلي':'ادخل','روحي':'روح','ركبي':'ركب','كمّلي':'كمّل','اقري':'اقرا','انتبهي':'انتبه','اسألي':'اسأل','عامليها':'عاملها','وحددي':'وحدد'};
+const MASC = {'أرسلتيها':'أرسلتها','أعيدي':'أعد','ابدئي':'ابدأ','احفظيه':'احفظه','واحفظيه':'واحفظه','اختاري':'اختر','اختبري':'اختبر','ارتاحي':'ارتاح','افتحي':'افتح','افهمي':'افهم','اقرئي':'اقرأ','انسخيه':'انسخه','الصقيه':'الصقه','تختارين':'تختار','تخيلي':'تخيل','تسوين':'تسوي','تشوفين':'تشوف','تقارنين':'تقارن','تكملين':'تكمل','توقفين':'توقف','حددي':'حدد','حدّثي':'حدّث','خلصتي':'خلصت','خلّي':'خلّ','دوري':'دور','ذاكرتيه':'ذاكرته','راجعي':'راجع','رجعي':'رجع','رجّعي':'رجّع','شفتي':'شفت','شوفي':'شوف','طبقي':'طبق','غيري':'غير','فهمتيها':'فهمتها','قارني':'قارن','كملي':'كمل','واضغطي':'واضغط','اضغطي':'اضغط','وبتوصلين':'وبتوصل','وتقدرين':'وتقدر','أنتِ':'أنت','تعبتي':'تعبت','جاهزة':'جاهز','لقيتيها':'لقيتها','غلطتي':'غلطت','قولي':'قل','جربي':'جرب','اختبري نفسك':'اختبر نفسك','تبين':'تبي','تحلين':'تحل','تحلينه':'تحله','تخلصينها':'تخلصها','تقدرين':'تقدر','تكتبين':'تكتب','موجودة':'موجود','متأكدة':'متأكد','بتوصلين':'بتوصل','تتدربين':'تتدرب','تذاكرين':'تذاكر','تفتحين':'تفتح','تقارني':'تقارن','نايمة':'نايم','حطي':'حط','رجعيه':'رجعه','بادية':'بادي','طالعة':'طالع','مبسوطة':'مبسوط','قريبة':'قريب','متأكدة':'متأكد','اكتبي':'اكتب','ادخلي':'ادخل','روحي':'روح','ركبي':'ركب','كمّلي':'كمّل','اقري':'اقرا','انتبهي':'انتبه','اسألي':'اسأل','عامليها':'عاملها','وحددي':'وحدد','استخدميه':'استخدمه','تستخدمينه':'تستخدمه'};
 const TPL = /\{(Name|name|He|he|His|his|him|Him|nameAr)\}|\{([^{}|]+)\|([^{}|]+)\}/g;
 function T(s){
   if (!s.includes('{')) return s;
@@ -920,6 +1005,14 @@ app.addEventListener('click', e => {
     setPos({t:T}); mixTest(); scrollTo(0,0); return;
   }
 });
+/* ---------- tap a term (V1, V2, V3, ing) to see what it means ---------- */
+document.addEventListener('click', e => {
+  const t = e.target.closest?.('.term'), pop = $('termpop');
+  if (t){ e.preventDefault(); e.stopPropagation(); const [a,b,ex] = TERMS[t.dataset.term]||[];
+    let p = pop; if (!p){ p = document.createElement('div'); p.id = 'termpop'; p.setAttribute('role','status'); document.body.appendChild(p); }
+    p.innerHTML = `<div>${esc(a)}</div><div>${esc(b)}</div><span class="en" dir="ltr">${esc(ex)}</span><small>اضغطي أي مكان عشان يختفي</small>`; p.hidden = false; return; }
+  if (pop && !pop.hidden) pop.hidden = true;
+}, true);
 /* ---------- routing ---------- */
 async function load(slug){
   if (cache[slug]) return cache[slug];
@@ -932,8 +1025,9 @@ async function render(){
   document.body.classList.remove('onbmode');
   if (h === 'me'){ profileScreen(false); return; }
   try{
-    await Promise.all(RULES.filter(r=>r.ready).map(r=>load(r.slug)));
-    if (rule){ current = h; rulePage(); }
+    await Promise.all(RULES.filter(r=>r.ready).map(r=>load(r.slug)).concat([load('lesson-zero').catch(()=>{})]));
+    if (h === 'lesson-zero'){ await load('lesson-zero'); current = h; rulePage(); }
+    else if (rule){ current = h; rulePage(); }
     else if (h === 'mistakes'){ current = null; mistakesPage(); }
     else if (MIX[h]){ current = h; mixTest(); }
     else { current = null; home(); }

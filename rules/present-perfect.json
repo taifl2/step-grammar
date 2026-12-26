@@ -10,138 +10,178 @@
  },
  "lesson": [
   {
-   "t": "الفكرة",
-   "lines": [
-    "المضارع التام لشي صار، وما يهمنا متى بالضبط.",
-    "المهم تجربته أو نتيجته الحين."
-   ],
-   "ex": "{Name} <b class=\"v\">has lost</b> {his} keys.",
-   "ar": "{name} {ضيعت مفاتيحها|ضيع مفاتيحه}، وللحين ضايعة.",
-   "check": {
-    "q": "{Name} ____ to Japan twice.",
-    "opts": [
-     "is",
-     "has been",
-     "goes",
-     "is going"
-    ],
-    "ans": 1,
-    "why": "twice = تجربة وعدد مرات: has been."
-   },
-   "video": {
-    "id": "7NOl16Sfp3Y",
-    "t": 655,
-    "title": "المضارع التام (ستيب بدون تعقيد)"
-   }
+   "t": "الموقف",
+   "say": "{ضيعتي|ضيعت} مفتاحك، وللحين {مو لاقيته|مو لاقيه}. متى ضاع؟ مو مهم. المهم إنك الحين بدون مفتاح."
   },
   {
-   "t": "الشكل",
+   "t": "نفس الموقف بالإنجليزي",
+   "en": "<b class=\"s\">I</b> <b class=\"h\">have</b> <b class=\"v\">lost</b> my key.",
+   "ar": "ضيعت مفتاحي، وهو ضايع الحين.",
    "lines": [
-    "have أو has + V3. و he / she / it ياخذ has.",
-    "نفي: hasn't + V3. سؤال: Have you + V3؟"
+    "I = الفاعل. have = المساعد.",
+    "lost = V3 من lose."
+   ]
+  },
+  {
+   "t": "القاعدة",
+   "lines": [
+    "have / has + V3 = صار قبل، ونتيجته معنا الحين."
    ],
-   "ex": "{He} <b class=\"v\">has finished</b>. {He} <b class=\"v\">hasn't finished</b>. <b class=\"v\">Has</b> {he} <b class=\"v\">finished</b>?",
-   "ar": "{خلصت|خلص}. ما {خلصت|خلص}. {خلصت|خلص}؟",
-   "check": {
-    "q": "They ____ their homework yet.",
-    "opts": [
-     "hasn't finished",
-     "haven't finished",
-     "didn't finished",
-     "don't finish"
+   "use": "النتيجة الحين، أو تجربة بحياتك، أو مدة لين الحين.",
+   "nouse": "مع وقت خلص: yesterday / ago / last."
+  },
+  {
+   "t": "ليش كذا؟",
+   "lines": [
+    "have معناها \"عندي\". كأنك {تقولين|تقول}: عندي الحين شي خلصان.",
+    "عشان كذا الجملة تربط اللي صار قبل بالحين.",
+    "ولو {ذكرتي|ذكرت} متى بالضبط، ينقطع الربط ونرجع للماضي البسيط."
+   ]
+  },
+  {
+   "t": "كيف أبنيها",
+   "lines": [
+    "I / you / we / they ← have.",
+    "he / she / it ← has."
+   ],
+   "build": [
+    [
+     "مثبتة",
+     "I <b class=\"h\">have</b> <b class=\"v\">lost</b> my key.",
+     "ضيعت مفتاحي."
     ],
-    "ans": 1,
-    "why": "they جمع، و yet تبي haven't + V3."
-   }
+    [
+     "منفية",
+     "I <b class=\"h\">haven't</b> <b class=\"v\">found</b> it.",
+     "ما لقيته."
+    ],
+    [
+     "سؤال",
+     "<b class=\"h\">Have</b> you <b class=\"v\">seen</b> it?",
+     "{شفتيه|شفته}؟"
+    ]
+   ]
   },
   {
    "t": "الكلمات الدليل",
    "lines": [
-    "just، yet، already، ever، never، before، lately = has + V3.",
-    "وعدد المرات: twice و three times."
+    "هذي الكلمات تقول: الكلام واصل للحين."
    ],
-   "chips": [
-    "just",
-    "yet",
-    "already",
-    "ever / never",
-    "before",
-    "lately",
-    "three times"
-   ],
-   "ex": "Have you <b class=\"k\">ever</b> <b class=\"v\">visited</b> Abha?",
-   "ar": "قد زرت أبها بحياتك؟",
-   "check": {
-    "q": "This is the best pizza I ____.",
-    "opts": [
-     "ever eat",
-     "have ever eaten",
-     "had ever eaten",
-     "am eating"
-    ],
-    "ans": 1,
-    "why": "the best + ever = have ever eaten."
-   }
-  },
-  {
-   "t": "الفخاخ",
-   "lines": [
-    "ago و last و yesterday تقفل الباب على has.",
-    "وإذا الجملة ماضي (knew)، has تصير had."
-   ],
-   "ex": "I <b class=\"v\">have seen</b> it before. I <b class=\"v\">saw</b> it <b class=\"k\">yesterday</b>.",
-   "ar": "شفته قبل. شفته أمس. أمس تقفل الباب على has.",
-   "check": {
-    "q": "We ____ him last week.",
-    "opts": [
-     "have met",
-     "met",
-     "meet",
-     "have been meeting"
-    ],
-    "ans": 1,
-    "why": "last week وقت خلص: met."
-   }
-  },
-  {
-   "t": "الفرق عن الأزمنة اللي تشبهه",
-   "lines": [
-    "أقرب 3 أزمنة للمضارع التام.",
-    "كل واحد له شغلة:"
-   ],
-   "pairs": [
+   "clues": [
     [
-     "has + V3",
-     "صار، والنتيجة الحين"
+     "just",
+     "توه، قبل شوي",
+     "صار قبل لحظات، والنتيجة طازجة."
     ],
     [
-     "V2",
-     "وقت معروف خلص"
+     "already",
+     "خلاص، من قبل",
+     "خلص أسرع من المتوقع، والنتيجة موجودة."
     ],
     [
-     "has been + ing",
-     "بدأ وللحين مستمر"
+     "yet",
+     "للحين، بالنفي والسؤال",
+     "نسأل عن الحين: خلص ولا لا؟"
     ],
     [
-     "had + V3",
-     "الأقدم بالماضي"
+     "ever / never",
+     "بحياتك / أبد",
+     "تجربة من أول العمر لين الحين."
+    ],
+    [
+     "since / for",
+     "من / لمدة",
+     "المدة بدت قبل، وواصلة للحين."
+    ],
+    [
+     "… times",
+     "كذا مرة",
+     "العدد لين الحين، وممكن يزيد."
     ]
+   ]
+  },
+  {
+   "t": "سؤال من الملف",
+   "lines": [
+    "نحله سوا بالخطوات الأربع، وبعدها دورك."
    ],
-   "ex": "{Name} <b class=\"v\">has read</b> the book three times.",
-   "ar": "{name} {قرت|قرا} الكتاب ثلاث مرات. عدد مرات = has + V3.",
-   "check": {
-    "q": "She ____ for two hours, and she is still reading.",
-    "opts": [
-     "has read",
-     "has been reading",
-     "read",
-     "had read"
-    ],
-    "ans": 1,
-    "why": "for + للحين مستمرة: has been reading."
+   "solve": {
+    "rule": "present-perfect",
+    "id": "prp909",
+    "steps": [
+     [
+      "الدليل",
+      "Have you seen it? اللي يتكلم يدور القلم الحين."
+     ],
+     [
+      "القاعدة",
+      "ضاع قبل، والنتيجة الحين = have + V3."
+     ],
+     [
+      "استبعدي",
+      "lose عادة. am lose غلط. am losing يعني يضيع الحين."
+     ],
+     [
+      "اختاري",
+      "have lost."
+     ]
+    ]
+   },
+   "ask": {
+    "rule": "present-perfect",
+    "id": "prp584"
    }
+  },
+  {
+   "t": "الفخ",
+   "trap": [
+    "I have lost my key yesterday.",
+    "I lost my key yesterday.",
+    "{شفتي|شفت} yesterday / ago / last؟ هذا وقت خلص. {اتركي|اترك} have، و{استخدمي|استخدم} V2."
+   ]
+  },
+  {
+   "t": "مقابل الماضي البسيط",
+   "lines": [
+    "نفس الجملة تقريبًا، والمعنى يتغير."
+   ],
+   "vs": [
+    [
+     "I <b class=\"h\">have lost</b> my key.",
+     "المفتاح ضايع الحين. ما يهم متى ضاع."
+    ],
+    [
+     "I <b class=\"v\">lost</b> my key <b class=\"k\">yesterday</b>.",
+     "أحكي قصة أمس. يمكن لقيته بعدها."
+    ]
+   ]
+  },
+  {
+   "t": "{قوليها|قولها} بنفسك",
+   "lines": [
+    "{جاوبي|جاوب} براسك، وبعدين {اضغطي|اضغط} عشان {تتأكدين|تتأكد}."
+   ],
+   "reveal": [
+    [
+     "متى أستخدم have + V3؟",
+     "لما شي صار قبل، ونتيجته معنا الحين."
+    ],
+    [
+     "he / she ياخذون have ولا has؟",
+     "has."
+    ],
+    [
+     "وش الكلمات اللي تمنعه؟",
+     "yesterday / ago / last، لأنها وقت خلص."
+    ],
+    [
+     "وش الفرق بين I have lost و I lost yesterday؟",
+     "الأولى: ضايع الحين. الثانية: قصة أمس."
+    ]
+   ]
   }
  ],
+ "lessonV": 2,
  "review": {
   "rule": "صار، وما يهمنا متى. المهم نتيجته الحين.",
   "formula": "I <b class=\"v\">have finished</b> · I <b class=\"v\">haven't finished</b> · <b class=\"v\">Have</b> you <b class=\"v\">finished</b>?",
