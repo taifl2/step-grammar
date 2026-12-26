@@ -28,7 +28,21 @@
     "have / has + V3 = صار قبل، ونتيجته معنا الحين."
    ],
    "use": "النتيجة الحين، أو تجربة بحياتك، أو مدة لين الحين.",
-   "nouse": "مع وقت خلص: yesterday / ago / last."
+   "nouse": "مع وقت خلص: yesterday / ago / last.",
+   "ex3": [
+    [
+     "I <b class=\"h\">have lost</b> my key.",
+     "المفتاح ضايع الحين، وما ذكرنا متى."
+    ],
+    [
+     "I <b class=\"v\">lost</b> my key.",
+     "صح بعد، بس معناها قصة صارت. ما تقول إنه للحين ضايع."
+    ],
+    [
+     "I have lost my key yesterday.",
+     "have مع yesterday ما يجتمعون."
+    ]
+   ]
   },
   {
    "t": "ليش كذا؟",
@@ -71,32 +85,116 @@
     [
      "just",
      "توه، قبل شوي",
-     "صار قبل لحظات، والنتيجة طازجة."
+     "صار قبل لحظات، والنتيجة طازجة.",
+     [
+      [
+       "She <b class=\"h\">has just finished</b>.",
+       "توها مخلصة، بدون وقت محدد."
+      ],
+      [
+       "She just <b class=\"v\">finished</b> an hour ago.",
+       "فيها just، بس an hour ago تحدد الوقت: V2."
+      ],
+      [
+       "She has just finished an hour ago.",
+       "has و ago ما يجتمعون."
+      ]
+     ]
     ],
     [
      "already",
      "خلاص، من قبل",
-     "خلص أسرع من المتوقع، والنتيجة موجودة."
+     "خلص أسرع من المتوقع، والنتيجة موجودة.",
+     [
+      [
+       "I <b class=\"h\">have already eaten</b>.",
+       "خلاص أكلت، وأنا {شبعانة|شبعان} الحين."
+      ],
+      [
+       "I already <b class=\"v\">ate</b> at 2 pm.",
+       "at 2 pm وقت محدد: V2."
+      ],
+      [
+       "I have already ate.",
+       "بعد have يجي V3: eaten، مو ate."
+      ]
+     ]
     ],
     [
      "yet",
      "للحين، بالنفي والسؤال",
-     "نسأل عن الحين: خلص ولا لا؟"
+     "نسأل عن الحين: خلص ولا لا؟",
+     [
+      [
+       "He <b class=\"h\">hasn't called</b> yet.",
+       "للحين ما اتصل."
+      ],
+      [
+       "He still <b class=\"h\">hasn't called</b>.",
+       "still قبل الفعل، و yet بالآخر. نفس المعنى."
+      ],
+      [
+       "He hasn't call yet.",
+       "بعد hasn't يجي V3: called."
+      ]
+     ]
     ],
     [
      "ever / never",
      "بحياتك / أبد",
-     "تجربة من أول العمر لين الحين."
+     "تجربة من أول العمر لين الحين.",
+     [
+      [
+       "I <b class=\"h\">have never been</b> to Paris.",
+       "من أول عمري لين الحين ما رحت."
+      ],
+      [
+       "I never <b class=\"v\">went</b> to Paris when I lived in France.",
+       "الفترة خلصت (when I lived): V2."
+      ],
+      [
+       "I have never went to Paris.",
+       "بعد have يجي V3: been."
+      ]
+     ]
     ],
     [
      "since / for",
      "من / لمدة",
-     "المدة بدت قبل، وواصلة للحين."
+     "المدة بدت قبل، وواصلة للحين.",
+     [
+      [
+       "I <b class=\"h\">have lived</b> here since 2020.",
+       "من 2020 وللحين {ساكنة|ساكن} هنا."
+      ],
+      [
+       "I <b class=\"h\">have been living</b> here since 2020.",
+       "صح بعد. المستمر يركز إن السكن مستمر."
+      ],
+      [
+       "I live here since 2020.",
+       "since تبي have، مو V1."
+      ]
+     ]
     ],
     [
      "… times",
      "كذا مرة",
-     "العدد لين الحين، وممكن يزيد."
+     "العدد لين الحين، وممكن يزيد.",
+     [
+      [
+       "He <b class=\"h\">has read</b> it three times.",
+       "لين الحين ثلاث مرات، ويمكن يزيد."
+      ],
+      [
+       "He <b class=\"v\">read</b> it three times last year.",
+       "last year خلصت: V2."
+      ],
+      [
+       "He has been reading it three times.",
+       "العدد ما يجي مع ing."
+      ]
+     ]
     ]
    ]
   },

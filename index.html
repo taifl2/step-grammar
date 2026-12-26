@@ -32,6 +32,8 @@ b.s{color:var(--s)}b.v{color:var(--v)}b.k{color:var(--k)}b.h{color:var(--ok)}
 .solve ol{margin:8px 0;padding-inline-start:22px;display:grid;gap:6px}.solve .stemq{display:block;text-align:left;direction:ltr;font-size:18px;font-weight:600;background:var(--bg);border-radius:12px;padding:10px 12px}
 .rv{background:var(--soft);border-radius:12px;padding:10px 12px;margin:6px 0}.rv summary{cursor:pointer;font-weight:700}.rv[open] summary{color:var(--main)}.rv div{margin-top:6px}
 .t8{position:relative;margin:10px 0;padding-inline-start:22px;border-inline-start:3px solid var(--line)}.t8 h4{margin:12px 0 4px;font-size:14px;color:var(--mute)}.t8 a{display:block;position:relative;background:var(--bg);border-radius:12px;padding:8px 12px;margin:6px 0;color:var(--ink);text-decoration:none}.t8 a::before{content:'';position:absolute;inset-inline-start:-31px;top:14px;width:13px;height:13px;border-radius:50%;background:var(--main);border:3px solid var(--soft)}.t8 .en{display:block;text-align:left;font-weight:800;font-size:18px}.t8 small{color:var(--mute)}
+.ex3{display:grid;gap:6px;margin:8px 0}.ex3>div{border-radius:12px;padding:8px 12px;border-inline-start:5px solid}.ex3 .ok{background:var(--okbg);border-color:var(--ok)}.ex3 .dt{background:color-mix(in srgb,var(--k) 14%,transparent);border-color:var(--k)}.ex3 .no{background:var(--badbg);border-color:var(--bad)}.ex3 b.lb{font-size:13px}.ex3 .en{display:block;direction:ltr;text-align:left;font-size:17px;font-weight:700}.ex3 .no .en{text-decoration:line-through;text-decoration-color:var(--bad)}.ex3 small{display:block;color:var(--ink);opacity:.85}
+.clu details summary{cursor:pointer;list-style:none}.clu details summary::after{content:' ▾';color:var(--main)}.clu details[open] summary::after{content:' ▴'}
 .ftag{display:inline-block;background:var(--main);color:#fff;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700}
 .btn{border:0;border-radius:14px;padding:12px 18px;min-height:50px;font-weight:700;background:var(--main);color:#fff;box-shadow:0 4px 0 light-dark(#2a3fc2,#3b4fc4);transition:transform .1s}
 .btn:active{transform:translateY(3px);box-shadow:none}
@@ -587,6 +589,8 @@ function learn(d){
 
 
 /* ----- 1b. learn, new format: one small screen per step ----- */
+const EX3L = [['ok','✓ صح'],['dt','؟ يشككك'],['no','✗ غلط تمامًا']];
+function ex3(x){ return `<div class="ex3">${x.map(([e,a],k)=>`<div class="${EX3L[k][0]}"><b class="lb">${A(EX3L[k][1])}</b><span class="en">${T(e)}</span><small>${A(a)}</small></div>`).join('')}</div>`; }
 function t8(){
   const G = [['قبل الماضي',[['I had eaten.','كنت {ماكلة|ماكل} قبل ما يجون.','past-perfect','الماضي التام']]],
     ['الماضي',[['I ate.','أكلت أمس، وخلصت.','past-simple','الماضي البسيط'],['I was eating.','كنت آكل وقتها بالضبط.','past-continuous','الماضي المستمر']]],
@@ -617,7 +621,8 @@ function learn2(d){
   if (c.use) body += `<div class="use"><b>✓ استخدميه:</b> ${A(c.use)}</div>`;
   if (c.nouse) body += `<div class="nouse"><b>✗ لا تستخدمينه:</b> ${A(c.nouse)}</div>`;
   if (c.build) body += `<div class="bld">${c.build.map(([l,e,a])=>`<div><b class="lb">${A(l)}</b><span class="en" dir="ltr">${T(e)}</span>${a?`<small>${A(a)}</small>`:''}</div>`).join('')}</div>`;
-  if (c.clues) body += `<table class="clu"><tbody>${c.clues.map(([w,m,why])=>`<tr><td>${esc(w)}</td><td><b>${A(m)}</b><br><small>${A(why)}</small></td></tr>`).join('')}</tbody></table>`;
+  if (c.clues) body += `<table class="clu"><tbody>${c.clues.map(([w,m,why,x])=>`<tr><td>${esc(w)}</td><td>${x?`<details><summary><b>${A(m)}</b><br><small>${A(why)}</small></summary>${ex3(x)}</details>`:`<b>${A(m)}</b><br><small>${A(why)}</small>`}</td></tr>`).join('')}</tbody></table>${c.clues.some(r=>r[3])?'<small class="ar">{اضغطي|اضغط} على أي كلمة، وتطلع لك ثلاث أمثلة.</small>':''}`;
+  if (c.ex3) body += ex3(c.ex3);
   if (c.pairs) body += `<div class="prs wide">${c.pairs.map(([e,a,x])=>`<div><span class="en" dir="ltr">${esc(e)}</span><span>${A(a)}</span>${x?`<span class="ex">${esc(x)}</span>`:''}</div>`).join('')}</div>`;
   if (c.vs) body += `<div class="vs">${c.vs.map(([e,a])=>`<div><span class="en" dir="ltr">${T(e)}</span>${A(a)}</div>`).join('')}</div>`;
   if (c.trap) body += `<div class="trap"><div><span class="bad">${esc(c.trap[0])}</span></div><div><span class="good">${esc(c.trap[1])}</span></div><div class="use" style="direction:rtl;text-align:right;font-size:15px"><b>كيف تنتبهين:</b> ${A(c.trap[2])}</div></div>`;
