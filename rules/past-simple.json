@@ -479,7 +479,7 @@
      "err": false,
      "clue": "an hour ago",
      "why": "ago أقوى من just، فنقول finished.",
-     "mind": "just يغريك، بس ago تقفل الباب.",
+     "mind": "ago أقوى من just: الوقت معروف وخلص، فالجواب V2.",
      "tr": "ميا خلصت بحثها قبل ساعة بس.",
      "simple": "لو شفتي just مع ago، اختاري الماضي. مثال: He just left ten minutes ago.",
      "wrong": {
@@ -2347,7 +2347,8 @@
   {
    "t": "الفخاخ",
    "lines": [
-    "just يجرك لـ has، بس ago أو last تقفل الباب.",
+    "just (توه) غالبًا تجي مع has + V3.",
+    "بس لو معها ago أو last، الوقت معروف وخلص، فنستخدم V2.",
     "didn't + الفعل الأصلي. didn't went غلط."
    ],
    "ex": "{Name} just <b class=\"v\">finished</b> {his} paper an hour <b class=\"k\">ago</b>.",
